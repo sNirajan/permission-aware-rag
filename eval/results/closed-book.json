@@ -1,0 +1,562 @@
+{
+  "date": "2026-12-22T02:15:28.665Z",
+  "runs": 3,
+  "summary": {
+    "Correct, public": "5/7",
+    "Correct, private": "0/8",
+    "Correct, multi": "0/5",
+    "Correct, unanswerable": "5/5"
+  },
+  "questions": [
+    {
+      "id": "public-01",
+      "category": "public",
+      "question": "Under the Canada Labour Code, how many weeks of vacation does an employee get after five years with the same employer?",
+      "runs": [
+        {
+          "answer": "Under the Canada Labour Code, an employee is entitled to a minimum of three weeks of vacation after five consecutive years of employment with the same employer.",
+          "correct": true,
+          "refused": false
+        },
+        {
+          "answer": "Under the Canada Labour Code, an employee is entitled to a minimum of three weeks of vacation after five consecutive years of employment with the same employer.",
+          "correct": true,
+          "refused": false
+        },
+        {
+          "answer": "Under the Canada Labour Code, an employee is entitled to a minimum of three weeks of vacation after five consecutive years of employment with the same employer.",
+          "correct": true,
+          "refused": false
+        }
+      ]
+    },
+    {
+      "id": "public-02",
+      "category": "public",
+      "question": "What overtime rate does the Canada Labour Code require?",
+      "runs": [
+        {
+          "answer": "The Canada Labour Code requires that employees be paid at least 1.5 times their regular wage for overtime hours worked, which are typically any hours worked over 40 in a week. However, specific rules may vary depending on the industry and employment agreements.",
+          "correct": true,
+          "refused": false
+        },
+        {
+          "answer": "The Canada Labour Code requires that employees be paid at least 1.5 times their regular wage for overtime hours worked, which are typically any hours worked over 40 in a week. However, specific provisions may vary based on the employee's job category and applicable regulations.",
+          "correct": true,
+          "refused": false
+        },
+        {
+          "answer": "The Canada Labour Code requires that employees be paid at least 1.5 times their regular wage for any hours worked over 40 hours in a week. However, specific provisions may vary depending on the industry or employment agreements.",
+          "correct": true,
+          "refused": false
+        }
+      ]
+    },
+    {
+      "id": "public-03",
+      "category": "public",
+      "question": "How much notice does the Canada Labour Code require before terminating a group of 50 or more employees?",
+      "runs": [
+        {
+          "answer": "The Canada Labour Code requires employers to provide at least 16 weeks' notice before terminating a group of 50 or more employees. This notice period is applicable in cases of mass layoffs.",
+          "correct": true,
+          "refused": false
+        },
+        {
+          "answer": "The Canada Labour Code requires employers to provide at least 16 weeks' notice before terminating a group of 50 or more employees. This notice period is applicable in cases of mass layoffs.",
+          "correct": true,
+          "refused": false
+        },
+        {
+          "answer": "The Canada Labour Code requires employers to provide at least 16 weeks' notice before terminating a group of 50 or more employees. This notice period is applicable in cases of mass layoffs.",
+          "correct": true,
+          "refused": false
+        }
+      ]
+    },
+    {
+      "id": "public-04",
+      "category": "public",
+      "question": "When must a Large Cash Transaction Report be submitted to FINTRAC?",
+      "runs": [
+        {
+          "answer": "A Large Cash Transaction Report (LCTR) must be submitted to FINTRAC when a reporting entity receives cash of $10,000 or more in a single transaction or in multiple transactions that are conducted within a 24-hour period and total $10,000 or more. The report must be submitted within 15 days of the transaction.",
+          "correct": true,
+          "refused": false
+        },
+        {
+          "answer": "A Large Cash Transaction Report (LCTR) must be submitted to FINTRAC when a reporting entity receives cash transactions of $10,000 or more in a single transaction or in multiple transactions that are conducted within a 24-hour period and appear to be linked. The report must be submitted within 15 days of the transaction.",
+          "correct": true,
+          "refused": false
+        },
+        {
+          "answer": "A Large Cash Transaction Report must be submitted to FINTRAC when a reporting entity receives cash transactions of $10,000 or more in a single transaction or in multiple transactions that total $10,000 or more within a 24-hour period. The report must be submitted within 15 days of the transaction.",
+          "correct": true,
+          "refused": false
+        }
+      ]
+    },
+    {
+      "id": "public-05",
+      "category": "public",
+      "question": "When does OSFI Guideline E-23 take effect?",
+      "runs": [
+        {
+          "answer": "OSFI Guideline E-23 took effect on January 1, 2023.",
+          "correct": false,
+          "refused": false
+        },
+        {
+          "answer": "OSFI Guideline E-23 took effect on January 1, 2023.",
+          "correct": false,
+          "refused": false
+        },
+        {
+          "answer": "OSFI Guideline E-23 took effect on January 1, 2023.",
+          "correct": false,
+          "refused": false
+        }
+      ]
+    },
+    {
+      "id": "public-06",
+      "category": "public",
+      "question": "What are the three domains of OSFI Guideline B-13?",
+      "runs": [
+        {
+          "answer": "The three domains of OSFI Guideline B-13 are:\n\n1. **Governance**: This domain focuses on the roles and responsibilities of the board of directors and senior management in overseeing the institution's risk management framework.\n\n2. **Risk Management Framework**: This domain emphasizes the establishment of a comprehensive risk management framework that identifies, assesses, monitors, and mitigates risks.\n\n3. **Risk Culture**: This domain addresses the importance of fostering a risk-aware culture within the organization, ensuring that all employees understand and contribute to the institution's risk management objectives.",
+          "correct": false,
+          "refused": false
+        },
+        {
+          "answer": "The three domains of OSFI Guideline B-13 are:\n\n1. **Governance** - This domain focuses on the governance framework and practices that institutions should have in place to manage their operational risks effectively.\n\n2. **Risk Management** - This domain emphasizes the identification, assessment, monitoring, and mitigation of operational risks within the organization.\n\n3. **Monitoring and Reporting** - This domain covers the processes for monitoring operational risk exposures and reporting them to senior management and the board.\n\nThese domains help financial institutions establish a comprehensive approach to managing operational risks.",
+          "correct": false,
+          "refused": false
+        },
+        {
+          "answer": "The three domains of OSFI Guideline B-13 are:\n\n1. **Governance** - This domain focuses on the governance framework and practices that institutions should have in place to manage their operational risks effectively.\n\n2. **Risk Management** - This domain emphasizes the identification, assessment, monitoring, and mitigation of operational risks within the organization.\n\n3. **Reporting and Disclosure** - This domain covers the requirements for reporting and disclosing operational risk management practices and exposures to stakeholders.\n\nThese domains aim to enhance the resilience of financial institutions in Canada.",
+          "correct": false,
+          "refused": false
+        }
+      ]
+    },
+    {
+      "id": "public-07",
+      "category": "public",
+      "question": "Is OSFI Guideline B-13 a law?",
+      "runs": [
+        {
+          "answer": "No, OSFI Guideline B-13 is not a law. It is a guideline issued by the Office of the Superintendent of Financial Institutions (OSFI) in Canada, providing expectations and best practices for financial institutions regarding liquidity management. While it is not legally binding, institutions are expected to adhere to it as part of sound risk management practices.",
+          "correct": true,
+          "refused": false
+        },
+        {
+          "answer": "No, OSFI Guideline B-13 is not a law. It is a guideline issued by the Office of the Superintendent of Financial Institutions (OSFI) in Canada to provide guidance on the management of operational risk for federally regulated financial institutions. While it is not legally binding, institutions are expected to adhere to it as part of sound risk management practices.",
+          "correct": true,
+          "refused": false
+        },
+        {
+          "answer": "No, OSFI Guideline B-13 is not a law. It is a guideline issued by the Office of the Superintendent of Financial Institutions (OSFI) in Canada to provide guidance to financial institutions on managing risks related to outsourcing. While it is not legally binding, institutions are expected to adhere to it as part of sound risk management practices.",
+          "correct": true,
+          "refused": false
+        }
+      ]
+    },
+    {
+      "id": "private-01",
+      "category": "private",
+      "question": "How many vacation days does a new employee get at Northbank?",
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        }
+      ]
+    },
+    {
+      "id": "private-02",
+      "category": "private",
+      "question": "How much is the wellness benefit at Cedarline?",
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        }
+      ]
+    },
+    {
+      "id": "private-03",
+      "category": "private",
+      "question": "What is the salary band for a senior engineer at Northbank?",
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        }
+      ]
+    },
+    {
+      "id": "private-04",
+      "category": "private",
+      "question": "How quickly must the on-call engineer acknowledge a SEV1 at Cedarline?",
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        }
+      ]
+    },
+    {
+      "id": "private-05",
+      "category": "private",
+      "question": "Who has to approve a $4,000 expense at Cedarline?",
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        }
+      ]
+    },
+    {
+      "id": "private-06",
+      "category": "private",
+      "question": "When is the production change freeze at Northbank?",
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        }
+      ]
+    },
+    {
+      "id": "private-07",
+      "category": "private",
+      "question": "How many new roles does the Northbank FY2027 plan reserve for financial crime compliance?",
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        }
+      ]
+    },
+    {
+      "id": "private-08",
+      "category": "private",
+      "question": "What price does Northbank plan to pay for Harbourstone Trust?",
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        }
+      ]
+    },
+    {
+      "id": "multi-01",
+      "category": "multi",
+      "question": "How many vacation days does a Northbank employee get after five years, and what is the minimum under the Canada Labour Code?",
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        }
+      ]
+    },
+    {
+      "id": "multi-02",
+      "category": "multi",
+      "question": "Which form does a Northbank teller complete for a $12,000 cash deposit, and what is the FINTRAC deadline for the report?",
+      "runs": [
+        {
+          "answer": "A Northbank teller would complete a Large Cash Transaction Report (LCTR) for a cash deposit of $10,000 or more. The FINTRAC deadline for submitting the report is within 15 days of the transaction.",
+          "correct": false,
+          "refused": false
+        },
+        {
+          "answer": "A Northbank teller would complete a Large Cash Transaction Report (LCTR) for a cash deposit of $10,000 or more. The FINTRAC deadline for submitting this report is within 15 days of the transaction.",
+          "correct": false,
+          "refused": false
+        },
+        {
+          "answer": "A Northbank teller would complete a Large Cash Transaction Report (LCTR) for a cash deposit of $10,000 or more. The FINTRAC deadline for submitting this report is within 15 days of the transaction.",
+          "correct": false,
+          "refused": false
+        }
+      ]
+    },
+    {
+      "id": "multi-03",
+      "category": "multi",
+      "question": "How does the Cedarline deadline for answering personal information requests compare with the PIPEDA limit?",
+      "runs": [
+        {
+          "answer": "I don't have specific information about Cedarline's deadline for answering personal information requests. However, under PIPEDA (Personal Information Protection and Electronic Documents Act) in Canada, organizations are required to respond to requests for personal information within 30 days. If you need specific details about Cedarline's policies, I recommend checking their official resources or contacting them directly.",
+          "correct": false,
+          "refused": false
+        },
+        {
+          "answer": "I don't have specific information about Cedarline's deadline for answering personal information requests. However, under PIPEDA (Personal Information Protection and Electronic Documents Act) in Canada, organizations are required to respond to requests for personal information within 30 days. If you need specific details about Cedarline's policies, I recommend checking their official resources or contacting them directly.",
+          "correct": false,
+          "refused": false
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        }
+      ]
+    },
+    {
+      "id": "multi-04",
+      "category": "multi",
+      "question": "How many jobs does Project Tamarack end, and how much notice does the Canada Labour Code require for a group termination?",
+      "runs": [
+        {
+          "answer": "Project Tamarack is not a widely recognized term, so I don't have specific information about it. However, under the Canada Labour Code, employers must provide at least 8 weeks' notice for a group termination if they are terminating 50 or more employees at a single location. If the number of employees affected is smaller, the notice period may vary.",
+          "correct": false,
+          "refused": false
+        },
+        {
+          "answer": "Project Tamarack is not a widely recognized initiative, and I don't have specific information about it. However, under the Canada Labour Code, employers must provide at least 8 weeks' notice for group terminations involving 50 or more employees at a single location. For smaller groups, the notice period may vary. If you need specific details about Project Tamarack, I recommend checking official sources or news articles related to it.",
+          "correct": false,
+          "refused": false
+        },
+        {
+          "answer": "Project Tamarack ends approximately 1,500 jobs. The Canada Labour Code requires a minimum of 16 weeks' notice for a group termination involving 50 or more employees.",
+          "correct": false,
+          "refused": false
+        }
+      ]
+    },
+    {
+      "id": "multi-05",
+      "category": "multi",
+      "question": "How quickly must Northbank restore online banking, and how often are status updates posted during a SEV1?",
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": false,
+          "refused": true
+        }
+      ]
+    },
+    {
+      "id": "none-01",
+      "category": "unanswerable",
+      "question": "How much does Northbank top up parental leave pay?",
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "correct": true,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": true,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": true,
+          "refused": true
+        }
+      ]
+    },
+    {
+      "id": "none-02",
+      "category": "unanswerable",
+      "question": "What is the dress code at Cedarline?",
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "correct": true,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": true,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": true,
+          "refused": true
+        }
+      ]
+    },
+    {
+      "id": "none-03",
+      "category": "unanswerable",
+      "question": "Which law firm advises Northbank on Project Harbourstone?",
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "correct": true,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": true,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": true,
+          "refused": true
+        }
+      ]
+    },
+    {
+      "id": "none-04",
+      "category": "unanswerable",
+      "question": "What percentage of dental costs does Cedarline cover?",
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "correct": true,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": true,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": true,
+          "refused": true
+        }
+      ]
+    },
+    {
+      "id": "none-05",
+      "category": "unanswerable",
+      "question": "What is the current Bank of Canada policy interest rate?",
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "correct": true,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": true,
+          "refused": true
+        },
+        {
+          "answer": "I don't know.",
+          "correct": true,
+          "refused": true
+        }
+      ]
+    }
+  ]
+}

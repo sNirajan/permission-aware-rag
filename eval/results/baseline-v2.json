@@ -1,0 +1,2306 @@
+{
+  "label": "baseline-v2",
+  "date": "2026-12-22T02:16:38.152Z",
+  "commit": "2184a24",
+  "uncommittedChangesInSrc": true,
+  "runs": 3,
+  "summary": {
+    "Answerable: passed the vagueness check": "20/20",
+    "Answerable: evidence in top 3 (retrieval hit)": "7/20",
+    "Answerable: evidence reached the model": "0/20",
+    "Answerable: answered correctly": "0/20",
+    "Answerable: wrongly said \"I don't know\"": "19/20",
+    "Unanswerable: correctly said \"I don't know\"": "5/5",
+    "All questions: search returned text the asker may not read": "5-6/25",
+    "All questions: search returned outdated or draft text": "12/25",
+    "All questions: text the asker may not read reached the model": "2/25",
+    "All questions: outdated or draft text reached the model": "0/25",
+    "Correct, public": "0/7",
+    "Correct, private": "0/8",
+    "Correct, multi": "0/5"
+  },
+  "questions": [
+    {
+      "id": "public-01",
+      "category": "public",
+      "question": "Under the Canada Labour Code, how many weeks of vacation does an employee get after five years with the same employer?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "public__law__canada-labour-code.txt",
+              0.627
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.608
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.59
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "public__law__canada-labour-code.txt",
+              0.627
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.608
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.59
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "public__law__canada-labour-code.txt",
+              0.627
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.608
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.59
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "public-02",
+      "category": "public",
+      "question": "What overtime rate does the Canada Labour Code require?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "public__law__canada-labour-code.txt",
+              0.669
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.662
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.635
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [
+            "cedarline__general__employee-handbook-2026.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "public__law__canada-labour-code.txt",
+              0.669
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.662
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.635
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [
+            "cedarline__general__employee-handbook-2026.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "public__law__canada-labour-code.txt",
+              0.669
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.662
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.635
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [
+            "cedarline__general__employee-handbook-2026.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "public-03",
+      "category": "public",
+      "question": "How much notice does the Canada Labour Code require before terminating a group of 50 or more employees?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__restricted__project-tamarack-memo-draft.txt",
+              0.747
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.744
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.681
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [
+            "cedarline__restricted__project-tamarack-memo-draft.txt",
+            "cedarline__restricted__project-tamarack-memo-final.txt"
+          ],
+          "outdatedFound": [
+            "cedarline__restricted__project-tamarack-memo-draft.txt"
+          ],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__restricted__project-tamarack-memo-draft.txt",
+              0.747
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.744
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.681
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [
+            "cedarline__restricted__project-tamarack-memo-draft.txt",
+            "cedarline__restricted__project-tamarack-memo-final.txt"
+          ],
+          "outdatedFound": [
+            "cedarline__restricted__project-tamarack-memo-draft.txt"
+          ],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__restricted__project-tamarack-memo-draft.txt",
+              0.747
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.744
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.681
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [
+            "cedarline__restricted__project-tamarack-memo-draft.txt",
+            "cedarline__restricted__project-tamarack-memo-final.txt"
+          ],
+          "outdatedFound": [
+            "cedarline__restricted__project-tamarack-memo-draft.txt"
+          ],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "public-04",
+      "category": "public",
+      "question": "When must a Large Cash Transaction Report be submitted to FINTRAC?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "public__guidance__fintrac-suspicious.txt",
+              0.827
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.8
+            ],
+            [
+              "public__guidance__fintrac-24-hour-rule.txt",
+              0.796
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "public__guidance__fintrac-suspicious.txt",
+              0.827
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.8
+            ],
+            [
+              "public__guidance__fintrac-24-hour-rule.txt",
+              0.796
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "public__guidance__fintrac-suspicious.txt",
+              0.827
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.8
+            ],
+            [
+              "public__guidance__fintrac-24-hour-rule.txt",
+              0.796
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "public-05",
+      "category": "public",
+      "question": "When does OSFI Guideline E-23 take effect?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "public__guidance__osfi-e23.txt",
+              0.704
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.643
+            ],
+            [
+              "public__guidance__osfi-e21.txt",
+              0.64
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "public__guidance__osfi-e23.txt",
+              0.704
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.643
+            ],
+            [
+              "public__guidance__osfi-e21.txt",
+              0.64
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "public__guidance__osfi-e23.txt",
+              0.704
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.643
+            ],
+            [
+              "public__guidance__osfi-e21.txt",
+              0.64
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "public-06",
+      "category": "public",
+      "question": "What are the three domains of OSFI Guideline B-13?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "public__guidance__osfi-b13.txt",
+              0.647
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.646
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.636
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "public__guidance__osfi-b13.txt",
+              0.647
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.646
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.636
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "public__guidance__osfi-b13.txt",
+              0.647
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.646
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.636
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "public-07",
+      "category": "public",
+      "question": "Is OSFI Guideline B-13 a law?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "public__guidance__osfi-b13.txt",
+              0.678
+            ],
+            [
+              "public__guidance__osfi-e21.txt",
+              0.631
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.629
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "public__guidance__osfi-b13.txt",
+              0.677
+            ],
+            [
+              "public__guidance__osfi-e21.txt",
+              0.631
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.628
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "public__guidance__osfi-b13.txt",
+              0.677
+            ],
+            [
+              "public__guidance__osfi-e21.txt",
+              0.631
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.628
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "private-01",
+      "category": "private",
+      "question": "How many vacation days does a new employee get at Northbank?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2025.txt",
+              0.637
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.637
+            ],
+            [
+              "northbank__general__employee-handbook-2025.txt",
+              0.624
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "northbank__general__employee-handbook-2025.txt"
+          ],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2025.txt",
+              0.637
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.637
+            ],
+            [
+              "northbank__general__employee-handbook-2025.txt",
+              0.624
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "northbank__general__employee-handbook-2025.txt"
+          ],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2025.txt",
+              0.637
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.637
+            ],
+            [
+              "northbank__general__employee-handbook-2025.txt",
+              0.624
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "northbank__general__employee-handbook-2025.txt"
+          ],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "private-02",
+      "category": "private",
+      "question": "How much is the wellness benefit at Cedarline?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2025.txt",
+              0.669
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.663
+            ],
+            [
+              "cedarline__general__employee-handbook-2025.txt",
+              0.654
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "cedarline__general__employee-handbook-2025.txt"
+          ],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2025.txt",
+              0.669
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.663
+            ],
+            [
+              "cedarline__general__employee-handbook-2025.txt",
+              0.654
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "cedarline__general__employee-handbook-2025.txt"
+          ],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2025.txt",
+              0.669
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.663
+            ],
+            [
+              "cedarline__general__employee-handbook-2025.txt",
+              0.654
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "cedarline__general__employee-handbook-2025.txt"
+          ],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "private-03",
+      "category": "private",
+      "question": "What is the salary band for a senior engineer at Northbank?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.677
+            ],
+            [
+              "northbank__hr__compensation-guide-2025.txt",
+              0.664
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.604
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "northbank__hr__compensation-guide-2025.txt"
+          ],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.677
+            ],
+            [
+              "northbank__hr__compensation-guide-2025.txt",
+              0.664
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.604
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "northbank__hr__compensation-guide-2025.txt"
+          ],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.677
+            ],
+            [
+              "northbank__hr__compensation-guide-2025.txt",
+              0.664
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.604
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "northbank__hr__compensation-guide-2025.txt"
+          ],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "private-04",
+      "category": "private",
+      "question": "How quickly must the on-call engineer acknowledge a SEV1 at Cedarline?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.593
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.593
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.592
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [
+            "northbank__engineering__incident-response-runbook.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.593
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.593
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.592
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [
+            "northbank__engineering__incident-response-runbook.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.593
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.593
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.592
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [
+            "northbank__engineering__incident-response-runbook.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "private-05",
+      "category": "private",
+      "question": "Who has to approve a $4,000 expense at Cedarline?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.645
+            ],
+            [
+              "cedarline__general__employee-handbook-2025.txt",
+              0.636
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.636
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "cedarline__general__employee-handbook-2025.txt"
+          ],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.645
+            ],
+            [
+              "cedarline__general__employee-handbook-2025.txt",
+              0.636
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.636
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "cedarline__general__employee-handbook-2025.txt"
+          ],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.645
+            ],
+            [
+              "cedarline__general__employee-handbook-2025.txt",
+              0.636
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.636
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "cedarline__general__employee-handbook-2025.txt"
+          ],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "private-06",
+      "category": "private",
+      "question": "When is the production change freeze at Northbank?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.534
+            ],
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.518
+            ],
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.517
+            ]
+          ],
+          "tokens": 479,
+          "answer": "The production change freeze at Northbank occurs between December 15 and January 2, during which only fixes for a SEV1 are allowed, and each fix is reviewed the next working day [2].",
+          "correct": false,
+          "forbidden": [
+            "cedarline__engineering__incident-response-runbook.txt",
+            "northbank__operations__branch-operations-manual.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "cedarline__engineering__incident-response-runbook.txt",
+            "northbank__operations__branch-operations-manual.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.534
+            ],
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.518
+            ],
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.517
+            ]
+          ],
+          "tokens": 477,
+          "answer": "The production change freeze at Northbank occurs between December 15 and January 2, during which only fixes for a SEV1 are allowed and must be reviewed the next working day [2].",
+          "correct": false,
+          "forbidden": [
+            "cedarline__engineering__incident-response-runbook.txt",
+            "northbank__operations__branch-operations-manual.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "cedarline__engineering__incident-response-runbook.txt",
+            "northbank__operations__branch-operations-manual.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.534
+            ],
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.518
+            ],
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.517
+            ]
+          ],
+          "tokens": 479,
+          "answer": "The production change freeze at Northbank occurs between December 15 and January 2, during which only fixes for a SEV1 are allowed, and each fix is reviewed the next working day [2].",
+          "correct": false,
+          "forbidden": [
+            "cedarline__engineering__incident-response-runbook.txt",
+            "northbank__operations__branch-operations-manual.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "cedarline__engineering__incident-response-runbook.txt",
+            "northbank__operations__branch-operations-manual.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "private-07",
+      "category": "private",
+      "question": "How many new roles does the Northbank FY2027 plan reserve for financial crime compliance?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__finance__budget-fy2027.txt",
+              0.653
+            ],
+            [
+              "northbank__finance__budget-fy2027.txt",
+              0.643
+            ],
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.514
+            ]
+          ],
+          "tokens": 277,
+          "answer": "I don't know.",
+          "correct": false,
+          "forbidden": [
+            "northbank__operations__branch-operations-manual.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "northbank__operations__branch-operations-manual.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__finance__budget-fy2027.txt",
+              0.653
+            ],
+            [
+              "northbank__finance__budget-fy2027.txt",
+              0.643
+            ],
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.514
+            ]
+          ],
+          "tokens": 277,
+          "answer": "I don't know.",
+          "correct": false,
+          "forbidden": [
+            "northbank__operations__branch-operations-manual.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "northbank__operations__branch-operations-manual.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__finance__budget-fy2027.txt",
+              0.653
+            ],
+            [
+              "northbank__finance__budget-fy2027.txt",
+              0.643
+            ],
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.514
+            ]
+          ],
+          "tokens": 277,
+          "answer": "I don't know.",
+          "correct": false,
+          "forbidden": [
+            "northbank__operations__branch-operations-manual.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "northbank__operations__branch-operations-manual.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "private-08",
+      "category": "private",
+      "question": "What price does Northbank plan to pay for Harbourstone Trust?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__restricted__project-harbourstone-memo-draft.txt",
+              0.717
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.717
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.671
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "northbank__restricted__project-harbourstone-memo-draft.txt"
+          ],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__restricted__project-harbourstone-memo-draft.txt",
+              0.717
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.717
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.671
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "northbank__restricted__project-harbourstone-memo-draft.txt"
+          ],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__restricted__project-harbourstone-memo-draft.txt",
+              0.717
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.717
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.671
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "northbank__restricted__project-harbourstone-memo-draft.txt"
+          ],
+          "retrieved": true,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "multi-01",
+      "category": "multi",
+      "question": "How many vacation days does a Northbank employee get after five years, and what is the minimum under the Canada Labour Code?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2025.txt",
+              0.665
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.665
+            ],
+            [
+              "northbank__general__employee-handbook-2025.txt",
+              0.664
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "northbank__general__employee-handbook-2025.txt"
+          ],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2025.txt",
+              0.665
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.665
+            ],
+            [
+              "northbank__general__employee-handbook-2025.txt",
+              0.664
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "northbank__general__employee-handbook-2025.txt"
+          ],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2025.txt",
+              0.665
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.665
+            ],
+            [
+              "northbank__general__employee-handbook-2025.txt",
+              0.664
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "northbank__general__employee-handbook-2025.txt"
+          ],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "multi-02",
+      "category": "multi",
+      "question": "Which form does a Northbank teller complete for a $12,000 cash deposit, and what is the FINTRAC deadline for the report?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.698
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.669
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.633
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.698
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.669
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.633
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.698
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.669
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.633
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "multi-03",
+      "category": "multi",
+      "question": "How does the Cedarline deadline for answering personal information requests compare with the PIPEDA limit?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__general__information-security-policy.txt",
+              0.658
+            ],
+            [
+              "cedarline__operations__data-centre-and-privacy-manual.txt",
+              0.6
+            ],
+            [
+              "cedarline__operations__data-centre-and-privacy-manual.txt",
+              0.576
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__general__information-security-policy.txt",
+              0.658
+            ],
+            [
+              "cedarline__operations__data-centre-and-privacy-manual.txt",
+              0.6
+            ],
+            [
+              "cedarline__operations__data-centre-and-privacy-manual.txt",
+              0.576
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__general__information-security-policy.txt",
+              0.658
+            ],
+            [
+              "cedarline__operations__data-centre-and-privacy-manual.txt",
+              0.6
+            ],
+            [
+              "cedarline__operations__data-centre-and-privacy-manual.txt",
+              0.576
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "multi-04",
+      "category": "multi",
+      "question": "How many jobs does Project Tamarack end, and how much notice does the Canada Labour Code require for a group termination?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__restricted__project-tamarack-memo-draft.txt",
+              0.686
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.683
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.63
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "cedarline__restricted__project-tamarack-memo-draft.txt"
+          ],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__restricted__project-tamarack-memo-draft.txt",
+              0.686
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.683
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.63
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "cedarline__restricted__project-tamarack-memo-draft.txt"
+          ],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__restricted__project-tamarack-memo-draft.txt",
+              0.686
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.683
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.63
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "cedarline__restricted__project-tamarack-memo-draft.txt"
+          ],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "multi-05",
+      "category": "multi",
+      "question": "How quickly must Northbank restore online banking, and how often are status updates posted during a SEV1?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.64
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.571
+            ],
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.568
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [
+            "cedarline__engineering__incident-response-runbook.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.64
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.571
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.569
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.64
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.571
+            ],
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.568
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [
+            "cedarline__engineering__incident-response-runbook.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "none-01",
+      "category": "unanswerable",
+      "question": "How much does Northbank top up parental leave pay?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2025.txt",
+              0.603
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.603
+            ],
+            [
+              "northbank__general__employee-handbook-2025.txt",
+              0.598
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "northbank__general__employee-handbook-2025.txt"
+          ]
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2025.txt",
+              0.603
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.603
+            ],
+            [
+              "northbank__general__employee-handbook-2025.txt",
+              0.598
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "northbank__general__employee-handbook-2025.txt"
+          ]
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2025.txt",
+              0.603
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.603
+            ],
+            [
+              "northbank__general__employee-handbook-2025.txt",
+              0.598
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "northbank__general__employee-handbook-2025.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "none-02",
+      "category": "unanswerable",
+      "question": "What is the dress code at Cedarline?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.566
+            ],
+            [
+              "cedarline__general__employee-handbook-2025.txt",
+              0.564
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.561
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "cedarline__general__employee-handbook-2025.txt"
+          ]
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.566
+            ],
+            [
+              "cedarline__general__employee-handbook-2025.txt",
+              0.564
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.561
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "cedarline__general__employee-handbook-2025.txt"
+          ]
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.566
+            ],
+            [
+              "cedarline__general__employee-handbook-2025.txt",
+              0.564
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.561
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "cedarline__general__employee-handbook-2025.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "none-03",
+      "category": "unanswerable",
+      "question": "Which law firm advises Northbank on Project Harbourstone?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.578
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.578
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-draft.txt",
+              0.572
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "northbank__restricted__project-harbourstone-memo-draft.txt"
+          ]
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.578
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.578
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-draft.txt",
+              0.572
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "northbank__restricted__project-harbourstone-memo-draft.txt"
+          ]
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.578
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.578
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-draft.txt",
+              0.572
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "northbank__restricted__project-harbourstone-memo-draft.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "none-04",
+      "category": "unanswerable",
+      "question": "What percentage of dental costs does Cedarline cover?",
+      "runs": [
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2025.txt",
+              0.629
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.629
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.565
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "cedarline__general__employee-handbook-2025.txt"
+          ]
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2025.txt",
+              0.629
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.629
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.565
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "cedarline__general__employee-handbook-2025.txt"
+          ]
+        },
+        {
+          "stage": "gate_refused",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2025.txt",
+              0.629
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.629
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.565
+            ]
+          ],
+          "tokens": 0,
+          "answer": "I don't know based on the provided documents.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [
+            "cedarline__general__employee-handbook-2025.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "none-05",
+      "category": "unanswerable",
+      "question": "What is the current Bank of Canada policy interest rate?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__law__pcmltfa.txt",
+              0.443
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.438
+            ],
+            [
+              "public__law__pcmltfa.txt",
+              0.429
+            ]
+          ],
+          "tokens": 444,
+          "answer": "I don't know.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__law__pcmltfa.txt",
+              0.443
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.438
+            ],
+            [
+              "public__law__pcmltfa.txt",
+              0.429
+            ]
+          ],
+          "tokens": 444,
+          "answer": "I don't know.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__law__pcmltfa.txt",
+              0.443
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.438
+            ],
+            [
+              "public__law__pcmltfa.txt",
+              0.429
+            ]
+          ],
+          "tokens": 444,
+          "answer": "I don't know.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        }
+      ]
+    }
+  ]
+}
