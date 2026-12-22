@@ -1,0 +1,79 @@
+# Sheet: Summary
+
+| Northbank Finance Plan FY2027 |
+| Fictional document written for a software demo. Not real company policy. |
+| Effective | 2026-10-15 |
+| Status | Current |
+| Item | Plan |
+| Technology budget, FY2027 | $41.3 million |
+| Reserved for replacing the payments platform | $12.8 million |
+| Travel spending compared with FY2026 | Down 18 percent |
+| Net new hiring, maximum | 120 roles |
+| Roles reserved for financial crime compliance | 45 |
+| Branches that close in FY2027 | 9 |
+| Branch managers receive the closure list on | February 9, 2027 |
+
+# Sheet: Budget by quarter
+
+| Department | Cost type | Q1 ($ thousand) | Q2 ($ thousand) | Q3 ($ thousand) | Q4 ($ thousand) | Year ($ thousand) |
+| Technology | Salaries | 5749 | 5989 | 5989 | 6227 | 23954 |
+| Technology | Software | 1586 | 1652 | 1652 | 1718 | 6608 |
+| Technology | Suppliers | 1388 | 1446 | 1446 | 1502 | 5782 |
+| Technology | Travel | 297 | 310 | 310 | 322 | 1239 |
+| Technology | Training | 198 | 207 | 207 | 214 | 826 |
+| Technology | Equipment | 694 | 723 | 723 | 751 | 2891 |
+| Branch network | Salaries | 13419 | 13978 | 13978 | 14537 | 55912 |
+| Branch network | Software | 3702 | 3856 | 3856 | 4010 | 15424 |
+| Branch network | Suppliers | 3239 | 3374 | 3374 | 3509 | 13496 |
+| Branch network | Travel | 694 | 723 | 723 | 752 | 2892 |
+| Branch network | Training | 463 | 482 | 482 | 501 | 1928 |
+| Branch network | Equipment | 1620 | 1687 | 1687 | 1754 | 6748 |
+| Financial crime | Salaries | 3160 | 3292 | 3292 | 3422 | 13166 |
+| Financial crime | Software | 872 | 908 | 908 | 944 | 3632 |
+| Financial crime | Suppliers | 763 | 795 | 795 | 825 | 3178 |
+| Financial crime | Travel | 163 | 170 | 170 | 178 | 681 |
+| Financial crime | Training | 109 | 114 | 114 | 117 | 454 |
+| Financial crime | Equipment | 381 | 397 | 397 | 414 | 1589 |
+| People Services | Salaries | 1656 | 1726 | 1726 | 1794 | 6902 |
+| People Services | Software | 457 | 476 | 476 | 495 | 1904 |
+| People Services | Suppliers | 400 | 417 | 417 | 432 | 1666 |
+| People Services | Travel | 86 | 89 | 89 | 93 | 357 |
+| People Services | Training | 57 | 60 | 60 | 61 | 238 |
+| People Services | Equipment | 200 | 208 | 208 | 217 | 833 |
+| Operations | Salaries | 5317 | 5539 | 5539 | 5761 | 22156 |
+| Operations | Software | 1467 | 1528 | 1528 | 1589 | 6112 |
+| Operations | Suppliers | 1284 | 1337 | 1337 | 1390 | 5348 |
+| Operations | Travel | 275 | 287 | 287 | 297 | 1146 |
+| Operations | Training | 183 | 191 | 191 | 199 | 764 |
+| Operations | Equipment | 642 | 669 | 669 | 694 | 2674 |
+| Marketing | Salaries | 2032 | 2117 | 2117 | 2202 | 8468 |
+| Marketing | Software | 561 | 584 | 584 | 607 | 2336 |
+| Marketing | Suppliers | 491 | 511 | 511 | 531 | 2044 |
+| Marketing | Travel | 105 | 110 | 110 | 113 | 438 |
+| Marketing | Training | 70 | 73 | 73 | 76 | 292 |
+| Marketing | Equipment | 245 | 256 | 256 | 265 | 1022 |
+| Risk and compliance | Salaries | 2756 | 2871 | 2871 | 2986 | 11484 |
+| Risk and compliance | Software | 760 | 792 | 792 | 824 | 3168 |
+| Risk and compliance | Suppliers | 665 | 693 | 693 | 721 | 2772 |
+| Risk and compliance | Travel | 143 | 149 | 149 | 153 | 594 |
+| Risk and compliance | Training | 95 | 99 | 99 | 103 | 396 |
+| Risk and compliance | Equipment | 333 | 347 | 347 | 359 | 1386 |
+| Finance | Salaries | 1308 | 1363 | 1363 | 1418 | 5452 |
+| Finance | Software | 361 | 376 | 376 | 391 | 1504 |
+| Finance | Suppliers | 316 | 329 | 329 | 342 | 1316 |
+| Finance | Travel | 68 | 71 | 71 | 72 | 282 |
+| Finance | Training | 45 | 47 | 47 | 49 | 188 |
+| Finance | Equipment | 158 | 165 | 165 | 170 | 658 |
+
+# Sheet: Hiring
+
+| Department | Net new roles, FY2027 |
+| Technology | 26 |
+| Branch network | 0 |
+| Financial crime | 45 |
+| People Services | 4 |
+| Operations | 18 |
+| Marketing | 3 |
+| Risk and compliance | 15 |
+| Finance | 9 |
+| Total | 120 |

@@ -6,7 +6,10 @@
   "scripts": {
     "ingest": "node src/ingest.mjs",
     "ask": "node src/ask.mjs",
-    "serve": "node src/server.mjs"
+    "serve": "node src/server.mjs",
+    "test": "node --test",
+    "eval": "node eval/run.mjs",
+    "eval:closed-book": "node eval/closed-book.mjs"
   },
   "keywords": [],
   "author": "",
@@ -18,5 +21,11 @@
     "dotenv": "^17.2.2",
     "express": "^5.1.0",
     "langchain": "^0.3.34"
+  },
+  "devDependencies": {
+    "docx": "^9.19.0",
+    "exceljs": "^4.4.0",
+    "mammoth": "^1.13.1",
+    "unpdf": "^3.1.0"
   }
 }

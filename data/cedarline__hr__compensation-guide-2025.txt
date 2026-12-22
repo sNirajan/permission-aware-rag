@@ -1,0 +1,179 @@
+# Compensation and Performance Guide 2025
+
+Cedarline
+
+| Document owner | People Team |
+| Status | Superseded |
+| Effective | 2025-03-01 |
+| Classification | Confidential |
+
+Fictional document written for a software demo. Not real company policy.
+
+## Contents
+
+1. Purpose and access
+
+2. Levels
+
+3. Salary bands
+
+4. Bonuses and equity
+
+5. Salary reviews
+
+6. Performance improvement plans
+
+7. Records and questions
+
+Appendix A. Examples
+
+Appendix B. Revision history
+
+## 1. Purpose and access
+
+### 1.1 Purpose
+
+This guide explains how Cedarline sets salaries, bonuses and salary reviews, and how it manages performance concerns. It is written for the People Team and for managers who are preparing an offer or a review with the People Team.
+
+### 1.2 Who may read it
+
+The guide is Confidential and is shared only within the People Team. Managers receive the band for a role when they need it, not the full guide. Employees can ask the People Team for the band of their own role at any time and receive an answer within 2 working days.
+
+### 1.3 Pay principles
+
+Pay reflects the role, the level and performance. It does not reflect what a person earned before or how hard they negotiate. The People Team never asks a candidate about past pay. Differences in pay between people at the same level must be explained by performance, scarce skills or location, and the reason is recorded.
+
+## 2. Levels
+
+### 2.1 How levels work
+
+Each role has a level that describes the size of the work: how complex it is, how much guidance it needs and how far its effects reach. A level is a property of the role and not a reward for years of service.
+
+| Level | Title | What is expected |
+| L3 | Associate Engineer | Completes defined tasks with help |
+| L4 | Engineer | Delivers features alone and asks for help at the right time |
+| L5 | Senior Engineer | Leads projects within a team and improves how the team works |
+| L6 | Staff Engineer | Solves problems that affect several teams |
+| L7 | Principal Engineer | Sets technical direction for the company |
+
+### 2.2 Changing a level
+
+A change of level needs a written case from the manager, examples from the last 6 months and a review by a panel. The panel meets every quarter. A person who is turned down receives written reasons and can be proposed again after six months.
+
+## 3. Salary bands
+
+### 3.1 Technology roles
+
+The bands below are yearly base salaries in Canadian dollars for a full-time employee. They are effective from March 1, 2025.
+
+| Level | Title | Minimum | Midpoint | Maximum |
+| L3 | Associate Engineer | $84,000 | $93,000 | $102,000 |
+| L4 | Engineer | $107,000 | $120,000 | $133,000 |
+| L5 | Senior Engineer | $141,000 | $157,500 | $174,000 |
+| L6 | Staff Engineer | $168,000 | $186,500 | $205,000 |
+| L7 | Principal Engineer | $198,000 | $222,000 | $246,000 |
+
+### 3.2 Business roles
+
+| Level | Title | Minimum | Midpoint | Maximum |
+| S2 | Specialist | $66,000 | $74,000 | $82,000 |
+| S3 | Senior Specialist | $83,000 | $93,000 | $103,000 |
+| S4 | Manager | $108,000 | $121,000 | $134,000 |
+| S5 | Senior Manager | $135,000 | $150,000 | $165,000 |
+
+### 3.3 Location
+
+Bands do not depend on location. A person who moves from Vancouver to a small town keeps the same salary, and there is no city payment.
+
+### 3.4 Position in the band
+
+New employees are normally hired between the minimum and the midpoint. A person who fully meets expectations moves toward the midpoint over about three years. Salaries above the midpoint are for sustained strong performance. Nobody is paid below the minimum: a salary that falls below a new minimum is raised on the day the band changes.
+
+### 3.5 Offers outside the band
+
+An offer above the maximum of a band needs approval from the Chief Executive Officer. The request explains the business need, what the rest of the team earns and how long the difference will last. Fewer than 6 percent of offers should need an exception.
+
+## 4. Bonuses and equity
+
+### 4.1 Target bonus
+
+| Level | Target bonus, percent of base salary |
+| L3 | 10 |
+| L4 | 10 |
+| L5 | 10 |
+| L6 | 10 |
+| L7 | 10 |
+
+### 4.2 How the bonus is calculated
+
+The bonus depends only on company results, because Cedarline does not use individual ratings. The company factor is set by the Board and ranges from 0 to 130 percent. Everyone at the same salary receives the same bonus. Bonuses are paid in February.
+
+### 4.3 Equity
+
+Employees at level L5 and above receive stock options when they join. The grant for a senior engineer is worth $30,000, and it vests over four years with nothing vesting in the first year. Options that have not vested are lost when a person leaves.
+
+### 4.4 Signing and retention payments
+
+A signing payment of up to $20,000 can be offered when a candidate gives up a bonus elsewhere. It is repaid in full if the person leaves within 12 months. Retention payments are approved by the Chief Executive Officer and are always confirmed in writing.
+
+## 5. Salary reviews
+
+### 5.1 Timetable
+
+Salaries are reviewed twice a year, in March and September. Changes start on the first day of the following month.
+
+### 5.2 Budget
+
+The budget for increases in 2025 is 3.8 percent of total salaries. Managers divide it by performance and position in the band. An equal increase for everyone is not accepted, because it ignores people who are paid too little for their level.
+
+### 5.3 Guide for increases
+
+| Position in band | Meets expectations | Exceeds expectations |
+| Below the midpoint | 4.5 percent | 6 percent |
+| At or above the midpoint | 2.5 percent | 4 percent |
+
+### 5.4 Fairness check
+
+Before increases are final, the People Team compares pay by gender and other groups at the same level. A difference of more than 1 percent that has no recorded reason is corrected from a separate fund, not from the team's budget.
+
+## 6. Performance improvement plans
+
+### 6.1 Before a plan
+
+A plan is started only after the manager has discussed the concern, given examples and allowed time to improve. The People Team checks that the concern is not caused by illness, workload or a missing accommodation.
+
+### 6.2 Length and meetings
+
+A performance improvement plan lasts 45 days, with a check-in every week. The People Team attends every meeting. The plan lists no more than four goals, each with a clear measure and the support that will be given.
+
+### 6.3 Outcomes
+
+At the end, the plan is closed as successful, extended once by up to 15 days, or followed by a decision about the role. Only one plan is allowed in any 12-month period. A successful plan is removed from the employee's file after 12 months.
+
+### 6.4 Pay during a plan
+
+Salary and benefits do not change during a plan. An increase that falls due is held until the plan ends and is then paid from the original date if the plan was successful.
+
+## 7. Records and questions
+
+### 7.1 Records
+
+The People Team keeps offer approvals, panel decisions and exceptions for 7 years. Notes about candidates who were not hired are deleted after 12 months.
+
+### 7.2 Common questions
+
+Can I tell an employee what a colleague earns? No. You can explain the band for a role and how a person moves through it.
+
+Can a manager match an offer from another company? Only through the People Team, and only if the new salary is inside the band. An increase given because of a threat to leave usually delays the departure by a few months.
+
+Does time on parental leave affect a review? No. The review looks at the months that were worked, and the increase is the same as it would have been without the leave.
+
+## Appendix A. Examples
+
+Example 1. A senior engineer earns $146,000 and meets expectations. The salary is below the midpoint of the band, so the guide suggests an increase of 4.5 percent.
+
+Example 2. A candidate for an engineer role asks for more than the maximum of level L4. The manager first asks whether the work is really at level L5. If it is not, the offer stays inside the band or goes to the Chief Executive Officer.
+
+## Appendix B. Revision history
+
+2025 edition, effective 2025-03-01: city payments removed.

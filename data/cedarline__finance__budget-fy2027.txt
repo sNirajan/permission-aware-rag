@@ -1,0 +1,79 @@
+# Sheet: Summary
+
+| Cedarline Finance Plan FY2027 |
+| Fictional document written for a software demo. Not real company policy. |
+| Effective | 2026-11-01 |
+| Status | Current |
+| Item | Plan |
+| Infrastructure budget, FY2027 | $18.6 million |
+| Reserved for the new Kamloops region | $5.4 million |
+| Travel spending compared with FY2026 | Up 6 percent |
+| Net new hiring, maximum | 64 roles |
+| Roles reserved for site reliability | 20 |
+| Business Fibre price change on April 1, 2027 | Up $7 per month |
+| Sales teams are told about the price change on | March 1, 2027 |
+
+# Sheet: Budget by quarter
+
+| Department | Cost type | Q1 ($ thousand) | Q2 ($ thousand) | Q3 ($ thousand) | Q4 ($ thousand) | Year ($ thousand) |
+| Infrastructure | Salaries | 2589 | 2697 | 2697 | 2805 | 10788 |
+| Infrastructure | Software | 714 | 744 | 744 | 774 | 2976 |
+| Infrastructure | Suppliers | 625 | 651 | 651 | 677 | 2604 |
+| Infrastructure | Travel | 134 | 140 | 140 | 144 | 558 |
+| Infrastructure | Training | 89 | 93 | 93 | 97 | 372 |
+| Infrastructure | Equipment | 312 | 326 | 326 | 338 | 1302 |
+| Site Reliability | Salaries | 1350 | 1407 | 1407 | 1462 | 5626 |
+| Site Reliability | Software | 372 | 388 | 388 | 404 | 1552 |
+| Site Reliability | Suppliers | 326 | 340 | 340 | 352 | 1358 |
+| Site Reliability | Travel | 70 | 73 | 73 | 75 | 291 |
+| Site Reliability | Training | 47 | 49 | 49 | 49 | 194 |
+| Site Reliability | Equipment | 163 | 170 | 170 | 176 | 679 |
+| Product engineering | Salaries | 3383 | 3524 | 3524 | 3663 | 14094 |
+| Product engineering | Software | 933 | 972 | 972 | 1011 | 3888 |
+| Product engineering | Suppliers | 816 | 851 | 851 | 884 | 3402 |
+| Product engineering | Travel | 175 | 182 | 182 | 190 | 729 |
+| Product engineering | Training | 117 | 122 | 122 | 125 | 486 |
+| Product engineering | Equipment | 408 | 425 | 425 | 443 | 1701 |
+| Customer support | Salaries | 1824 | 1900 | 1900 | 1974 | 7598 |
+| Customer support | Software | 503 | 524 | 524 | 545 | 2096 |
+| Customer support | Suppliers | 440 | 459 | 459 | 476 | 1834 |
+| Customer support | Travel | 94 | 98 | 98 | 103 | 393 |
+| Customer support | Training | 63 | 66 | 66 | 67 | 262 |
+| Customer support | Equipment | 220 | 229 | 229 | 239 | 917 |
+| Network | Salaries | 3828 | 3988 | 3988 | 4146 | 15950 |
+| Network | Software | 1056 | 1100 | 1100 | 1144 | 4400 |
+| Network | Suppliers | 924 | 963 | 963 | 1000 | 3850 |
+| Network | Travel | 198 | 206 | 206 | 215 | 825 |
+| Network | Training | 132 | 138 | 138 | 142 | 550 |
+| Network | Equipment | 462 | 481 | 481 | 501 | 1925 |
+| People Team | Salaries | 585 | 609 | 609 | 633 | 2436 |
+| People Team | Software | 161 | 168 | 168 | 175 | 672 |
+| People Team | Suppliers | 141 | 147 | 147 | 153 | 588 |
+| People Team | Travel | 30 | 32 | 32 | 32 | 126 |
+| People Team | Training | 20 | 21 | 21 | 22 | 84 |
+| People Team | Equipment | 71 | 74 | 74 | 75 | 294 |
+| Sales and marketing | Salaries | 2199 | 2291 | 2291 | 2383 | 9164 |
+| Sales and marketing | Software | 607 | 632 | 632 | 657 | 2528 |
+| Sales and marketing | Suppliers | 531 | 553 | 553 | 575 | 2212 |
+| Sales and marketing | Travel | 114 | 119 | 119 | 122 | 474 |
+| Sales and marketing | Training | 76 | 79 | 79 | 82 | 316 |
+| Sales and marketing | Equipment | 265 | 277 | 277 | 287 | 1106 |
+| Finance and legal | Salaries | 780 | 812 | 812 | 844 | 3248 |
+| Finance and legal | Software | 215 | 224 | 224 | 233 | 896 |
+| Finance and legal | Suppliers | 188 | 196 | 196 | 204 | 784 |
+| Finance and legal | Travel | 40 | 42 | 42 | 44 | 168 |
+| Finance and legal | Training | 27 | 28 | 28 | 29 | 112 |
+| Finance and legal | Equipment | 94 | 98 | 98 | 102 | 392 |
+
+# Sheet: Hiring
+
+| Department | Net new roles, FY2027 |
+| Infrastructure | 12 |
+| Site Reliability | 20 |
+| Product engineering | 17 |
+| Customer support | 2 |
+| Network | 6 |
+| People Team | 2 |
+| Sales and marketing | 4 |
+| Finance and legal | 1 |
+| Total | 64 |

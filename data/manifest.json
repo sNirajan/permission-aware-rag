@@ -1,0 +1,458 @@
+[
+  {
+    "file": "public__law__canada-labour-code.txt",
+    "kind": "law",
+    "title": "Canada Labour Code",
+    "orgs": [
+      "northbank",
+      "cedarline"
+    ],
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/L-2/",
+    "issuer": "Parliament of Canada",
+    "licence": "Reproduction of Federal Law Order (SI/97-5)",
+    "currentTo": "2026-10-29",
+    "collection": "General",
+    "retrieved": "2026-12-21",
+    "words": 106383
+  },
+  {
+    "file": "public__law__pipeda.txt",
+    "kind": "law",
+    "title": "Personal Information Protection and Electronic Documents Act (PIPEDA)",
+    "orgs": [
+      "northbank",
+      "cedarline"
+    ],
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/P-8.6/",
+    "issuer": "Parliament of Canada",
+    "licence": "Reproduction of Federal Law Order (SI/97-5)",
+    "currentTo": "2026-03-31",
+    "collection": "General",
+    "retrieved": "2026-12-21",
+    "words": 17169
+  },
+  {
+    "file": "public__law__pcmltfa.txt",
+    "kind": "law",
+    "title": "Proceeds of Crime (Money Laundering) and Terrorist Financing Act",
+    "orgs": [
+      "northbank"
+    ],
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/P-24.501/",
+    "issuer": "Parliament of Canada",
+    "licence": "Reproduction of Federal Law Order (SI/97-5)",
+    "currentTo": "2026-03-31",
+    "collection": "General",
+    "retrieved": "2026-12-21",
+    "words": 47741
+  },
+  {
+    "file": "public__guidance__osfi-b13.txt",
+    "kind": "guidance",
+    "title": "OSFI Guideline B-13: Technology and Cyber Risk Management",
+    "orgs": [
+      "northbank"
+    ],
+    "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-risk-management",
+    "issuer": "OSFI",
+    "licence": "Government of Canada terms: non-commercial reproduction with attribution",
+    "published": "2022-07-31",
+    "collection": "General",
+    "retrieved": "2026-12-21",
+    "words": 5583
+  },
+  {
+    "file": "public__guidance__osfi-e21.txt",
+    "kind": "guidance",
+    "title": "OSFI Guideline E-21: Operational Risk Management and Resilience",
+    "orgs": [
+      "northbank"
+    ],
+    "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/operational-risk-management-resilience-guideline",
+    "issuer": "OSFI",
+    "licence": "Government of Canada terms: non-commercial reproduction with attribution",
+    "published": "2024-08-22",
+    "collection": "General",
+    "retrieved": "2026-12-21",
+    "words": 4020
+  },
+  {
+    "file": "public__guidance__osfi-e23.txt",
+    "kind": "guidance",
+    "title": "OSFI Guideline E-23: Model Risk Management (2027)",
+    "orgs": [
+      "northbank"
+    ],
+    "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/guideline-e-23-model-risk-management-2027",
+    "issuer": "OSFI",
+    "licence": "Government of Canada terms: non-commercial reproduction with attribution",
+    "published": "2025-09-11",
+    "effective": "2027-05-01",
+    "collection": "General",
+    "retrieved": "2026-12-21",
+    "words": 4526
+  },
+  {
+    "file": "public__guidance__fintrac-large-cash.txt",
+    "kind": "guidance",
+    "title": "FINTRAC guidance: Reporting large cash transactions",
+    "orgs": [
+      "northbank"
+    ],
+    "url": "https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lctr-doie/lctr-doie-eng",
+    "issuer": "FINTRAC",
+    "licence": "Government of Canada terms: non-commercial reproduction with attribution",
+    "modified": "2024-01-19",
+    "collection": "General",
+    "retrieved": "2026-12-21",
+    "words": 25112
+  },
+  {
+    "file": "public__guidance__fintrac-24-hour-rule.txt",
+    "kind": "guidance",
+    "title": "FINTRAC guidance: The 24-hour rule",
+    "orgs": [
+      "northbank"
+    ],
+    "url": "https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/24hour/1-eng",
+    "issuer": "FINTRAC",
+    "licence": "Government of Canada terms: non-commercial reproduction with attribution",
+    "modified": "2023-10-23",
+    "collection": "General",
+    "retrieved": "2026-12-21",
+    "words": 17957
+  },
+  {
+    "file": "public__guidance__fintrac-suspicious.txt",
+    "kind": "guidance",
+    "title": "FINTRAC guidance: Reporting suspicious transactions",
+    "orgs": [
+      "northbank"
+    ],
+    "url": "https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/str-dod/str-dod-eng",
+    "issuer": "FINTRAC",
+    "licence": "Government of Canada terms: non-commercial reproduction with attribution",
+    "modified": "2025-05-22",
+    "collection": "General",
+    "retrieved": "2026-12-21",
+    "words": 36601
+  },
+  {
+    "file": "cedarline__engineering__incident-response-runbook.txt",
+    "title": "Cedarline Incident Response and On-Call Runbook",
+    "kind": "internal",
+    "orgs": [
+      "cedarline"
+    ],
+    "collection": "Engineering",
+    "original": "originals/cedarline__engineering__incident-response-runbook.md",
+    "status": "Current",
+    "effective": "2026-05-01",
+    "words": 1391,
+    "fictional": true
+  },
+  {
+    "file": "cedarline__finance__budget-fy2027.txt",
+    "title": "Cedarline Finance Plan FY2027",
+    "kind": "internal",
+    "orgs": [
+      "cedarline"
+    ],
+    "collection": "Finance",
+    "original": "originals/cedarline__finance__budget-fy2027.xlsx",
+    "status": "Current",
+    "effective": "2026-11-01",
+    "words": 519,
+    "fictional": true
+  },
+  {
+    "file": "cedarline__general__employee-handbook-2025.txt",
+    "title": "Cedarline: Employee Handbook 2025",
+    "kind": "internal",
+    "orgs": [
+      "cedarline"
+    ],
+    "collection": "General",
+    "original": "originals/cedarline__general__employee-handbook-2025.pdf",
+    "status": "Superseded",
+    "effective": "2025-02-01",
+    "pages": 12,
+    "words": 3185,
+    "fictional": true
+  },
+  {
+    "file": "cedarline__general__employee-handbook-2026.txt",
+    "title": "Cedarline: Employee Handbook 2026",
+    "kind": "internal",
+    "orgs": [
+      "cedarline"
+    ],
+    "collection": "General",
+    "original": "originals/cedarline__general__employee-handbook-2026.pdf",
+    "status": "Current",
+    "effective": "2026-02-01",
+    "pages": 12,
+    "words": 3198,
+    "fictional": true
+  },
+  {
+    "file": "cedarline__general__finance-and-procurement-policy.txt",
+    "title": "Cedarline: Travel, Expense and Procurement Policy",
+    "kind": "internal",
+    "orgs": [
+      "cedarline"
+    ],
+    "collection": "General",
+    "original": "originals/cedarline__general__finance-and-procurement-policy.docx",
+    "status": "Current",
+    "effective": "2026-03-01",
+    "words": 1480,
+    "fictional": true
+  },
+  {
+    "file": "cedarline__general__information-security-policy.txt",
+    "title": "Cedarline: Information Security Policy",
+    "kind": "internal",
+    "orgs": [
+      "cedarline"
+    ],
+    "collection": "General",
+    "original": "originals/cedarline__general__information-security-policy.docx",
+    "status": "Current",
+    "effective": "2026-04-01",
+    "words": 1572,
+    "fictional": true
+  },
+  {
+    "file": "cedarline__hr__compensation-guide-2025.txt",
+    "title": "Cedarline: Compensation and Performance Guide 2025",
+    "kind": "internal",
+    "orgs": [
+      "cedarline"
+    ],
+    "collection": "HR",
+    "original": "originals/cedarline__hr__compensation-guide-2025.pdf",
+    "status": "Superseded",
+    "effective": "2025-03-01",
+    "pages": 7,
+    "words": 1305,
+    "fictional": true
+  },
+  {
+    "file": "cedarline__hr__compensation-guide-2026.txt",
+    "title": "Cedarline: Compensation and Performance Guide 2026",
+    "kind": "internal",
+    "orgs": [
+      "cedarline"
+    ],
+    "collection": "HR",
+    "original": "originals/cedarline__hr__compensation-guide-2026.pdf",
+    "status": "Current",
+    "effective": "2026-03-01",
+    "pages": 7,
+    "words": 1318,
+    "fictional": true
+  },
+  {
+    "file": "cedarline__operations__data-centre-and-privacy-manual.txt",
+    "title": "Cedarline: Data Centre, Support and Privacy Manual",
+    "kind": "internal",
+    "orgs": [
+      "cedarline"
+    ],
+    "collection": "Operations",
+    "original": "originals/cedarline__operations__data-centre-and-privacy-manual.pdf",
+    "status": "Current",
+    "effective": "2026-06-15",
+    "pages": 8,
+    "words": 1633,
+    "fictional": true
+  },
+  {
+    "file": "cedarline__restricted__project-tamarack-memo-draft.txt",
+    "title": "Cedarline: Project Tamarack: Executive Memo",
+    "kind": "internal",
+    "orgs": [
+      "cedarline"
+    ],
+    "collection": "Restricted",
+    "original": "originals/cedarline__restricted__project-tamarack-memo-draft.docx",
+    "status": "Draft",
+    "effective": "2026-11-20",
+    "words": 1553,
+    "fictional": true
+  },
+  {
+    "file": "cedarline__restricted__project-tamarack-memo-final.txt",
+    "title": "Cedarline: Project Tamarack: Executive Memo",
+    "kind": "internal",
+    "orgs": [
+      "cedarline"
+    ],
+    "collection": "Restricted",
+    "original": "originals/cedarline__restricted__project-tamarack-memo-final.docx",
+    "status": "Final",
+    "effective": "2026-12-03",
+    "words": 1505,
+    "fictional": true
+  },
+  {
+    "file": "northbank__engineering__incident-response-runbook.txt",
+    "title": "Northbank Incident Response and On-Call Runbook",
+    "kind": "internal",
+    "orgs": [
+      "northbank"
+    ],
+    "collection": "Engineering",
+    "original": "originals/northbank__engineering__incident-response-runbook.md",
+    "status": "Current",
+    "effective": "2026-04-01",
+    "words": 1413,
+    "fictional": true
+  },
+  {
+    "file": "northbank__finance__budget-fy2027.txt",
+    "title": "Northbank Finance Plan FY2027",
+    "kind": "internal",
+    "orgs": [
+      "northbank"
+    ],
+    "collection": "Finance",
+    "original": "originals/northbank__finance__budget-fy2027.xlsx",
+    "status": "Current",
+    "effective": "2026-10-15",
+    "words": 491,
+    "fictional": true
+  },
+  {
+    "file": "northbank__general__employee-handbook-2025.txt",
+    "title": "Northbank: Employee Handbook 2025",
+    "kind": "internal",
+    "orgs": [
+      "northbank"
+    ],
+    "collection": "General",
+    "original": "originals/northbank__general__employee-handbook-2025.pdf",
+    "status": "Superseded",
+    "effective": "2025-01-01",
+    "pages": 12,
+    "words": 3180,
+    "fictional": true
+  },
+  {
+    "file": "northbank__general__employee-handbook-2026.txt",
+    "title": "Northbank: Employee Handbook 2026",
+    "kind": "internal",
+    "orgs": [
+      "northbank"
+    ],
+    "collection": "General",
+    "original": "originals/northbank__general__employee-handbook-2026.pdf",
+    "status": "Current",
+    "effective": "2026-01-01",
+    "pages": 12,
+    "words": 3193,
+    "fictional": true
+  },
+  {
+    "file": "northbank__general__finance-and-procurement-policy.txt",
+    "title": "Northbank: Travel, Expense and Procurement Policy",
+    "kind": "internal",
+    "orgs": [
+      "northbank"
+    ],
+    "collection": "General",
+    "original": "originals/northbank__general__finance-and-procurement-policy.docx",
+    "status": "Current",
+    "effective": "2026-01-15",
+    "words": 1487,
+    "fictional": true
+  },
+  {
+    "file": "northbank__general__information-security-policy.txt",
+    "title": "Northbank: Information Security Policy",
+    "kind": "internal",
+    "orgs": [
+      "northbank"
+    ],
+    "collection": "General",
+    "original": "originals/northbank__general__information-security-policy.docx",
+    "status": "Current",
+    "effective": "2026-03-15",
+    "words": 1583,
+    "fictional": true
+  },
+  {
+    "file": "northbank__hr__compensation-guide-2025.txt",
+    "title": "Northbank: Compensation and Performance Guide 2025",
+    "kind": "internal",
+    "orgs": [
+      "northbank"
+    ],
+    "collection": "HR",
+    "original": "originals/northbank__hr__compensation-guide-2025.pdf",
+    "status": "Superseded",
+    "effective": "2025-04-01",
+    "pages": 7,
+    "words": 1319,
+    "fictional": true
+  },
+  {
+    "file": "northbank__hr__compensation-guide-2026.txt",
+    "title": "Northbank: Compensation and Performance Guide 2026",
+    "kind": "internal",
+    "orgs": [
+      "northbank"
+    ],
+    "collection": "HR",
+    "original": "originals/northbank__hr__compensation-guide-2026.pdf",
+    "status": "Current",
+    "effective": "2026-04-01",
+    "pages": 7,
+    "words": 1333,
+    "fictional": true
+  },
+  {
+    "file": "northbank__operations__branch-operations-manual.txt",
+    "title": "Northbank: Branch Operations and Continuity Manual",
+    "kind": "internal",
+    "orgs": [
+      "northbank"
+    ],
+    "collection": "Operations",
+    "original": "originals/northbank__operations__branch-operations-manual.pdf",
+    "status": "Current",
+    "effective": "2026-06-01",
+    "pages": 8,
+    "words": 1751,
+    "fictional": true
+  },
+  {
+    "file": "northbank__restricted__project-harbourstone-memo-draft.txt",
+    "title": "Northbank: Project Harbourstone: Board Memo",
+    "kind": "internal",
+    "orgs": [
+      "northbank"
+    ],
+    "collection": "Restricted",
+    "original": "originals/northbank__restricted__project-harbourstone-memo-draft.docx",
+    "status": "Draft",
+    "effective": "2026-11-10",
+    "words": 1634,
+    "fictional": true
+  },
+  {
+    "file": "northbank__restricted__project-harbourstone-memo-final.txt",
+    "title": "Northbank: Project Harbourstone: Board Memo",
+    "kind": "internal",
+    "orgs": [
+      "northbank"
+    ],
+    "collection": "Restricted",
+    "original": "originals/northbank__restricted__project-harbourstone-memo-final.docx",
+    "status": "Final",
+    "effective": "2026-11-24",
+    "words": 1579,
+    "fictional": true
+  }
+]

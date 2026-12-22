@@ -1,0 +1,179 @@
+# Compensation and Performance Guide 2025
+
+Northbank
+
+| Document owner | People Services |
+| Status | Superseded |
+| Effective | 2025-04-01 |
+| Classification | Confidential |
+
+Fictional document written for a software demo. Not real company policy.
+
+## Contents
+
+1. Purpose and access
+
+2. Levels
+
+3. Salary bands
+
+4. Bonuses and equity
+
+5. Salary reviews
+
+6. Performance improvement plans
+
+7. Records and questions
+
+Appendix A. Examples
+
+Appendix B. Revision history
+
+## 1. Purpose and access
+
+### 1.1 Purpose
+
+This guide explains how Northbank sets salaries, bonuses and salary reviews, and how it manages performance concerns. It is written for People Services and for managers who are preparing an offer or a review with People Services.
+
+### 1.2 Who may read it
+
+The guide is Confidential and is shared only within People Services. Managers receive the band for a role when they need it, not the full guide. Employees can ask People Services for the band of their own role at any time and receive an answer within 5 working days.
+
+### 1.3 Pay principles
+
+Pay reflects the role, the level and performance. It does not reflect what a person earned before or how hard they negotiate. People Services never asks a candidate about past pay. Differences in pay between people at the same level must be explained by performance, scarce skills or location, and the reason is recorded.
+
+## 2. Levels
+
+### 2.1 How levels work
+
+Each role has a level that describes the size of the work: how complex it is, how much guidance it needs and how far its effects reach. A level is a property of the role and not a reward for years of service.
+
+| Level | Title | What is expected |
+| E2 | Associate Engineer | Completes defined tasks with help |
+| E3 | Engineer | Delivers features alone and asks for help at the right time |
+| E4 | Senior Engineer | Leads projects within a team and improves how the team works |
+| E5 | Staff Engineer | Solves problems that affect several teams |
+| E6 | Principal Engineer | Sets technical direction for the company |
+
+### 2.2 Changing a level
+
+A change of level needs a written case from the manager, examples from the last 12 months and a review by a panel. The panel meets twice a year, in March and September. A person who is turned down receives written reasons and can be proposed again after six months.
+
+## 3. Salary bands
+
+### 3.1 Technology roles
+
+The bands below are yearly base salaries in Canadian dollars for a full-time employee. They are effective from April 1, 2025.
+
+| Level | Title | Minimum | Midpoint | Maximum |
+| E2 | Associate Engineer | $74,000 | $82,000 | $90,000 |
+| E3 | Engineer | $94,000 | $105,000 | $116,000 |
+| E4 | Senior Engineer | $126,000 | $140,000 | $154,000 |
+| E5 | Staff Engineer | $151,000 | $166,000 | $181,000 |
+| E6 | Principal Engineer | $179,000 | $199,000 | $219,000 |
+
+### 3.2 Business roles
+
+| Level | Title | Minimum | Midpoint | Maximum |
+| B2 | Analyst | $62,000 | $69,000 | $76,000 |
+| B3 | Senior Analyst | $77,000 | $86,000 | $95,000 |
+| B4 | Manager | $97,000 | $109,000 | $121,000 |
+| B5 | Senior Manager | $122,000 | $136,000 | $150,000 |
+
+### 3.3 Location
+
+Bands are the same everywhere in Canada. Employees in Toronto and Vancouver receive a separate city payment of $6,500 per year, which is not part of base salary.
+
+### 3.4 Position in the band
+
+New employees are normally hired between the minimum and the midpoint. A person who fully meets expectations moves toward the midpoint over about three years. Salaries above the midpoint are for sustained strong performance. Nobody is paid below the minimum: a salary that falls below a new minimum is raised on the day the band changes.
+
+### 3.5 Offers outside the band
+
+An offer above the maximum of a band needs approval from the Chief People Officer. The request explains the business need, what the rest of the team earns and how long the difference will last. Fewer than 4 percent of offers should need an exception.
+
+## 4. Bonuses and equity
+
+### 4.1 Target bonus
+
+| Level | Target bonus, percent of base salary |
+| E2 | 7 |
+| E3 | 9 |
+| E4 | 14 |
+| E5 | 18 |
+| E6 | 24 |
+
+### 4.2 How the bonus is calculated
+
+Half of the bonus depends on the bank's results and half on personal performance. The bank factor is set by the Board and ranges from 0 to 150 percent. An employee rated 1 receives no bonus, and one rated 2 receives at most half of the target. Bonuses are paid in the second week of December.
+
+### 4.3 Equity
+
+Northbank does not grant shares or options below vice-president level. All employees can join the share purchase plan, in which the bank adds 50 cents for each dollar saved, up to 6 percent of base salary.
+
+### 4.4 Signing and retention payments
+
+A signing payment of up to $15,000 can be offered when a candidate gives up a bonus elsewhere. It is repaid in full if the person leaves within 12 months. Retention payments are approved by the Chief People Officer and are always confirmed in writing.
+
+## 5. Salary reviews
+
+### 5.1 Timetable
+
+Salaries are reviewed once a year. Managers send proposals in February, the panel meets in March and new salaries start on April 1.
+
+### 5.2 Budget
+
+The budget for increases in 2025 is 3.0 percent of total salaries. Managers divide it by performance and position in the band. An equal increase for everyone is not accepted, because it ignores people who are paid too little for their level.
+
+### 5.3 Guide for increases
+
+| Position in band | Meets expectations | Exceeds expectations |
+| Below the midpoint | 3.5 percent | 5 percent |
+| At or above the midpoint | 2 percent | 3.5 percent |
+
+### 5.4 Fairness check
+
+Before increases are final, People Services compares pay by gender and other groups at the same level. A difference of more than 2 percent that has no recorded reason is corrected from a separate fund, not from the team's budget.
+
+## 6. Performance improvement plans
+
+### 6.1 Before a plan
+
+A plan is started only after the manager has discussed the concern, given examples and allowed time to improve. People Services checks that the concern is not caused by illness, workload or a missing accommodation.
+
+### 6.2 Length and meetings
+
+A performance improvement plan lasts 60 days, with a check-in every 2 weeks. People Services attends the first and last meeting. The plan lists no more than four goals, each with a clear measure and the support that will be given.
+
+### 6.3 Outcomes
+
+At the end, the plan is closed as successful, extended once by up to 30 days, or followed by a decision about the role. A second plan within 18 months needs approval from the regional HR director. A successful plan is removed from the employee's file after 24 months.
+
+### 6.4 Pay during a plan
+
+Salary and benefits do not change during a plan. An increase that falls due is held until the plan ends and is then paid from the original date if the plan was successful.
+
+## 7. Records and questions
+
+### 7.1 Records
+
+People Services keeps offer approvals, panel decisions and exceptions for 7 years. Notes about candidates who were not hired are deleted after 24 months.
+
+### 7.2 Common questions
+
+Can I tell an employee what a colleague earns? No. You can explain the band for a role and how a person moves through it.
+
+Can a manager match an offer from another company? Only through People Services, and only if the new salary is inside the band. An increase given because of a threat to leave usually delays the departure by a few months.
+
+Does time on parental leave affect a review? No. The review looks at the months that were worked, and the increase is the same as it would have been without the leave.
+
+## Appendix A. Examples
+
+Example 1. A senior engineer earns $131,000 and meets expectations. The salary is below the midpoint of the band, so the guide suggests an increase of 3.5 percent.
+
+Example 2. A candidate for an engineer role asks for more than the maximum of level E3. The manager first asks whether the work is really at level E4. If it is not, the offer stays inside the band or goes to the Chief People Officer.
+
+## Appendix B. Revision history
+
+2025 edition, effective 2025-04-01: bands raised by 2 percent.
