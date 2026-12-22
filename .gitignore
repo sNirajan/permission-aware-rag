@@ -1,2 +1,9 @@
 node_modules
 .env
+# Downloaded originals of the public documents
+data/raw/
+eval/.cache/
+# Local working notes and assistant settings
+CLAUDE.md
+.claude/
+docs/archive/enterprise-design/

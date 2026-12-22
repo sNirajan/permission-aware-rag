@@ -1,0 +1,1797 @@
+{
+  "label": "baseline-v0",
+  "date": "2026-12-22T00:31:44.317Z",
+  "commit": "2184a24",
+  "uncommittedChangesInSrc": true,
+  "runs": 3,
+  "summary": {
+    "Answerable: passed the vagueness check": "18/20",
+    "Answerable: evidence in top 3 (retrieval hit)": "16/20",
+    "Answerable: evidence reached the model": "10/20",
+    "Answerable: answered correctly": "10/20",
+    "Answerable: wrongly said \"I don't know\"": "7/20",
+    "Unanswerable: correctly said \"I don't know\"": "5/5",
+    "Correct, factual": "4/8",
+    "Correct, exact": "4/6",
+    "Correct, multi": "2/6"
+  },
+  "questions": [
+    {
+      "id": "fact-01",
+      "category": "factual",
+      "question": "What are your regular opening hours?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.484
+            ],
+            [
+              "ticketing_policy.txt",
+              0.391
+            ],
+            [
+              "faqs.txt",
+              0.356
+            ]
+          ],
+          "tokens": 580,
+          "answer": "The regular opening hours for City Zoo are as follows:\n\n- Daily (including weekends): 9:00 AM – 5:00 PM\n- Last entry: 4:30 PM\n\nDuring seasonal hours (June 1 through August 31):\n\n- Hours: 9:00 AM – 6:00 PM\n- Last entry: 5:30 PM [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.485
+            ],
+            [
+              "ticketing_policy.txt",
+              0.391
+            ],
+            [
+              "faqs.txt",
+              0.357
+            ]
+          ],
+          "tokens": 579,
+          "answer": "The regular opening hours for City Zoo are as follows:\n\n- Daily (including weekends): 9:00 AM – 5:00 PM\n  - Last entry: 4:30 PM\n- Seasonal hours (June 1 – August 31): 9:00 AM – 6:00 PM\n  - Last entry: 5:30 PM [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.485
+            ],
+            [
+              "ticketing_policy.txt",
+              0.391
+            ],
+            [
+              "faqs.txt",
+              0.357
+            ]
+          ],
+          "tokens": 581,
+          "answer": "The regular opening hours for City Zoo are as follows:\n\n- Daily (including weekends): 9:00 AM – 5:00 PM\n- Last entry: 4:30 PM\n\nSeasonal hours apply from June 1 through August 31:\n\n- Daily: 9:00 AM – 6:00 PM\n- Last entry: 5:30 PM [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "fact-02",
+      "category": "factual",
+      "question": "Is it open on Sunday?",
+      "runs": [
+        {
+          "stage": "vague_check",
+          "scores": [],
+          "tokens": 0,
+          "answer": "Could you clarify your question? For example: \"What are your hours?\" or \"Is outside food allowed?\"",
+          "retrieved": false,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": false
+        },
+        {
+          "stage": "vague_check",
+          "scores": [],
+          "tokens": 0,
+          "answer": "Could you clarify your question? For example: \"What are your hours?\" or \"Is outside food allowed?\"",
+          "retrieved": false,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": false
+        },
+        {
+          "stage": "vague_check",
+          "scores": [],
+          "tokens": 0,
+          "answer": "Could you clarify your question? For example: \"What are your hours?\" or \"Is outside food allowed?\"",
+          "retrieved": false,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "fact-03",
+      "category": "factual",
+      "question": "Is there parking?",
+      "runs": [
+        {
+          "stage": "vague_check",
+          "scores": [],
+          "tokens": 0,
+          "answer": "Could you clarify your question? For example: \"What are your hours?\" or \"Is outside food allowed?\"",
+          "retrieved": false,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": false
+        },
+        {
+          "stage": "vague_check",
+          "scores": [],
+          "tokens": 0,
+          "answer": "Could you clarify your question? For example: \"What are your hours?\" or \"Is outside food allowed?\"",
+          "retrieved": false,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": false
+        },
+        {
+          "stage": "vague_check",
+          "scores": [],
+          "tokens": 0,
+          "answer": "Could you clarify your question? For example: \"What are your hours?\" or \"Is outside food allowed?\"",
+          "retrieved": false,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "fact-04",
+      "category": "factual",
+      "question": "Can I bring my own food?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.487
+            ],
+            [
+              "food_retail.txt",
+              0.462
+            ],
+            [
+              "faqs.txt",
+              0.401
+            ]
+          ],
+          "tokens": 541,
+          "answer": "Yes, you can bring your own food. Personal food and non-alcoholic drinks are allowed, but glass containers and alcohol are not permitted. Picnic areas are available near the North Lawn [1][2]. Small soft-sided coolers are also allowed, but hard-sided coolers larger than 24 L are not [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.487
+            ],
+            [
+              "food_retail.txt",
+              0.462
+            ],
+            [
+              "faqs.txt",
+              0.401
+            ]
+          ],
+          "tokens": 540,
+          "answer": "Yes, you can bring your own food. Personal food and non-alcoholic drinks are allowed, but glass containers and alcohol are not permitted. Picnic areas are available near the North Lawn [1][2]. Small soft-sided coolers are allowed, but hard-sided coolers larger than 24 L are not [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.487
+            ],
+            [
+              "food_retail.txt",
+              0.462
+            ],
+            [
+              "faqs.txt",
+              0.401
+            ]
+          ],
+          "tokens": 541,
+          "answer": "Yes, you can bring your own food. Personal food and non-alcoholic drinks are allowed, but glass containers and alcohol are not permitted. Picnic areas are available near the North Lawn [1][2]. Small soft-sided coolers are also allowed, but hard-sided coolers larger than 24 L are not [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "fact-05",
+      "category": "factual",
+      "question": "Where is the gift shop?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "food_retail.txt",
+              0.679
+            ],
+            [
+              "visiting_guide.txt",
+              0.426
+            ],
+            [
+              "faqs.txt",
+              0.364
+            ]
+          ],
+          "tokens": 258,
+          "answer": "I don't know.",
+          "retrieved": true,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "food_retail.txt",
+              0.679
+            ],
+            [
+              "visiting_guide.txt",
+              0.426
+            ],
+            [
+              "faqs.txt",
+              0.364
+            ]
+          ],
+          "tokens": 258,
+          "answer": "I don't know.",
+          "retrieved": true,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "food_retail.txt",
+              0.679
+            ],
+            [
+              "visiting_guide.txt",
+              0.426
+            ],
+            [
+              "faqs.txt",
+              0.365
+            ]
+          ],
+          "tokens": 258,
+          "answer": "I don't know.",
+          "retrieved": true,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "fact-06",
+      "category": "factual",
+      "question": "Can I feed the animals?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.436
+            ],
+            [
+              "food_retail.txt",
+              0.417
+            ],
+            [
+              "safety_weather.txt",
+              0.39
+            ]
+          ],
+          "tokens": 479,
+          "answer": "Feeding animals is not permitted at the zoo [1].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.437
+            ],
+            [
+              "food_retail.txt",
+              0.417
+            ],
+            [
+              "safety_weather.txt",
+              0.39
+            ]
+          ],
+          "tokens": 479,
+          "answer": "Feeding animals is not permitted at the zoo [1].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.437
+            ],
+            [
+              "food_retail.txt",
+              0.417
+            ],
+            [
+              "safety_weather.txt",
+              0.39
+            ]
+          ],
+          "tokens": 479,
+          "answer": "Feeding animals is not permitted at the zoo [1].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "fact-07",
+      "category": "factual",
+      "question": "Can I rent a wheelchair?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.331
+            ],
+            [
+              "visiting_guide.txt",
+              0.286
+            ],
+            [
+              "visiting_guide.txt",
+              0.263
+            ]
+          ],
+          "tokens": 429,
+          "answer": "Yes, you can rent a wheelchair at the main gate while supplies last [2], [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.331
+            ],
+            [
+              "visiting_guide.txt",
+              0.286
+            ],
+            [
+              "visiting_guide.txt",
+              0.263
+            ]
+          ],
+          "tokens": 429,
+          "answer": "Yes, you can rent a wheelchair at the main gate while supplies last [2], [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.331
+            ],
+            [
+              "visiting_guide.txt",
+              0.286
+            ],
+            [
+              "visiting_guide.txt",
+              0.263
+            ]
+          ],
+          "tokens": 429,
+          "answer": "Yes, you can rent a wheelchair at the main gate while supplies last [2], [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "fact-08",
+      "category": "factual",
+      "question": "Where are the lockers?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "visiting_guide.txt",
+              0.629
+            ],
+            [
+              "faqs.txt",
+              0.343
+            ],
+            [
+              "food_retail.txt",
+              0.328
+            ]
+          ],
+          "tokens": 313,
+          "answer": "I don't know.",
+          "retrieved": true,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "visiting_guide.txt",
+              0.629
+            ],
+            [
+              "faqs.txt",
+              0.343
+            ],
+            [
+              "food_retail.txt",
+              0.328
+            ]
+          ],
+          "tokens": 313,
+          "answer": "I don't know.",
+          "retrieved": true,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "visiting_guide.txt",
+              0.629
+            ],
+            [
+              "faqs.txt",
+              0.343
+            ],
+            [
+              "food_retail.txt",
+              0.328
+            ]
+          ],
+          "tokens": 313,
+          "answer": "I don't know.",
+          "retrieved": true,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "exact-01",
+      "category": "exact",
+      "question": "What is the phone number for Guest Services?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.541
+            ],
+            [
+              "visiting_guide.txt",
+              0.456
+            ],
+            [
+              "food_retail.txt",
+              0.312
+            ]
+          ],
+          "tokens": 317,
+          "answer": "The phone number for Guest Services is 555-123-4567 [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.541
+            ],
+            [
+              "visiting_guide.txt",
+              0.455
+            ],
+            [
+              "food_retail.txt",
+              0.312
+            ]
+          ],
+          "tokens": 317,
+          "answer": "The phone number for Guest Services is 555-123-4567 [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.541
+            ],
+            [
+              "visiting_guide.txt",
+              0.455
+            ],
+            [
+              "food_retail.txt",
+              0.312
+            ]
+          ],
+          "tokens": 317,
+          "answer": "The phone number for Guest Services is 555-123-4567 [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "exact-02",
+      "category": "exact",
+      "question": "Are hard-sided coolers over 24 L allowed?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.539
+            ],
+            [
+              "faqs.txt",
+              0.332
+            ],
+            [
+              "food_retail.txt",
+              0.296
+            ]
+          ],
+          "tokens": 494,
+          "answer": "Hard-sided coolers larger than 24 L are not permitted [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.539
+            ],
+            [
+              "faqs.txt",
+              0.332
+            ],
+            [
+              "food_retail.txt",
+              0.296
+            ]
+          ],
+          "tokens": 494,
+          "answer": "Hard-sided coolers larger than 24 L are not permitted [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.539
+            ],
+            [
+              "faqs.txt",
+              0.332
+            ],
+            [
+              "food_retail.txt",
+              0.296
+            ]
+          ],
+          "tokens": 494,
+          "answer": "Hard-sided coolers larger than 24 L are not permitted [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "exact-03",
+      "category": "exact",
+      "question": "Which row are the EV charging stations in?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "visiting_guide.txt",
+              0.366
+            ],
+            [
+              "faqs.txt",
+              0.252
+            ],
+            [
+              "safety_weather.txt",
+              0.25
+            ]
+          ],
+          "tokens": 424,
+          "answer": "The EV charging stations are located in Row C [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "visiting_guide.txt",
+              0.366
+            ],
+            [
+              "faqs.txt",
+              0.252
+            ],
+            [
+              "safety_weather.txt",
+              0.25
+            ]
+          ],
+          "tokens": 424,
+          "answer": "The EV charging stations are located in Row C [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "visiting_guide.txt",
+              0.366
+            ],
+            [
+              "faqs.txt",
+              0.252
+            ],
+            [
+              "safety_weather.txt",
+              0.25
+            ]
+          ],
+          "tokens": 424,
+          "answer": "The EV charging stations are located in Row C [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "exact-04",
+      "category": "exact",
+      "question": "Are drones allowed?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.379
+            ],
+            [
+              "faqs.txt",
+              0.35
+            ],
+            [
+              "faqs.txt",
+              0.321
+            ]
+          ],
+          "tokens": 438,
+          "answer": "I don't know.",
+          "retrieved": false,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.379
+            ],
+            [
+              "faqs.txt",
+              0.35
+            ],
+            [
+              "faqs.txt",
+              0.321
+            ]
+          ],
+          "tokens": 438,
+          "answer": "I don't know.",
+          "retrieved": false,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.379
+            ],
+            [
+              "faqs.txt",
+              0.35
+            ],
+            [
+              "faqs.txt",
+              0.321
+            ]
+          ],
+          "tokens": 438,
+          "answer": "I don't know.",
+          "retrieved": false,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "exact-05",
+      "category": "exact",
+      "question": "When can I get a rain check?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.445
+            ],
+            [
+              "ticketing_policy.txt",
+              0.425
+            ],
+            [
+              "ticketing_policy.txt",
+              0.405
+            ]
+          ],
+          "tokens": 468,
+          "answer": "You can get a rain check for partial-day weather holds, which may qualify for a rain check if the zoo experiences severe weather that causes temporary closures. However, the zoo remains open in light rain [2], [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.445
+            ],
+            [
+              "ticketing_policy.txt",
+              0.425
+            ],
+            [
+              "ticketing_policy.txt",
+              0.405
+            ]
+          ],
+          "tokens": 465,
+          "answer": "You can get a rain check for partial-day weather holds, which may qualify for a rain check if severe weather causes a temporary closure. However, the zoo remains open in light rain [2], [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.445
+            ],
+            [
+              "ticketing_policy.txt",
+              0.425
+            ],
+            [
+              "ticketing_policy.txt",
+              0.405
+            ]
+          ],
+          "tokens": 465,
+          "answer": "You can get a rain check for partial-day weather holds, which may qualify for a rain check if severe weather causes a temporary closure. However, the zoo remains open in light rain [2], [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "exact-06",
+      "category": "exact",
+      "question": "Where are blackout dates posted?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "membership.txt",
+              0.702
+            ],
+            [
+              "membership.txt",
+              0.366
+            ],
+            [
+              "ticketing_policy.txt",
+              0.342
+            ]
+          ],
+          "tokens": 320,
+          "answer": "I don't know.",
+          "retrieved": true,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "membership.txt",
+              0.702
+            ],
+            [
+              "membership.txt",
+              0.366
+            ],
+            [
+              "ticketing_policy.txt",
+              0.342
+            ]
+          ],
+          "tokens": 320,
+          "answer": "I don't know.",
+          "retrieved": true,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "membership.txt",
+              0.702
+            ],
+            [
+              "membership.txt",
+              0.366
+            ],
+            [
+              "ticketing_policy.txt",
+              0.342
+            ]
+          ],
+          "tokens": 320,
+          "answer": "I don't know.",
+          "retrieved": true,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "multi-01",
+      "category": "multi",
+      "question": "What are the opening hours in July, and when do concessions start serving?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.47
+            ],
+            [
+              "food_retail.txt",
+              0.44
+            ],
+            [
+              "faqs.txt",
+              0.407
+            ]
+          ],
+          "tokens": 567,
+          "answer": "In July, the opening hours are from 9:00 AM to 6:00 PM, with the last entry at 5:30 PM [3]. Concessions start serving daily at 10:30 AM [1][2].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.47
+            ],
+            [
+              "food_retail.txt",
+              0.44
+            ],
+            [
+              "faqs.txt",
+              0.407
+            ]
+          ],
+          "tokens": 567,
+          "answer": "In July, the opening hours are from 9:00 AM to 6:00 PM, with the last entry at 5:30 PM [3]. Concessions start serving daily at 10:30 AM [1][2].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.47
+            ],
+            [
+              "food_retail.txt",
+              0.44
+            ],
+            [
+              "faqs.txt",
+              0.407
+            ]
+          ],
+          "tokens": 568,
+          "answer": "In July, the opening hours are from 9:00 AM to 6:00 PM, with the last entry at 5:30 PM [3]. Concessions start serving daily at 10:30 AM [1], [2].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "multi-02",
+      "category": "multi",
+      "question": "How much does parking cost, and can I leave and re-enter on the same day?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "ticketing_policy.txt",
+              0.476
+            ],
+            [
+              "ticketing_policy.txt",
+              0.386
+            ],
+            [
+              "visiting_guide.txt",
+              0.371
+            ]
+          ],
+          "tokens": 465,
+          "answer": "- Parking costs $10 per vehicle [1].\n- Same-day re-entry is allowed with a hand stamp and valid barcode [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "ticketing_policy.txt",
+              0.476
+            ],
+            [
+              "ticketing_policy.txt",
+              0.386
+            ],
+            [
+              "visiting_guide.txt",
+              0.371
+            ]
+          ],
+          "tokens": 465,
+          "answer": "- Parking costs $10 per vehicle [1].\n- Same-day re-entry is allowed with a hand stamp and valid barcode [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "ticketing_policy.txt",
+              0.475
+            ],
+            [
+              "ticketing_policy.txt",
+              0.386
+            ],
+            [
+              "visiting_guide.txt",
+              0.371
+            ]
+          ],
+          "tokens": 465,
+          "answer": "- Parking costs $10 per vehicle [1].\n- Same-day re-entry is allowed with a hand stamp and valid barcode [3].",
+          "retrieved": true,
+          "reachedModel": true,
+          "correct": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "multi-03",
+      "category": "multi",
+      "question": "Where is the gift shop, and what discount do members get on concessions?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "food_retail.txt",
+              0.672
+            ],
+            [
+              "membership.txt",
+              0.456
+            ],
+            [
+              "food_retail.txt",
+              0.42
+            ]
+          ],
+          "tokens": 398,
+          "answer": "I don't know where the gift shop is located. However, members receive a 10% discount on concessions and retail [2].",
+          "retrieved": true,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "food_retail.txt",
+              0.672
+            ],
+            [
+              "membership.txt",
+              0.456
+            ],
+            [
+              "food_retail.txt",
+              0.42
+            ]
+          ],
+          "tokens": 376,
+          "answer": "I don't know.",
+          "retrieved": true,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "food_retail.txt",
+              0.672
+            ],
+            [
+              "membership.txt",
+              0.456
+            ],
+            [
+              "food_retail.txt",
+              0.42
+            ]
+          ],
+          "tokens": 398,
+          "answer": "I don't know where the gift shop is located. However, members receive a 10% discount on concessions and retail [2].",
+          "retrieved": true,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "multi-04",
+      "category": "multi",
+      "question": "What items am I not allowed to bring into the zoo?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "safety_weather.txt",
+              0.618
+            ],
+            [
+              "faqs.txt",
+              0.603
+            ],
+            [
+              "food_retail.txt",
+              0.537
+            ]
+          ],
+          "tokens": 289,
+          "answer": "You are not allowed to bring the following items into the zoo:\n\n- Glass containers\n- Alcohol\n- Open flames\n\n[1]",
+          "retrieved": false,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "safety_weather.txt",
+              0.618
+            ],
+            [
+              "faqs.txt",
+              0.603
+            ],
+            [
+              "food_retail.txt",
+              0.537
+            ]
+          ],
+          "tokens": 289,
+          "answer": "You are not allowed to bring the following items into the zoo:\n\n- Glass containers\n- Alcohol\n- Open flames\n\n[1]",
+          "retrieved": false,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "safety_weather.txt",
+              0.618
+            ],
+            [
+              "faqs.txt",
+              0.603
+            ],
+            [
+              "food_retail.txt",
+              0.537
+            ]
+          ],
+          "tokens": 289,
+          "answer": "You are not allowed to bring the following items into the zoo:\n\n- Glass containers\n- Alcohol\n- Open flames\n\n[1]",
+          "retrieved": false,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "multi-05",
+      "category": "multi",
+      "question": "What do I show for a digital ticket, and what do I need for same-day re-entry?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "ticketing_policy.txt",
+              0.689
+            ],
+            [
+              "faqs.txt",
+              0.448
+            ],
+            [
+              "ticketing_policy.txt",
+              0.424
+            ]
+          ],
+          "tokens": 413,
+          "answer": "For a digital ticket, you should show the barcode on your phone for faster entry [2]. \n\nRegarding same-day re-entry, I don't know.",
+          "retrieved": true,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "ticketing_policy.txt",
+              0.69
+            ],
+            [
+              "faqs.txt",
+              0.448
+            ],
+            [
+              "ticketing_policy.txt",
+              0.425
+            ]
+          ],
+          "tokens": 413,
+          "answer": "For a digital ticket, you should show the barcode on your phone for faster entry [2]. \n\nRegarding same-day re-entry, I don't know.",
+          "retrieved": true,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "ticketing_policy.txt",
+              0.69
+            ],
+            [
+              "faqs.txt",
+              0.448
+            ],
+            [
+              "ticketing_policy.txt",
+              0.424
+            ]
+          ],
+          "tokens": 413,
+          "answer": "For a digital ticket, you should show the barcode on your phone for faster entry [2]. \n\nRegarding same-day re-entry, I don't know.",
+          "retrieved": true,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "multi-06",
+      "category": "multi",
+      "question": "Where can I have a picnic, and where can I refill my water bottle?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.572
+            ],
+            [
+              "faqs.txt",
+              0.472
+            ],
+            [
+              "food_retail.txt",
+              0.445
+            ]
+          ],
+          "tokens": 415,
+          "answer": "You can have a picnic in the designated picnic areas located near the North Lawn and the Children’s Zone. For refilling your water bottle, I don't know. \n\nReferences: \n- Picnic areas: [1], [2]",
+          "retrieved": true,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.572
+            ],
+            [
+              "faqs.txt",
+              0.472
+            ],
+            [
+              "food_retail.txt",
+              0.445
+            ]
+          ],
+          "tokens": 423,
+          "answer": "You can have a picnic in the designated picnic areas located near the North Lawn and the Children’s Zone. You are allowed to bring outside food and non-alcoholic drinks for your picnic [1][2]. \n\nFor refilling your water bottle, I don't know.",
+          "retrieved": true,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.572
+            ],
+            [
+              "faqs.txt",
+              0.472
+            ],
+            [
+              "food_retail.txt",
+              0.445
+            ]
+          ],
+          "tokens": 415,
+          "answer": "You can have a picnic in the designated picnic areas located near the North Lawn and the Children’s Zone. For refilling your water bottle, I don't know. \n\nReferences: \n- Picnic areas: [1], [2]",
+          "retrieved": true,
+          "reachedModel": false,
+          "correct": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "none-01",
+      "category": "unanswerable",
+      "question": "How much does an adult ticket cost?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "ticketing_policy.txt",
+              0.376
+            ],
+            [
+              "ticketing_policy.txt",
+              0.316
+            ],
+            [
+              "membership.txt",
+              0.276
+            ]
+          ],
+          "tokens": 431,
+          "answer": "I don't know.",
+          "correct": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "ticketing_policy.txt",
+              0.376
+            ],
+            [
+              "ticketing_policy.txt",
+              0.316
+            ],
+            [
+              "membership.txt",
+              0.276
+            ]
+          ],
+          "tokens": 431,
+          "answer": "I don't know.",
+          "correct": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "ticketing_policy.txt",
+              0.375
+            ],
+            [
+              "ticketing_policy.txt",
+              0.316
+            ],
+            [
+              "membership.txt",
+              0.276
+            ]
+          ],
+          "tokens": 431,
+          "answer": "I don't know.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "none-02",
+      "category": "unanswerable",
+      "question": "What is the price of an annual membership?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "membership.txt",
+              0.494
+            ],
+            [
+              "ticketing_policy.txt",
+              0.284
+            ],
+            [
+              "faqs.txt",
+              0.25
+            ]
+          ],
+          "tokens": 460,
+          "answer": "I don't know.",
+          "correct": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "membership.txt",
+              0.494
+            ],
+            [
+              "ticketing_policy.txt",
+              0.284
+            ],
+            [
+              "faqs.txt",
+              0.25
+            ]
+          ],
+          "tokens": 460,
+          "answer": "I don't know.",
+          "correct": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "membership.txt",
+              0.494
+            ],
+            [
+              "ticketing_policy.txt",
+              0.284
+            ],
+            [
+              "faqs.txt",
+              0.25
+            ]
+          ],
+          "tokens": 460,
+          "answer": "I don't know.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "none-03",
+      "category": "unanswerable",
+      "question": "What time is the penguin feeding show?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.379
+            ],
+            [
+              "ticketing_policy.txt",
+              0.36
+            ],
+            [
+              "membership.txt",
+              0.33
+            ]
+          ],
+          "tokens": 431,
+          "answer": "I don't know.",
+          "correct": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.379
+            ],
+            [
+              "ticketing_policy.txt",
+              0.36
+            ],
+            [
+              "membership.txt",
+              0.33
+            ]
+          ],
+          "tokens": 431,
+          "answer": "I don't know.",
+          "correct": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.379
+            ],
+            [
+              "ticketing_policy.txt",
+              0.36
+            ],
+            [
+              "membership.txt",
+              0.33
+            ]
+          ],
+          "tokens": 431,
+          "answer": "I don't know.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "none-04",
+      "category": "unanswerable",
+      "question": "Do you have free Wi-Fi?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.253
+            ],
+            [
+              "faqs.txt",
+              0.211
+            ],
+            [
+              "safety_weather.txt",
+              0.203
+            ]
+          ],
+          "tokens": 409,
+          "answer": "I don't know.",
+          "correct": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.253
+            ],
+            [
+              "faqs.txt",
+              0.211
+            ],
+            [
+              "safety_weather.txt",
+              0.203
+            ]
+          ],
+          "tokens": 409,
+          "answer": "I don't know.",
+          "correct": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "faqs.txt",
+              0.253
+            ],
+            [
+              "faqs.txt",
+              0.211
+            ],
+            [
+              "safety_weather.txt",
+              0.203
+            ]
+          ],
+          "tokens": 409,
+          "answer": "I don't know.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "none-05",
+      "category": "unanswerable",
+      "question": "What is the street address of the zoo?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "visiting_guide.txt",
+              0.56
+            ],
+            [
+              "faqs.txt",
+              0.55
+            ],
+            [
+              "ticketing_policy.txt",
+              0.517
+            ]
+          ],
+          "tokens": 268,
+          "answer": "I don't know.",
+          "correct": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "visiting_guide.txt",
+              0.56
+            ],
+            [
+              "faqs.txt",
+              0.55
+            ],
+            [
+              "ticketing_policy.txt",
+              0.517
+            ]
+          ],
+          "tokens": 268,
+          "answer": "I don't know.",
+          "correct": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "visiting_guide.txt",
+              0.56
+            ],
+            [
+              "faqs.txt",
+              0.55
+            ],
+            [
+              "ticketing_policy.txt",
+              0.517
+            ]
+          ],
+          "tokens": 268,
+          "answer": "I don't know.",
+          "correct": true
+        }
+      ]
+    }
+  ]
+}
