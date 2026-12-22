@@ -1,0 +1,97 @@
+# Decisions
+
+Short notes on what we chose and why. Every step updates this file.
+
+**Built** runs today. **Inherited** came with the original demo and was never compared with anything. **Planned** is not built.
+
+## Built
+
+### 1. Reading company files
+
+- **Problem:** search needs text, and a PDF does not say what is a heading or a table.
+- **Chose:** `unpdf` for PDF, `mammoth` for Word, `exceljs` for Excel, plus our own code that keeps headings and tables.
+- **Over:** Docling, a Python tool with layout models. On the same 18 files both gave the same tables and the same score (19 of 20). Ours takes seconds, Docling took about 5 minutes.
+- **Trade-off:** our rules suit simple layouts. Scans stop with an error, because we have no OCR.
+- **Would change if:** we get scanned or complicated files.
+- **What we learned:** the first version lost the rows in Word tables, so an amount was separated from its approver.
+
+### 2. Reading public documents
+
+- **Chose:** the XML of the laws and the web pages of the guidance.
+- **Over:** their PDF versions, where we would have to guess the structure.
+- **Trade-off:** our conversion breaks if a website changes.
+
+### 3. Test documents
+
+- **Chose:** 9 real public documents and 22 fictional ones for two companies. AI wrote the fictional ones.
+- **Why:** a model cannot already know invented facts. With no documents it got 5 of 7 public questions right and 0 of 8 private ones.
+- **Trade-off:** real company files are messier, and there are far more of them.
+
+### 4. Measuring
+
+- **Chose:** fixed questions, run three times against the real app. We record where each one fails: search, relevance check or answer.
+- **Over:** trying questions by hand, or using an AI as the judge.
+- **Why:** our answers are numbers, dates and names, so simple text checks work.
+- **Trade-off:** the question set is small, and we wrote it ourselves.
+
+### 5. Cutting documents into chunks
+
+- **Problem:** the demo cut every 500 characters. A heading and its dates landed in different chunks, and the app answered with the other company's dates.
+- **Chose:** one chunk per section, starting with the document title, year and headings.
+- **Trade-off:** it needs documents with good headings.
+
+| Version | Correct, of 20 |
+|---|---|
+| Every 500 characters, 3 chunks per question | 8 |
+| By section, 3 chunks per question | 16 |
+| By section, 5 chunks per question | 19 |
+
+### 6. Relevance check
+
+- **Problem:** the store returns similarity, where higher is better. The demo treated it as distance and threw away the best matches. The score was 0 of 20.
+- **Chose:** keep matches of 0.3 or more. Unrelated questions reach about 0.29.
+- **Trade-off:** it only stops nonsense. A question on a known topic with no answer still scores high.
+
+### 7. Company switch and current documents only
+
+- **Problem:** "How many vacation days do I get after 10 years?" mixed both companies, and old editions appeared next to new ones.
+- **Chose:** the user picks a company. The search covers only that company and the public documents, and leaves out old editions and drafts.
+- **Result:** the 11 other test questions went from 7 correct to 11. Old and draft text reaching the model went from 13 of 27 questions to 0.
+- **Trade-off:** nobody can ask about an old edition.
+- **Not security:** anyone can press the other button. Real permissions need sign-in (steps 6 and 7).
+
+## The SPIKE story
+
+> "I asked my app about SPIKE, a company that does not exist. It gave a confident answer with sources, using Northbank's vacation numbers. The search had matched the topic, not the company. I learned that a citation shows where a text came from, not that it answers the question. I made it a permanent test."
+
+**Today:** it still fails, and the tests show it. The company switch does not fix it. It also fails the other way: with Northbank chosen, a question about Cedarline gets Northbank's number. The fix is planned for step 8, which checks that the sources support the answer.
+
+## Inherited
+
+- **Vectors in memory:** nothing to install, but every start creates all 4,041 vectors again. Step 4 replaces this.
+- **OpenAI models:** `text-embedding-3-small` for search and `gpt-4o-mini` for answers. Questions and document text go to OpenAI, which a real bank would have to approve.
+
+## Planned
+
+| Step | Plan | Instead of | Why |
+|---|---|---|---|
+| 4 | TypeScript | JavaScript | Mistakes show up before the app runs |
+| 4 | PostgreSQL with pgvector | A separate vector database | Permissions and search in one query |
+| 5 | Search by meaning and exact words | Meaning only | Codes such as `CF-27` may be missed. We will measure it |
+| 6 | Security rules in the database too | Checks in the app only | A forgotten filter returns nothing, not another company's data |
+| 6 | Real accounts for demo users | A switch that changes the name | A shortcut would skip the security we want to show |
+| 7 | Read and write permission per collection | "Admins can do everything" | Managing people is not the same as reading their documents |
+| 8 | Check citations before showing an answer | Trusting the model | See the SPIKE story |
+| 9 | Job table in PostgreSQL | Redis | The document and its job are saved together |
+| 9 | Keep original files, PDF uploads first | Keep only text, all formats | We can process files again, and make one path reliable first |
+| 11 | Trace every step | Log only the answer | To find which step failed |
+| Later | React for the web page | One HTML file | Easier to manage as sign-in and traces are added. The current look is accepted only for now |
+| If needed | Python for reading documents | TypeScript for everything | Better tools for scans and complex layouts. They would share saved data and never call each other |
+
+**Worker crash, in three words:** a **lease** is a claim on a job that expires, so a dead worker does not hold it forever. A **retry** runs the job again. **Idempotent** means running it twice leaves the same result as once.
+
+**Not planned:** multi-factor authentication and custom session control.
+
+## Template
+
+Problem. Chose. Over. Trade-off. Would change if. Scores before and after. Keep it to a few lines.
