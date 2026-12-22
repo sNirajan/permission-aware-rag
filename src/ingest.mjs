@@ -7,9 +7,10 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { Document } from 'langchain/document';
-import { RecursiveCharacterTextSplitter } from 'langchain/text_splitter';
 import { OpenAIEmbeddings } from '@langchain/openai';
 import { MemoryVectorStore } from 'langchain/vectorstores/memory';
+
+import { chunkMarkdown } from './chunk.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -24,25 +25,28 @@ if (files.length === 0) {
   process.exit(1);
 }
 
-let docs = [];
+// 2) Cut each document into sections (see chunk.mjs). The label carries what the
+//    manifest knows: title, and whether it is law, guidance, old or a draft.
+const manifest = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'manifest.json'), 'utf8'));
+const KIND = { law: 'Law', guidance: 'Guidance, not law' };
+const chunks = [];
 for (const f of files) {
+  const info = manifest.find(d => d.file === f);
+  if (!info) throw new Error(`${f} is not in data/manifest.json. Run node scripts/build-corpus.mjs first.`);
+  const facts = [KIND[info.kind], info.status, info.effective && `effective ${info.effective}`].filter(Boolean).join(', ');
   const text = fs.readFileSync(path.join(DATA_DIR, f), 'utf8');
-  // Create one Document per file (good enough for our chunker)
-  docs.push(new Document({ pageContent: text, metadata: { source: f } }));
+  for (const { section, text: pageContent } of chunkMarkdown(text, `${info.title} (${facts})`)) {
+    chunks.push(new Document({ pageContent, metadata: { source: f, section, company: info.kind === 'internal' ? info.orgs[0] : 'public', status: info.status ?? 'Current' } }));
+  }
 }
-console.log(`Loaded ${docs.length} document(s) from ${files.length} file(s).`);
-
-// 2) Chunk (~500 chars with small overlap)
-const splitter = new RecursiveCharacterTextSplitter({ chunkSize: 500, chunkOverlap: 50 });
-const chunks = await splitter.splitDocuments(docs);
-console.log(`Split into ${chunks.length} chunk(s).`);
+console.log(`Split ${files.length} document(s) into ${chunks.length} chunk(s).`);
 
 // 3) (Optional now) Create embeddings + memory store (proves it works end-to-end)
 const embeddings = new OpenAIEmbeddings({ model: 'text-embedding-3-small' });
 await MemoryVectorStore.fromDocuments(chunks, embeddings);
 
 // 4) Save a lightweight snapshot (content + metadata)
-//   Note: We don’t save numeric vectors here—keeps the file small.
+//   Note: We don’t save numeric vectors here, keeps the file small.
 //   ask.mjs will re-embed on load (OK for small projects).
 const snapshot = chunks.map(c => ({ pageContent: c.pageContent, metadata: c.metadata }));
 fs.writeFileSync(INDEX_JSON, JSON.stringify(snapshot, null, 2), 'utf8');

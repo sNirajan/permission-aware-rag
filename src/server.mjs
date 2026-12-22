@@ -15,99 +15,14 @@ import cors from "cors";
 import { ChatOpenAI, OpenAIEmbeddings } from "@langchain/openai";
 import { MemoryVectorStore } from "langchain/vectorstores/memory";
 
+import { COMPANIES, isSearched, isTooShort, relevantDocs } from "./checks.mjs";
+
 // Resolves "where am I?" so we can find index.json and /public
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 // Snapshot created from ingest.mjs
 const INDEX_JSON = path.join(__dirname, "..", "index.json");
-
-// Heuristics: vagueness + low-confidence checks
-const STOPWORDS = new Set([
-  "the",
-  "and",
-  "for",
-  "with",
-  "you",
-  "your",
-  "are",
-  "but",
-  "not",
-  "from",
-  "this",
-  "that",
-  "it",
-  "here",
-  "there",
-  "what",
-  "is",
-  "about",
-  "please",
-  "tell",
-  "me",
-  "a",
-  "an",
-  "of",
-  "to",
-  "in",
-  "on",
-  "at",
-  "by",
-  "be",
-  "we",
-  "they",
-  "i",
-]);
-
-function tokenizeMeaningful(text) {
-  return String(text)
-    .toLowerCase()
-    .replace(/[^a-z0-9\s]/g, " ")
-    .split(/\s+/)
-    .filter((w) => w.length > 2 && !STOPWORDS.has(w));
-}
-
-function isVagueQuestion(q) {
-  const trimmed = q.trim();
-  if (trimmed.length < 8) return true; // very short
-  const lower = trimmed.toLowerCase();
-  if (/\b(this|that|it|here|there|this one)\b/.test(lower)) return true; // deictic
-  return false;
-}
-
-function hasKeywordOverlap(q, passage) {
-  const qWords = new Set(tokenizeMeaningful(q));
-  const pWords = new Set(tokenizeMeaningful(passage));
-  let overlap = 0;
-  for (const w of qWords) if (pWords.has(w)) overlap++;
-  return overlap > 0; // at least 1 meaningful word in common
-}
-
-/*
- * This is NEW: micro synonym/alias expansion to improve recall on common asks
- * - Example: "open on sat?" -> expands to include "saturday weekend"
- * - Example: "bring my car" -> includes "vehicle parking"
- * This does not remove anything; it simply appends helpful terms.
- *  */
-function expandQuestionSynonyms(q) {
-  let out = q;
-  const lower = q.toLowerCase();
-
-  // weekend variants
-  if (/\b(sat|saturday)\b/.test(lower)) out += " saturday weekend";
-  if (/\b(sun|sunday)\b/.test(lower)) out += " sunday weekend";
-  if (/\b(weekend|weekends)\b/.test(lower)) out += " saturday sunday";
-
-  // parking / car
-  if (/\b(car|cars|vehicle|vehicles|drive)\b/.test(lower))
-    out += " parking lot";
-
-  // hours / open / opening
-  if (/\b(open|hours|opening|close|closing)\b/.test(lower))
-    out += " hours open opening times";
-
-  return out;
-}
 
 /**
  * bootstrapStore()
@@ -189,7 +104,7 @@ async function main() {
 
   /**
    * POST /ask
-   * Request body: { question: string }
+   * Request body: { question: string, company: "northbank" | "cedarline" }
    * Response: { answer: string, sources: [{id, source}] }
    */
   app.post("/ask", async (req, res) => {
@@ -198,44 +113,31 @@ async function main() {
       const question = String(req.body?.question || "").trim();
       if (!question) return res.status(400).json({ error: "Missing question" });
 
-      // Guardrail: vague question, asking for clarification
-      if (isVagueQuestion(question)) {
+      const company = req.body?.company;
+      if (!COMPANIES.includes(company)) return res.status(400).json({ error: "Choose a company" });
+
+      // Guardrail: too short to search for
+      if (isTooShort(question)) {
         return res.json({
           answer:
-            'Could you clarify your question? For example: "What are your hours?" or "Is outside food allowed?"',
+            'Could you add a few words? For example: "How many vacation days do I get?"',
           sources: [],
         });
       }
 
-      // NEW: expand synonyms to help recall on common phrasings
-      const expandedQuestion = expandQuestionSynonyms(question);
+      // Retrieving: the filter runs before the ranking, so all K places go to allowed chunks
+      const K = 5; // consider the top few
+      const pairs = await store.similaritySearchWithScore(question, K, (doc) =>
+        isSearched(doc.metadata, company)
+      );
 
-      // Retrieving (vector search + scores)
-      const K = 3; // consider the top few
-      const pairs = await store.similaritySearchWithScore(expandedQuestion, K);
-
-      // Sorts by distance (defensive), take best (lower = closer)
-      pairs.sort((a, b) => a[1] - b[1]);
-
-      const [bestDoc, bestDistance] = pairs[0] || [];
-      // RAISED THRESHOLD: allow near matches like 0.38 into context
-      const COSINE_DISTANCE_MAX = 0.55; // tune 0.45–0.55 for  corpus
-
-      if (!bestDoc || bestDistance > COSINE_DISTANCE_MAX) {
+      // Keeps the chunks that are close enough in meaning, best first
+      const results = relevantDocs(pairs);
+      if (results.length === 0) {
         return res.json({
           answer: "I don't know based on the provided documents.",
           sources: [],
         });
-      }
-
-      // Builds numbered context from the top few within threshold
-      const results = pairs
-        .filter(([, dist]) => dist <= COSINE_DISTANCE_MAX)
-        .slice(0, K)
-        .map(([doc]) => doc);
-      if (results.length === 0 && pairs.length) {
-        // fallback: use the best doc that passed the initial bestDoc check
-        results.push(pairs[0][0]);
       }
 
       // Debug log (keep while tuning, then remove if you want)
