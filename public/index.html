@@ -2,355 +2,345 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8" />
-    <title>RAG Demo</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="light only" />
-    <style>
-        :root {
-            /* Modern green palette */
-            --bg: #f6fbf7;
-            /* page background */
-            --card: #ffffff;
-            /* surface */
-            --text: #0b1f14;
-            /* primary text */
-            --muted: #5b6e62;
-            /* secondary text */
-            --line: #e6efe8;
-            /* borders */
-            --g-600: #16a34a;
-            /* primary */
-            --g-500: #22c55e;
-            /* hover */
-            --g-50: #eaf7ee;
-            /* light wash */
-            --ring: rgba(34, 197, 94, .28);
-            --radius: 16px;
-            --shadow: 0 12px 28px rgba(8, 31, 18, .08);
-        }
+<meta charset="utf-8">
+<title>Ask the documents</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23b3261e'/%3E%3Cpath d='M9 10h14M9 16h14M9 22h8' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(oklch(1 0 0), oklch(.18 0 0));
+  --side: light-dark(oklch(.968 0 0), oklch(.215 0 0));
+  --hover: light-dark(oklch(.93 0 0), oklch(.28 0 0));
+  --ink: light-dark(oklch(.21 0 0), oklch(.94 0 0));
+  --mut: light-dark(oklch(.46 0 0), oklch(.74 0 0));
+  --line: light-dark(oklch(.89 0 0), oklch(.32 0 0));
+  --edge: light-dark(oklch(.62 0 0), oklch(.56 0 0));
+  --red: oklch(.52 .19 27);
+  --red-hover: oklch(.46 .175 27);
+  --sel: light-dark(oklch(.955 .018 27), oklch(.27 .03 27));
+}
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 .875rem/1.45 "Public Sans", system-ui, sans-serif; }
+button, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; padding: 0; text-align: left; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+h1, h2, p, ul, ol { margin: 0; }
+[hidden] { display: none !important; }
+.wrap { max-width: 808px; margin: 0 auto; padding-inline: 24px; }
+.muted { color: var(--mut); }
 
-        * {
-            box-sizing: border-box;
-        }
+/* Company marks: they show at a glance whose document an answer used. */
+.mark { flex: none; width: 20px; height: 20px; border-radius: 4px; background: var(--owner); color: #fff; font-size: .75rem; font-weight: 700; line-height: 20px; text-align: center; }
+.northbank { --owner: oklch(.48 .13 255); }
+.cedarline { --owner: oklch(.47 .09 165); }
+.public { --owner: oklch(.45 0 0); }
 
-        html,
-        body {
-            height: 100%;
-        }
+header { background: var(--side); border-bottom: 1px solid var(--line); padding-block: 14px; }
+header .wrap { display: flex; flex-wrap: wrap; gap: 2px 16px; align-items: baseline; justify-content: space-between; }
+h1 { font-size: 1rem; font-weight: 700; letter-spacing: -.01em; }
 
-        body {
-            margin: 0;
-            font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial;
-            color: var(--text);
-            background:
-                radial-gradient(1000px 500px at 10% -10%, #fff 0%, #f0fbf3 40%, transparent 70%) no-repeat,
-                radial-gradient(900px 480px at 120% 20%, #fff 0%, #eefaf1 40%, transparent 70%) no-repeat,
-                var(--bg);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 6vh 20px;
-        }
+#ask { position: sticky; top: 0; z-index: 1; background: var(--bg); padding-block: 20px 12px; }
+#box { display: flex; gap: 8px; align-items: flex-end; border: 1px solid var(--edge); border-radius: 10px; padding: 6px; }
+#box:focus-within { border-color: var(--ink); outline: 1px solid var(--ink); }
+#q { flex: 1; border: 0; outline: 0; background: none; resize: none; height: 40px; max-height: 136px; padding: 8px 10px; font-size: 1rem; line-height: 1.5; }
+#q::placeholder { color: var(--mut); opacity: 1; }
+#go { min-height: 40px; padding: 0 18px; border-radius: 6px; background: var(--red); color: #fff; font-weight: 600; }
+#go:hover { background: var(--red-hover); }
+#go:disabled { background: var(--hover); color: var(--mut); cursor: default; }
+#company { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; border: 0; margin: 0 0 10px; padding: 0; }
+#company legend { float: left; padding: 0; margin-right: 4px; color: var(--mut); }
+#company label { display: flex; gap: 8px; align-items: center; min-height: 40px; padding: 0 14px 0 10px; border: 1px solid var(--line); border-radius: 6px; font-weight: 600; cursor: pointer; }
+#company label:hover { background: var(--hover); }
+#company label:has(:checked) { border-color: var(--ink); background: var(--side); }
+#company label:has(:focus-visible) { outline: 2px solid var(--ink); outline-offset: 2px; }
+#company input { margin: 0; accent-color: var(--red); }
+#hint { margin-top: 8px; font-size: .8125rem; color: var(--mut); text-wrap: balance; }
 
-        .shell {
-            width: min(940px, 96vw);
-        }
+#examples { padding-block: 20px 48px; }
+#examples h2 { font-size: 1rem; font-weight: 600; margin-bottom: 6px; }
+#examples ul { padding: 0; list-style: none; }
+#examples button { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 12px; width: calc(100% + 20px); margin-inline: -10px; padding: 11px 10px; border-radius: 6px; font-size: 1rem; line-height: 1.4; }
+#examples button:hover:enabled { background: var(--hover); }
+#examples button:disabled { color: var(--mut); cursor: default; }
 
-        .hero {
-            margin-bottom: 18px;
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            flex-wrap: wrap;
-        }
+.turn { padding-block: 20px 28px; overflow-wrap: anywhere; }
+.turn + .turn { border-top: 1px solid var(--line); }
+.turn h2 { display: flex; gap: 10px; align-items: flex-start; font-size: 1rem; font-weight: 600; color: var(--mut); text-wrap: pretty; }
+.answer { margin-top: 8px; font-size: 1.25rem; line-height: 1.5; letter-spacing: -.008em; max-width: 66ch; text-wrap: pretty; }
+.answer ul, .answer ol { padding-left: 26px; margin-block: 8px; }
+.answer li + li { margin-top: 4px; }
+.answer p + p { margin-top: 10px; }
+.answer + .muted { margin-top: 6px; font-size: 1rem; }
+.together { white-space: nowrap; }
+.cite { position: relative; display: inline-block; min-width: 22px; height: 22px; padding: 0 6px; margin-left: 4px; border-radius: 5px; background: var(--hover); font-size: .8125rem; font-weight: 600; line-height: 22px; text-align: center; letter-spacing: 0; vertical-align: 3px; }
+button.cite::after { content: ""; position: absolute; inset: -9px -2px; }
+button.cite:hover { background: var(--line); }
+button.cite[aria-pressed=true] { background: var(--red); color: #fff; }
 
-        /* .brand{
-      width:40px; height:48px; border-radius:14px;
-      background: conic-gradient(from 210deg, var(--g-600), var(--g-500), #6ee7b7, var(--g-600));
-      box-shadow: 0 8px 22px rgba(34, 197, 94, .28);
-    } */
-        h1 {
-            margin: 0;
-            font-size: clamp(22px, 3.2vw, 30px);
-            letter-spacing: -.02em;
-        }
+.sources { list-style: none; padding: 0; margin: 18px -10px 0; }
+.sources li { display: grid; grid-template-columns: 22px 20px minmax(0, 1fr); gap: 10px; padding: 8px 10px; border-radius: 6px; }
+.sources li.on { background: var(--sel); }
+.sources .n { font-weight: 600; text-align: center; }
+.sources b { display: block; font-weight: 600; }
 
-        .sub {
-            margin: 6px 0 0;
-            color: var(--muted);
-            font-size: 14px;
-        }
+.retry { margin-top: 14px; min-height: 40px; padding: 0 14px; border: 1px solid var(--edge); border-radius: 6px; font-weight: 600; }
+.retry:hover:enabled { background: var(--hover); }
+.waiting { margin-top: 14px; display: grid; gap: 12px; }
+.waiting i { height: 16px; border-radius: 4px; background: var(--hover); animation: pulse 1s ease-in-out infinite alternate; }
+.waiting i:last-child { width: 62%; }
+@keyframes pulse { to { opacity: .45; } }
 
-        .card {
-            background: var(--card);
-            border-radius: var(--radius);
-            border: 1px solid var(--line);
-            box-shadow: var(--shadow);
-            overflow: hidden;
-        }
-
-        .bar {
-            padding: 18px;
-            display: flex;
-            gap: 10px;
-            align-items: center;
-            border-bottom: 1px solid var(--line);
-            background:
-                linear-gradient(0deg, #fff, #fff),
-                radial-gradient(800px 200px at 50% -40%, var(--g-50), transparent 55%);
-            background-blend-mode: normal, lighten;
-        }
-
-        .input {
-            flex: 1;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            background: #fff;
-            border: 1px solid var(--line);
-            border-radius: 12px;
-            padding: 10px 12px;
-            transition: border-color .2s, box-shadow .2s, transform .06s;
-        }
-
-        .input:focus-within {
-            border-color: var(--g-600);
-            box-shadow: 0 0 0 4px var(--ring);
-            transform: translateY(-1px);
-        }
-
-        input[type="text"] {
-            width: 100%;
-            border: 0;
-            outline: 0;
-            font-size: 16px;
-            background: transparent;
-            color: var(--text);
-        }
-
-        input::placeholder {
-            color: #93a29a;
-        }
-
-        .btn {
-            border: 0;
-            outline: 0;
-            cursor: pointer;
-            padding: 12px 16px;
-            border-radius: 12px;
-            font-weight: 700;
-            font-size: 14px;
-            letter-spacing: .01em;
-            color: #ffffff;
-            background: var(--g-600);
-            box-shadow: 0 10px 20px rgba(22, 163, 74, .25);
-            transition: transform .06s ease, box-shadow .2s ease, background .2s;
-        }
-
-        .btn:hover {
-            background: var(--g-500);
-            box-shadow: 0 14px 24px rgba(22, 163, 74, .28);
-        }
-
-        .btn:active {
-            transform: translateY(1px);
-        }
-
-        .btn:disabled {
-            opacity: .6;
-            cursor: not-allowed;
-            box-shadow: none;
-        }
-
-        .status {
-            padding: 10px 18px;
-            color: var(--muted);
-            font-size: 14px;
-        }
-
-        .result {
-            display: grid;
-            gap: 10px;
-            padding: 18px;
-            background: linear-gradient(180deg, #ffffff 0%, #fdfefe 100%);
-        }
-
-        .answer {
-            background: #ffffff;
-            border: 1px solid var(--line);
-            border-radius: 14px;
-            padding: 14px 16px;
-            line-height: 1.6;
-            white-space: pre-wrap;
-        }
-
-        .sources {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            align-items: center;
-            color: var(--muted);
-            font-size: 13px;
-        }
-
-        .chip {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background: #f0fbf3;
-            border: 1px solid #e0f3e5;
-            color: #14532d;
-            padding: 6px 10px;
-            border-radius: 999px;
-        }
-
-        .chip b {
-            color: #0f5132;
-        }
-
-        F
-
-        /* Accessibility & polish */
-        button:focus-visible,
-        input:focus-visible {
-            outline: none;
-            box-shadow: 0 0 0 4px var(--ring);
-        }
-
-        ::selection {
-            background: #bbf7d0;
-        }
-
-        .sr-only {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            padding: 0;
-            margin: -1px;
-            overflow: hidden;
-            clip: rect(0, 0, 0, 0);
-            border: 0;
-        }
-
-        .suggestions {
-            margin: 10px 18px 0;
-            /* sits just under the form */
-            padding: 10px 12px;
-            border: 1px solid var(--line);
-            border-radius: 12px;
-            background: #f0fbf3;
-            /* light green wash */
-        }
-
-        .suggestions__text {
-            font-size: 14px;
-            color: var(--muted);
-            line-height: 1.5;
-        }
-
-        .suggestions__text strong {
-            color: #14532d;
-            /* deep green for emphasis */
-            font-weight: 700;
-        }
-    </style>
+@media (max-width: 760px) {
+  .wrap { padding-inline: 16px; }
+  #ask { padding-top: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
 </head>
 
 <body>
-    <div class="shell">
-        <div class="hero" aria-hidden="true">
-            <div class="brand" title="RocketRez"></div>
-            <div>
-                <h1>RocketRez RAG Demo</h1>
-                <p class="sub">Ask guest-facing questions grounded in your docs.</p>
-            </div>
-        </div>
+<header>
+  <div class="wrap">
+    <h1>Ask the documents</h1>
+    <p class="muted">Northbank and Cedarline are fictional. The laws and guidance are real.</p>
+  </div>
+</header>
 
-        <div class="card" role="region" aria-label="Ask a question">
-            <form id="qa" class="bar" novalidate>
-                <label class="sr-only" for="q">Question</label>
-
-                <div class="input">
-                    <input id="q" type="text" placeholder='Ask, e.g., "Does the zoo stay open during rain?"'
-                        autocomplete="off" />
-                </div>
-                <button id="askBtn" class="btn" type="submit" aria-label="Ask">Ask</button>
-            </form>
-
-            <!-- Suggested topics -->
-            <div class="suggestions">
-                <div class="suggestions__text">
-                    Try asking about: <strong>Hours</strong>, <strong>Ticketing & Entry</strong>, <strong>Weather &
-                        Safety</strong>, <strong>Food & Picnic</strong>, <strong>Parking</strong>,
-                    <strong>Accessibility</strong>, <strong>Membership</strong>, <strong>Retail</strong>,
-                    <strong>Map</strong>.
-                </div>
-            </div>
-
-            <div id="status" class="status" aria-live="polite"></div>
-
-            <div class="result">
-                <div id="output" class="answer" style="display:none;"></div>
-                <div id="sources" class="sources" style="display:none;"></div>
-            </div>
-        </div>
+<main>
+  <form id="ask">
+    <div class="wrap">
+      <fieldset id="company">
+        <legend>Search as</legend>
+        <label><input type="radio" name="company" value="northbank" checked><span class="mark northbank" aria-hidden="true">N</span>Northbank</label>
+        <label><input type="radio" name="company" value="cedarline"><span class="mark cedarline" aria-hidden="true">C</span>Cedarline</label>
+      </fieldset>
+      <div id="box">
+        <textarea id="q" rows="1" aria-label="Your question" placeholder="Ask about a policy or rule"></textarea>
+        <button id="go" type="submit" disabled>Ask</button>
+      </div>
+      <p id="hint">Searches current documents of the chosen company, plus public laws and guidance. Not legal, financial or compliance advice.</p>
     </div>
+  </form>
+  <div class="wrap">
+    <div id="log" aria-live="polite"></div>
+    <section id="examples">
+      <h2>Example questions</h2>
+      <ul></ul>
+    </section>
+  </div>
+</main>
 
-    <script>
-        const form = document.getElementById('qa');
-        const q = document.getElementById('q');
-        const btn = document.getElementById('askBtn');
-        const status = document.getElementById('status');
-        const out = document.getElementById('output');
-        const src = document.getElementById('sources');
+<script type="module">
+// Answers and file names come from outside this page. They are only ever added as
+// text (append, textContent), never as HTML, so they cannot run as code.
 
-        form.addEventListener('submit', async (e) => {
-            e.preventDefault();
-            const question = q.value.trim();
-            if (!question) return;
+const OWNERS = {
+  northbank: ["N", "Northbank"],
+  cedarline: ["C", "Cedarline"],
+  public: ["§", "Public"],
+};
+// The company each example is asked as. "public" keeps the chosen company.
+const EXAMPLES = [
+  ["northbank", "How many vacation days do I get after 10 years?"],
+  ["northbank", "How many vacation days does a Northbank employee get after five years, and what is the minimum under the Canada Labour Code?"],
+  ["cedarline", "How quickly must the on-call engineer acknowledge a SEV1 at Cedarline?"],
+  ["cedarline", "How does the Cedarline deadline for answering personal information requests compare with the PIPEDA limit?"],
+  ["cedarline", "What is the dress code?"],
+  ["public", "What overtime rate does the Canada Labour Code require?"],
+];
 
-            btn.disabled = true;
-            status.textContent = 'Thinking…';
-            out.style.display = 'none';
-            src.style.display = 'none';
+// Improves the answers, but is not a permission check: anyone can press either one.
+const chosenCompany = () => form.elements.company.value;
 
-            try {
-                const res = await fetch('/ask', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ question })
-                });
-                const data = await res.json();
+const $ = (id) => document.getElementById(id);
+const form = $("ask"), input = $("q"), button = $("go"), log = $("log");
+let busy = false;
 
-                out.textContent = data.answer || '(No answer)';
-                out.style.display = 'block';
+function el(tag, className, ...children) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  node.append(...children);
+  return node;
+}
 
-                if (data.sources && data.sources.length) {
-                    src.innerHTML = 'Sources: ' + data.sources
-                        .map(s => `<span class="chip"><b>[${s.id}]</b> ${s.source}</span>`)
-                        .join(' ');
-                    src.style.display = 'flex';
-                } else {
-                    src.style.display = 'none'; // hides the label and the area
-                }
-            } catch (err) {
-                out.textContent = 'Error contacting server.';
-                out.style.display = 'block';
-            } finally {
-                btn.disabled = false;
-                status.textContent = '';
-            }
-        });
+function ownerMark(owner) {
+  const mark = el("span", `mark ${owner in OWNERS ? owner : "public"}`, OWNERS[owner]?.[0] ?? "?");
+  mark.setAttribute("aria-hidden", "true");
+  return mark;
+}
 
-        // Enter to submit
-        q.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter' && !e.shiftKey) {
-                e.preventDefault();
-                btn.click();
-            }
-        });
-    </script>
+// "northbank__general__employee-handbook-2026.txt" -> owner, group and title.
+function describeSource(file) {
+  const parts = file.replace(/\.txt$/, "").split("__");
+  if (parts.length !== 3 || !Object.hasOwn(OWNERS, parts[0])) return { owner: "", title: file, detail: "" };
+  const [owner, group, name] = parts;
+  let title = name
+    .replace(/-/g, " ")
+    .replace(/\b(osfi|fintrac|pipeda|pcmltfa|fy\d+)\b/g, (word) => word.toUpperCase())
+    .replace(/\b([be])(\d\d)\b/g, (_, letter, number) => `${letter.toUpperCase()}-${number}`);
+  if (group === "law") title = title.replace(/\b[a-z]/g, (letter) => letter.toUpperCase());
+  const labels = { law: "Law", guidance: "Guidance, not law", hr: "HR" };
+  const detail = labels[group] ?? group[0].toUpperCase() + group.slice(1);
+  return { owner, title: title[0].toUpperCase() + title.slice(1), detail: `${OWNERS[owner][1]}, ${detail}` };
+}
+
+// Adds one line of the answer. [1] becomes a citation and **text** becomes bold.
+function addLine(parent, text, makeCitation) {
+  const tidy = text.replace(/\],\s*(?=\[\d+\])/g, "]");
+  for (const piece of tidy.split(/(\s*\[\d+\]|\*\*[^*]+\*\*)/)) {
+    const cited = piece.match(/^\s*\[(\d+)\]$/);
+    if (piece.startsWith("**") && piece.length > 4) parent.append(el("b", "", piece.slice(2, -2)));
+    else if (!cited) parent.append(piece);
+    else {
+      // Keeps a citation on the same line as the word before it.
+      const last = parent.lastChild;
+      const word = last?.nodeType === Node.TEXT_NODE && last.data.match(/\S+$/);
+      if (word) {
+        last.data = last.data.slice(0, word.index);
+        parent.append(el("span", "together", word[0], makeCitation(Number(cited[1]))));
+      } else (last?.className === "together" ? last : parent).append(makeCitation(Number(cited[1])));
+    }
+  }
+  return parent;
+}
+
+function renderAnswer(answer, sources) {
+  const rows = new Map();
+  const citations = [];
+  const list = el("ul", "sources");
+  for (const { id, source } of sources) {
+    const { owner, title, detail } = describeSource(String(source));
+    const row = el("li", "", el("span", "n", String(id)), ownerMark(owner), el("span", "", el("b", "", title), el("span", "muted", detail)));
+    rows.set(id, row);
+    list.append(row);
+  }
+
+  // Pressing a citation marks its source. The server lists each file once, so a
+  // second citation of the same file has no row of its own and stays plain text.
+  const makeCitation = (id) => {
+    if (!rows.has(id)) return el("span", "cite", String(id));
+    const cite = el("button", "cite", String(id));
+    cite.type = "button";
+    cite.setAttribute("aria-label", `Show source ${id}`);
+    cite.setAttribute("aria-pressed", "false");
+    cite.onclick = () => {
+      const on = cite.getAttribute("aria-pressed") !== "true";
+      for (const c of citations) c.node.setAttribute("aria-pressed", String(on && c.id === id));
+      for (const [rowId, row] of rows) row.classList.toggle("on", on && rowId === id);
+      if (on) rows.get(id).scrollIntoView({ block: "nearest" });
+    };
+    citations.push({ id, node: cite });
+    return cite;
+  };
+
+  const box = el("div", "answer");
+  let openList = null;
+  for (const line of answer.split("\n")) {
+    if (!line.trim()) continue;
+    const item = line.match(/^\s*(?:[-*]|(\d+)\.)\s+(.*)/);
+    if (item) {
+      const tag = item[1] ? "ol" : "ul";
+      if (openList?.localName !== tag) box.append((openList = el(tag)));
+      openList.append(addLine(el("li"), item[2], makeCitation));
+    } else {
+      openList = null;
+      box.append(addLine(el("p"), line, makeCitation));
+    }
+  }
+
+  const nodes = [box];
+  if (/^I don't know/.test(answer)) nodes.push(el("p", "muted", "The documents do not answer this. Check the chosen company, or ask about something else."));
+  if (sources.length) nodes.push(list);
+  return nodes;
+}
+
+function setBusy(on) {
+  busy = on;
+  button.disabled = on || !input.value.trim();
+  for (const b of document.querySelectorAll("#examples button, .retry")) b.disabled = on;
+}
+
+async function askServer(question, company) {
+  let res;
+  try {
+    res = await fetch("/ask", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ question, company }),
+      signal: AbortSignal.timeout(60_000),
+    });
+  } catch (err) {
+    throw new Error(err.name === "TimeoutError" ? "The server took longer than a minute to answer." : "Could not reach the server. Check that npm run serve is still running.");
+  }
+  // The server sends its own errors as { error }, without an answer.
+  const data = await res.json().catch(() => null);
+  if (!res.ok || typeof data?.answer !== "string") throw new Error("The server could not answer this question. The terminal running it shows why.");
+  return data;
+}
+
+async function fill(turn, question, company) {
+  const waiting = el("div", "waiting", el("i"), el("i"));
+  waiting.setAttribute("role", "status");
+  waiting.setAttribute("aria-label", "Searching the documents");
+  const who = ownerMark(company);
+  who.setAttribute("role", "img");
+  who.setAttribute("aria-label", `Asked as ${OWNERS[company][1]}`);
+  who.removeAttribute("aria-hidden");
+  turn.replaceChildren(el("h2", "", who, el("span", "", question)), waiting);
+  setBusy(true);
+  try {
+    const data = await askServer(question, company);
+    waiting.replaceWith(...renderAnswer(data.answer, Array.isArray(data.sources) ? data.sources : []));
+  } catch (err) {
+    const retry = el("button", "retry", "Try again");
+    retry.type = "button";
+    retry.onclick = () => fill(turn, question, company);
+    waiting.replaceWith(el("p", "answer", "No answer this time."), el("p", "muted", err.message), retry);
+  } finally {
+    setBusy(false);
+  }
+}
+
+function ask(text) {
+  const question = text.trim();
+  if (!question || busy) return;
+  const turn = el("section", "turn");
+  log.prepend(turn); // newest first
+  input.value = "";
+  resize();
+  scrollTo({ top: 0 });
+  fill(turn, question, chosenCompany());
+}
+
+function resize() {
+  input.style.height = "40px";
+  if (input.value) input.style.height = `${Math.min(136, input.scrollHeight)}px`;
+  button.disabled = busy || !input.value.trim();
+}
+
+for (const [owner, question] of EXAMPLES) {
+  const example = el("button", "", ownerMark(owner), el("span", "", question));
+  example.type = "button";
+  example.onclick = () => {
+    if (owner !== "public") form.elements.company.value = owner;
+    ask(question);
+  };
+  document.querySelector("#examples ul").append(el("li", "", example));
+}
+input.oninput = resize;
+input.onkeydown = (e) => {
+  if (e.key === "Enter" && !e.shiftKey && !e.isComposing) {
+    e.preventDefault();
+    ask(input.value);
+  }
+};
+form.onsubmit = (e) => {
+  e.preventDefault();
+  ask(input.value);
+};
+</script>
 </body>
 
 </html>
