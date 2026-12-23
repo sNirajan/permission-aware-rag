@@ -10,6 +10,10 @@ npm run eval:closed-book
 
 The first asks 27 questions 3 times and saves `results/<label>.json`. It starts its own servers on ports 3987 to 3989 and stops them afterwards. The second uses the new questions described below. The third asks the same model the same questions with no documents.
 
+## TypeScript (2026-12-23)
+
+Only the language changed, so the scores should not: 19 of 20, 11 of 11 on `held-out.json`, and 5 of 7 refused, the same as before. Results: `step4a-typescript` and `step4a-typescript-held-out`.
+
 ## Company switch and current documents only (2026-12-22)
 
 | | Before | After |
@@ -82,13 +86,13 @@ An earlier corpus of very short company documents gave 2/20 correct and 14/20 re
 
 `questions.json` is the **development set**: 7 public, 8 private, 5 needing two chunks, 7 unanswerable. Tune on it. `held-out.json` has 13 other questions and must never be tuned on. It grows to 25 or more.
 
-- `asker`: who is asking, used to count forbidden text. The app ignores it today.
+- `asker`: who is asking, used to choose the company and to count forbidden text. The app has no sign-in yet.
 - `evidence`: text a retrieved chunk must contain (line breaks and Markdown signs are ignored)
 - `answer`: patterns the answer must match; `not`: a wrong fact from the other organization, an old edition or a draft
 
 ## How it works
 
-`probe.mjs` is loaded into the server process and records the retrieved chunks and the prompt. It does not edit `src/server.mjs`. `embedding-cache.mjs` keeps document vectors in `eval/.cache`, so three servers do not pay to embed the corpus three times. `lib.mjs` holds the scoring rules.
+`probe.mjs` is loaded into the server process and records the retrieved chunks and the prompt. It does not edit `src/server.ts`. `embedding-cache.mjs` keeps document vectors in `eval/.cache`, so three servers do not pay to embed the corpus three times. `lib.mjs` holds the scoring rules.
 
 ## Limits
 

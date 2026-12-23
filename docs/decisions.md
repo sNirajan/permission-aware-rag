@@ -60,6 +60,14 @@ Short notes on what we chose and why. Every step updates this file.
 - **Trade-off:** nobody can ask about an old edition.
 - **Not security:** anyone can press the other button. Real permissions need sign-in (steps 6 and 7).
 
+### 8. TypeScript
+
+- **Problem:** in JavaScript a misspelled field name gives `undefined`, and nobody notices until an answer is wrong.
+- **Chose:** TypeScript for the app, run directly by Node 22, with a separate type check. No build step.
+- **Over:** a build step, or staying with JavaScript.
+- **Trade-off:** types disappear when the app runs. They cannot check what a browser sends, so the server still does.
+- **Result:** same behaviour, same scores (19 of 20 and 11 of 11). The evaluation stayed in JavaScript, so the app and its measuring tool did not change together.
+
 ## The SPIKE story
 
 > "I asked my app about SPIKE, a company that does not exist. It gave a confident answer with sources, using Northbank's vacation numbers. The search had matched the topic, not the company. I learned that a citation shows where a text came from, not that it answers the question. I made it a permanent test."
@@ -75,7 +83,6 @@ Short notes on what we chose and why. Every step updates this file.
 
 | Step | Plan | Instead of | Why |
 |---|---|---|---|
-| 4 | TypeScript | JavaScript | Mistakes show up before the app runs |
 | 4 | PostgreSQL with pgvector | A separate vector database | Permissions and search in one query |
 | 5 | Search by meaning and exact words | Meaning only | Codes such as `CF-27` may be missed. We will measure it |
 | 6 | Security rules in the database too | Checks in the app only | A forgotten filter returns nothing, not another company's data |

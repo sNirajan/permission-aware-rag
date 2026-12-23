@@ -24,7 +24,7 @@ There is no sign-in and there are no permissions yet, so do not deploy it.
 
 ## Stack
 
-* Node.js + Express (server)
+* TypeScript, run directly by Node.js 22.18 or newer, with Express (server)
 * LangChain (orchestration)
 * OpenAI (embeddings and LLM)
 * Embeddings: text-embedding-3-small
@@ -49,7 +49,7 @@ Open `http://localhost:3000` in your browser.
 | Step | What | Status |
 |---|---|---|
 | 1-3 | Evaluation, realistic documents, search fixes | Done |
-| 4 | TypeScript, and PostgreSQL with pgvector | Next |
+| 4 | TypeScript (done), then PostgreSQL with pgvector (next) | In progress |
 | 5 | Hybrid search: meaning and exact words | Planned |
 | 6-7 | Sign-in, separation between companies, document permissions | Planned |
 | 8 | Prompt injection defences and checked citations | Planned |
