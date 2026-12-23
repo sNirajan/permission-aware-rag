@@ -1,0 +1,18 @@
+{
+  // Type checking only. Node runs the .ts files itself and ignores this file.
+  "compilerOptions": {
+    "strict": true,
+    "noEmit": true,
+    "target": "es2023",
+    "module": "nodenext",
+    "types": ["node"],
+    // Node removes types but cannot translate syntax such as enums.
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    // Imports name the real file, for example "./checks.ts".
+    "allowImportingTsExtensions": true,
+    // Do not check the types inside other people's packages.
+    "skipLibCheck": true
+  },
+  "include": ["src", "test"]
+}

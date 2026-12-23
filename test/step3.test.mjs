@@ -4,7 +4,7 @@ import fs from "node:fs";
 import test from "node:test";
 import ExcelJS from "exceljs";
 import { extract, pdfToMarkdown } from "../scripts/extract.mjs";
-import { isSearched, isTooShort, relevantDocs } from "../src/checks.mjs";
+import { isSearched, isTooShort, relevantDocs } from "../src/checks.ts";
 import { chunkMarkdown } from "../src/chunk.mjs";
 
 const original = (name) => extract(name, fs.readFileSync(new URL(`../data/originals/${name}`, import.meta.url)));

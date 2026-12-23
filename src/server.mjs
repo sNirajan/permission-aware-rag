@@ -15,7 +15,7 @@ import cors from "cors";
 import { ChatOpenAI, OpenAIEmbeddings } from "@langchain/openai";
 import { MemoryVectorStore } from "langchain/vectorstores/memory";
 
-import { COMPANIES, isSearched, isTooShort, relevantDocs } from "./checks.mjs";
+import { COMPANIES, isSearched, isTooShort, relevantDocs } from "./checks.ts";
 
 // Resolves "where am I?" so we can find index.json and /public
 const __filename = fileURLToPath(import.meta.url);
