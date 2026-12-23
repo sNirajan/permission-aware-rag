@@ -85,6 +85,7 @@ Short notes on what we chose and why. Every step updates this file.
 | 9 | Job table in PostgreSQL | Redis | The document and its job are saved together |
 | 9 | Keep original files, PDF uploads first | Keep only text, all formats | We can process files again, and make one path reliable first |
 | 11 | Trace every step | Log only the answer | To find which step failed |
+| 13 | Deploy on AWS, only while it is free | Another cloud | I have used AWS before and want the practice. If it would cost money, we move |
 | Later | React for the web page | One HTML file | Easier to manage as sign-in and traces are added. The current look is accepted only for now |
 | If needed | Python for reading documents | TypeScript for everything | Better tools for scans and complex layouts. They would share saved data and never call each other |
 
