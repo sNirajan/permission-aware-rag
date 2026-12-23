@@ -1,5 +1,5 @@
 // Loaded into the server process with `node --import`. It records what the
-// pipeline does, without changing what it does or editing src/server.mjs:
+// pipeline does, without changing what it does or editing src/server.ts:
 // which chunks were retrieved (with scores), and what was sent to the model.
 // The write is synchronous so an event is on disk before the HTTP response.
 import "./embedding-cache.mjs";

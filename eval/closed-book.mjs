@@ -6,7 +6,7 @@ import { ChatOpenAI } from "@langchain/openai";
 import { answerIsCorrect, countPerRun, isRefusal, loadQuestions } from "./lib.mjs";
 
 const RUNS = 3;
-// Same model and temperature as src/server.mjs. Few retries, so failures show quickly.
+// Same model and temperature as src/server.ts. Few retries, so failures show quickly.
 const llm = new ChatOpenAI({ model: "gpt-4o-mini", temperature: 0.2, maxRetries: 2, maxConcurrency: 10 });
 const system = 'You are a concise assistant. Answer from what you know. If you do not know, say: "I don\'t know."';
 

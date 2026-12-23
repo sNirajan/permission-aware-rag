@@ -16,12 +16,13 @@ import { ChatOpenAI, OpenAIEmbeddings } from "@langchain/openai";
 import { MemoryVectorStore } from "langchain/vectorstores/memory";
 
 import { COMPANIES, isSearched, isTooShort, relevantDocs } from "./checks.ts";
+import type { ChunkMetadata, SavedChunk } from "./chunk.ts";
 
 // Resolves "where am I?" so we can find index.json and /public
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-// Snapshot created from ingest.mjs
+// Snapshot created by ingest.ts
 const INDEX_JSON = path.join(__dirname, "..", "index.json");
 
 /**
@@ -41,7 +42,7 @@ async function bootstrapStore() {
   }
 
   // reads the snapshot file (array of { pageContent, metadata })
-  const snapshot = JSON.parse(fs.readFileSync(INDEX_JSON, "utf8"));
+  const snapshot: SavedChunk[] = JSON.parse(fs.readFileSync(INDEX_JSON, "utf8"));
 
   // splits snapshot into parallel arrays for the vector store API
   const texts = snapshot.map((x) => x.pageContent);
@@ -113,8 +114,9 @@ async function main() {
       const question = String(req.body?.question || "").trim();
       if (!question) return res.status(400).json({ error: "Missing question" });
 
-      const company = req.body?.company;
-      if (!COMPANIES.includes(company)) return res.status(400).json({ error: "Choose a company" });
+      // The browser can send anything, and types do not exist at runtime, so check it
+      const company: unknown = req.body?.company;
+      if (typeof company !== "string" || !COMPANIES.includes(company)) return res.status(400).json({ error: "Choose a company" });
 
       // Guardrail: too short to search for
       if (isTooShort(question)) {
@@ -128,7 +130,7 @@ async function main() {
       // Retrieving: the filter runs before the ranking, so all K places go to allowed chunks
       const K = 5; // consider the top few
       const pairs = await store.similaritySearchWithScore(question, K, (doc) =>
-        isSearched(doc.metadata, company)
+        isSearched(doc.metadata as ChunkMetadata, company)
       );
 
       // Keeps the chunks that are close enough in meaning, best first
@@ -174,7 +176,7 @@ Requirements:
       ]);
 
       // Returns a clean JSON shape to the browser
-      let answer = (response.content || "").trim();
+      let answer = response.text.trim();
 
       // NEW: normalize rare "I don't now" typo to "I don't know"
       if (answer.startsWith("I don't now")) {
@@ -187,7 +189,7 @@ Requirements:
        * - Citations look like [1], [2], [3] in the model output.
        * - We parse those indices and keep only those sources.
        *  */
-      let sourcesToShow = [];
+      let sourcesToShow: { id: number; source: string }[] = [];
       if (!answer.startsWith("I don't know")) {
         // Builds the full list (as you had)
         const allSources = results.map((d, i) => ({

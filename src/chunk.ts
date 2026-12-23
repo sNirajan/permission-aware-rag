@@ -4,11 +4,18 @@
 
 const MAX = 1200; // characters of section text in one chunk, without the heading line
 
+// section: the heading right above the text. text: what is searched and sent to the model.
+type Chunk = { section: string; text: string };
+
+// One entry in index.json: ingest.ts writes it and server.ts reads it.
+export type ChunkMetadata = { source: string; section: string; company: string; status: string };
+export type SavedChunk = { pageContent: string; metadata: ChunkMetadata };
+
 // Splits a long section between paragraphs or lines, never inside a table row.
 // A table that continues in the next chunk gets its header row again.
-function splitLong(text, max) {
+function splitLong(text: string, max: number): string[] {
   if (text.length <= max) return [text];
-  const parts = [];
+  const parts: string[] = [];
   let current = "";
   let tableHeader = "";
   let inTable = false;
@@ -40,18 +47,28 @@ function splitLong(text, max) {
 
 // label: what the reader must know about the whole document, such as
 // "Northbank: Employee Handbook 2025 (Superseded, effective 2025-01-01)".
-export function chunkMarkdown(markdown, label, max = MAX) {
-  const chunks = [];
-  const path = []; // the open headings, by level
-  let lines = [];
+export function chunkMarkdown(
+  markdown: string,
+  label: string,
+  max = MAX,
+): Chunk[] {
+  const chunks: Chunk[] = [];
+  const path: string[] = []; // the open headings, by level
+  let lines: string[] = [];
   const close = () => {
-    const text = lines.join("\n").replace(/\n{3,}/g, "\n\n").trim();
+    const text = lines
+      .join("\n")
+      .replace(/\n{3,}/g, "\n\n")
+      .trim();
     lines = [];
     // The label already holds the title, so do not repeat it.
     const headings = path.filter((h) => h && !label.includes(h));
     if (!text || /^(table of )?contents$/i.test(headings.at(-1) ?? "")) return;
     for (const part of splitLong(text, max)) {
-      chunks.push({ section: headings.at(-1) ?? "", text: `${[label, ...headings].join(" > ")}\n${part}` });
+      chunks.push({
+        section: headings.at(-1) ?? "",
+        text: `${[label, ...headings].join(" > ")}\n${part}`,
+      });
     }
   };
   for (const line of markdown.split("\n")) {

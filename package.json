@@ -4,9 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "ingest": "node src/ingest.mjs",
-    "ask": "node src/ask.mjs",
-    "serve": "node src/server.mjs",
+    "ingest": "node src/ingest.ts",
+    "serve": "node src/server.ts",
     "typecheck": "tsc",
     "test": "node --test",
     "eval": "node eval/run.mjs",

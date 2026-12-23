@@ -90,7 +90,7 @@ const probeDir = fs.mkdtempSync(path.join(os.tmpdir(), "rag-eval-"));
 async function runOnce(run) {
   const port = String(BASE_PORT + run);
   const probeFile = path.join(probeDir, `run-${run}.jsonl`);
-  const server = spawn(process.execPath, ["--import", "./eval/probe.mjs", "src/server.mjs"], {
+  const server = spawn(process.execPath, ["--import", "./eval/probe.mjs", "src/server.ts"], {
     cwd: ROOT,
     env: { ...process.env, PORT: port, EVAL_PROBE_FILE: probeFile },
     stdio: ["ignore", "pipe", "pipe"],
