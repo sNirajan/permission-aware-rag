@@ -6,4 +6,5 @@ eval/.cache/
 # Local working notes and assistant settings
 CLAUDE.md
 .claude/
+learning/
 docs/archive/enterprise-design/
