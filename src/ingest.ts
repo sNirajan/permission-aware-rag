@@ -12,6 +12,7 @@ import { OpenAIEmbeddings } from '@langchain/openai';
 
 import { chunkMarkdown, type ChunkMetadata, type SavedChunk } from './chunk.ts';
 import { connect } from './db.ts';
+import { EMBEDDING_MODEL } from './search.ts';
 import { saveDocuments, type StoredDocument } from './store.ts';
 
 // The fields of data/manifest.json that are used here.
@@ -65,11 +66,10 @@ fs.writeFileSync(INDEX_JSON, JSON.stringify(snapshot, null, 2), 'utf8');
 console.log(`Saved ${INDEX_JSON}.`);
 
 // 4) Save everything in Postgres. Only new or changed text gets a new vector.
-const MODEL = 'text-embedding-3-small';
-const embeddings = new OpenAIEmbeddings({ model: MODEL });
+const embeddings = new OpenAIEmbeddings({ model: EMBEDDING_MODEL });
 const pool = connect();
 try {
-  const r = await saveDocuments(pool, documents, { model: MODEL, embed: texts => embeddings.embedDocuments(texts) });
+  const r = await saveDocuments(pool, documents, { model: EMBEDDING_MODEL, embed: texts => embeddings.embedDocuments(texts) });
   console.log(`Postgres: ${r.unchanged} document(s) unchanged, ${r.saved} saved, ${r.removed} removed.`);
   console.log(`Vectors: ${r.embedded} made, ${r.reused} reused.`);
 } finally {

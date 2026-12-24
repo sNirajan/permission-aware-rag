@@ -1,18 +1,13 @@
 // Tests against a real Postgres, in a separate database that is made and removed here.
 // They use made-up vectors, so they cost nothing. Usage: npm run test:db
-import "dotenv/config";
 import assert from "node:assert/strict";
 import { after, before, beforeEach, test } from "node:test";
-import { connect, migrate } from "../../src/db.ts";
+import { migrate } from "../../src/db.ts";
 import { searchChunks } from "../../src/search.ts";
 import { saveDocuments } from "../../src/store.ts";
+import { doc, makeDatabase, vectorOf } from "./helpers.mjs";
 
-const NAME = "rag_test";
-const url = new URL(process.env.DATABASE_URL);
-const admin = connect(url.href);
-url.pathname = `/${NAME}`;
-const testUrl = url.href;
-let db;
+let db, drop;
 
 // One vector for each text, and a count of how many were made.
 const embedder = (model = "model-a") => {
@@ -22,11 +17,10 @@ const embedder = (model = "model-a") => {
     seen,
     embed: async (texts) => {
       seen.push(...texts);
-      return texts.map((t) => Array.from({ length: 1536 }, (_, i) => Math.sin((i + 1) * ([...t].reduce((n, c) => (n * 31 + c.charCodeAt(0)) % 9973, 7) + 1))));
+      return texts.map(vectorOf);
     },
   };
 };
-const doc = (tenant, file, texts, status = "Current") => ({ tenant, file, title: file, status, chunks: texts.map((content, i) => ({ section: `S${i}`, content })) });
 const NORTH = doc("northbank", "handbook.txt", ["north vacation", "north sick leave", "north dress code"]);
 const CEDAR = doc("cedarline", "handbook.txt", ["cedar vacation", "cedar sick leave"]);
 const LAW = doc("public", "law.txt", ["law vacation"]);
@@ -38,20 +32,14 @@ const refused = (sql, code) => assert.rejects(db.query(sql), (e) => e.code === c
 const NOT_NULL = "23502", FOREIGN_KEY = "23503", UNIQUE = "23505", CHECK = "23514", BAD_VECTOR = "22000";
 
 before(async () => {
-  await admin.query(`drop database if exists ${NAME} with (force)`);
-  await admin.query(`create database ${NAME}`);
-  db = connect(testUrl);
+  ({ db, drop } = await makeDatabase("rag_test_store"));
   assert.deepEqual(await migrate(db), ["001_documents_and_chunks.sql"]);
 });
 beforeEach(async () => {
   await db.query("delete from documents");
   await saveDocuments(db, ALL, embedder());
 });
-after(async () => {
-  await db?.end();
-  await admin.query(`drop database if exists ${NAME} with (force)`);
-  await admin.end();
-});
+after(() => drop?.());
 
 test("migrations run once", async () => {
   assert.deepEqual(await migrate(db), []);
