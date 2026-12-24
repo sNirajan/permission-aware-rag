@@ -91,6 +91,20 @@ Short notes on what we chose and why. Every step updates this file.
 
 - **Learned:** the evaluation first marked a correct Terra answer as wrong, and one run secretly used the old model. We fixed both. Check the test, not only the app.
 
+### 11. Documents and vectors in PostgreSQL (step 4b, part 1)
+
+- **Problem:** every start pays to make the same 4,041 vectors again, and only our code stops bad data.
+- **Chose:** three tables (`tenants`, `documents`, `chunks`) in PostgreSQL 17 with pgvector.
+  - "Public" is a real owner. A missing owner is an error, never public text.
+  - Each chunk repeats its owner, so row-level security can protect the text itself. A foreign key on both columns keeps it equal to the document's owner.
+  - Search is exact, with no vector index. An index is faster on millions of rows but can miss matches.
+- **Over:** a separate vector database, where permissions and text would live in two systems.
+- **Repeating ingest is safe:** each document keeps a hash of its text. Same hash and same model: skipped. One changed section: one new vector.
+- **Trade-off:** ingest now needs the database to be running. Search takes 42 ms instead of 23 ms in memory, out of about 850 ms for an answer.
+- **Result:** the same top 5 in the same order for 40 of 40 questions. A second ingest made 0 vectors and changed 0 rows. The data survived a restart, a sudden kill and a new container.
+- **Learned:** OpenAI does not return exactly the same vector for the same text each time. That is one more reason to store vectors, and to compare results, not raw numbers.
+- **Not done yet:** the app still searches in memory until part 2. The database user is a superuser, which skips row-level security, so step 6 needs a separate role for the app.
+
 ## The SPIKE story
 
 > "I asked my app about SPIKE, a company that does not exist. It gave a confident answer with sources, using Northbank's vacation numbers. The search had matched the topic, not the company. I learned that a citation shows where a text came from, not that it answers the question. I made it a permanent test."
@@ -99,7 +113,7 @@ Short notes on what we chose and why. Every step updates this file.
 
 ## Inherited
 
-- **Vectors in memory:** nothing to install, but every start creates all 4,041 vectors again. Step 4 replaces this.
+- **Vectors in memory:** nothing to install, but every start creates all 4,041 vectors again. They are now stored in PostgreSQL too, and the app moves to them in step 4b, part 2.
 - **OpenAI models:** `text-embedding-3-small` for search and `gpt-6-luna` for answers. Questions and document text go to OpenAI, which a real bank would have to approve.
 
 ## Planned

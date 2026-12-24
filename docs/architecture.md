@@ -4,7 +4,7 @@ The diagram under "Target" shows what is built and what is planned. The roadmap 
 
 ## Today
 
-`ingest.ts` splits `data/*.txt` into 4,041 chunks, one per section, and saves their text in `index.json`. `server.ts` embeds them into memory at startup. `POST /ask` then runs:
+`ingest.ts` splits `data/*.txt` into 4,041 chunks, one per section, and saves their text in `index.json`, and their text and vectors in PostgreSQL. `server.ts` does not use PostgreSQL yet: it embeds the text into memory at startup. `POST /ask` then runs:
 
 question + chosen company → length check → embed → top 5 chunks from that company and the public documents, current versions only → relevance check → gpt-6-luna → answer with sources
 
@@ -12,7 +12,7 @@ Known problems:
 
 | Problem | Effect | Fixed in step |
 |---|---|---|
-| Vectors live in memory. | Every restart pays to embed everything again. | 4 |
+| Vectors live in memory. | Every restart pays to embed everything again. The vectors are stored in PostgreSQL, but the app does not read them yet. | 4 |
 | No login, rate limit or question-length limit. | Anyone who can reach the server can spend the OpenAI budget. | 6 |
 | An answer can be about the wrong company and still have citations. | "Vacation after 10 years at SPIKE", a company that does not exist, gets Northbank's number. With Northbank chosen, a question about Cedarline gets Northbank's number too. | 8 |
 | No permissions at all. The company switch only improves answers. | Anyone can choose either company, and restricted documents of the chosen company reach the model for everyone. | 6, 7 |
@@ -64,11 +64,11 @@ flowchart TB
     CH[Cut into sections]:::built
     EM[Turn chunks into vectors]:::built
     DB[(Today: index.json and memory)]:::built
-    PG[(PostgreSQL + pgvector<br/>step 4)]:::plan
+    PG[(PostgreSQL + pgvector)]:::built
 
     UP --> FS --> Q --> W --> EX
     CMD --> EX --> CH --> EM --> DB
-    EM -.-> PG
+    EM --> PG
     classDef built fill:#d8f0df,stroke:#2e7d4f,color:#143d26
     classDef plan fill:#f2f2f2,stroke:#777,color:#333,stroke-dasharray:5 4
 ```
@@ -106,6 +106,36 @@ One codebase, one database, two processes (API and worker).
 | PostgreSQL job table, not Redis | Document and job are saved in one transaction, and there is no extra service | Lower throughput than a dedicated queue |
 | OpenAI SDK and plain SQL replace LangChain | Every step is visible, testable and explainable | We write a little more code |
 | Evaluate before changing retrieval | Shows whether a change helped | 25 questions is a small sample |
+
+## Tables
+
+```mermaid
+erDiagram
+    tenants ||--o{ documents : owns
+    documents ||--o{ chunks : "is cut into"
+    tenants {
+        text id PK "northbank, cedarline, public"
+    }
+    documents {
+        bigint id PK
+        text tenant_id FK "never empty"
+        text file "unique for each tenant"
+        text status "Current, Final, Draft, Superseded"
+        text content_hash "unchanged: ingest skips it"
+        text embedding_model "changed: new vectors"
+    }
+    chunks {
+        bigint id PK
+        bigint document_id FK "together with tenant_id"
+        text tenant_id FK "must equal the document's"
+        int position
+        text section
+        text content
+        vector embedding "1,536 numbers"
+    }
+```
+
+The tables are created by the numbered files in `db/migrations`. An applied file must not be edited: `npm run db:migrate` refuses it. Add a new file instead. Row-level security is not switched on yet (step 6), but a test proves these tables support it.
 
 ## Not built
 
