@@ -1,5 +1,6 @@
 // Prepares the documents: reads data/*.txt, cuts them into chunks and saves them in
-// index.json, which server.ts loads at startup. Run it with: npm run ingest
+// index.json, which server.ts loads at startup, and in Postgres, where the search
+// moves next. Run it with: npm run ingest
 
 import 'dotenv/config';
 import fs from 'node:fs';
@@ -8,9 +9,10 @@ import { fileURLToPath } from 'node:url';
 
 import { Document } from 'langchain/document';
 import { OpenAIEmbeddings } from '@langchain/openai';
-import { MemoryVectorStore } from 'langchain/vectorstores/memory';
 
 import { chunkMarkdown, type ChunkMetadata, type SavedChunk } from './chunk.ts';
+import { connect } from './db.ts';
+import { saveDocuments, type StoredDocument } from './store.ts';
 
 // The fields of data/manifest.json that are used here.
 type ManifestEntry = {
@@ -40,25 +42,36 @@ if (files.length === 0) {
 const manifest: ManifestEntry[] = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'manifest.json'), 'utf8'));
 const KIND = { law: 'Law', guidance: 'Guidance, not law', internal: '' };
 const chunks: Document<ChunkMetadata>[] = [];
+const documents: StoredDocument[] = [];
 for (const f of files) {
   const info = manifest.find(d => d.file === f);
   if (!info) throw new Error(`${f} is not in data/manifest.json. Run node scripts/build-corpus.mjs first.`);
   const facts = [KIND[info.kind], info.status, info.effective && `effective ${info.effective}`].filter(Boolean).join(', ');
   const text = fs.readFileSync(path.join(DATA_DIR, f), 'utf8');
-  for (const { section, text: pageContent } of chunkMarkdown(text, `${info.title} (${facts})`)) {
-    chunks.push(new Document({ pageContent, metadata: { source: f, section, company: info.kind === 'internal' ? info.orgs[0] : 'public', status: info.status ?? 'Current' } }));
+  const company = info.kind === 'internal' ? info.orgs[0] : 'public';
+  const status = info.status ?? 'Current';
+  const sections = chunkMarkdown(text, `${info.title} (${facts})`);
+  for (const { section, text: pageContent } of sections) {
+    chunks.push(new Document({ pageContent, metadata: { source: f, section, company, status } }));
   }
+  documents.push({ tenant: company, file: f, title: info.title, status, chunks: sections.map(s => ({ section: s.section, content: s.text })) });
 }
 console.log(`Split ${files.length} document(s) into ${chunks.length} chunk(s).`);
 
-// 3) (Optional now) Create embeddings + memory store (proves it works end-to-end)
-const embeddings = new OpenAIEmbeddings({ model: 'text-embedding-3-small' });
-await MemoryVectorStore.fromDocuments(chunks, embeddings);
-
-// 4) Save a lightweight snapshot (content + metadata)
-//   Note: We don’t save numeric vectors here, keeps the file small.
-//   server.ts embeds the text again at every start, until step 4b stores the vectors.
+// 3) Save the text and labels for the server, which still makes its own vectors at
+//    every start. That ends when the server searches in Postgres (step 4b, part 2).
 const snapshot: SavedChunk[] = chunks.map(c => ({ pageContent: c.pageContent, metadata: c.metadata }));
 fs.writeFileSync(INDEX_JSON, JSON.stringify(snapshot, null, 2), 'utf8');
+console.log(`Saved ${INDEX_JSON}.`);
 
-console.log(` Snapshot saved to ${INDEX_JSON}.`);
+// 4) Save everything in Postgres. Only new or changed text gets a new vector.
+const MODEL = 'text-embedding-3-small';
+const embeddings = new OpenAIEmbeddings({ model: MODEL });
+const pool = connect();
+try {
+  const r = await saveDocuments(pool, documents, { model: MODEL, embed: texts => embeddings.embedDocuments(texts) });
+  console.log(`Postgres: ${r.unchanged} document(s) unchanged, ${r.saved} saved, ${r.removed} removed.`);
+  console.log(`Vectors: ${r.embedded} made, ${r.reused} reused.`);
+} finally {
+  await pool.end();
+}
