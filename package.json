@@ -6,8 +6,12 @@
   "scripts": {
     "ingest": "node src/ingest.ts",
     "serve": "node src/server.ts",
+    "db:up": "docker compose up -d --wait && npm run db:migrate",
+    "db:migrate": "node scripts/migrate.mjs",
     "typecheck": "tsc",
-    "test": "node --test",
+    "test": "node --test \"test/*.test.mjs\"",
+    "test:db": "node --test \"test/db/*.test.mjs\"",
+    "db:compare": "node eval/compare-search.mjs",
     "eval": "node eval/run.mjs",
     "eval:closed-book": "node eval/closed-book.mjs"
   },
@@ -21,12 +25,14 @@
     "cors": "^2.8.5",
     "dotenv": "^17.2.2",
     "express": "^5.1.0",
-    "langchain": "^0.3.37"
+    "langchain": "^0.3.37",
+    "pg": "^8.23.1"
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/node": "^22.20.8",
+    "@types/pg": "^8.23.1",
     "docx": "^9.19.0",
     "exceljs": "^4.4.0",
     "mammoth": "^1.13.1",

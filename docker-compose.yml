@@ -1,0 +1,23 @@
+# The local database. Start it with: npm run db:up
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg17
+    environment:
+      POSTGRES_USER: rag_owner
+      POSTGRES_DB: rag
+      # From .env, which git ignores. Without it, Docker refuses to start.
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    ports:
+      # 127.0.0.1: only this computer can connect, not the whole network.
+      - "127.0.0.1:5434:5432"
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rag_owner -d rag"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  # Lives outside the container, so the data stays when the container is replaced.
+  db-data:
