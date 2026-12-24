@@ -2,22 +2,24 @@
 // pipeline does, without changing what it does or editing src/server.ts:
 // which chunks were retrieved (with scores), and what was sent to the model.
 // The write is synchronous so an event is on disk before the HTTP response.
-import "./embedding-cache.mjs";
 import fs from "node:fs";
 import { ChatOpenAI } from "@langchain/openai";
-import { MemoryVectorStore } from "langchain/vectorstores/memory";
+import pg from "pg";
 
 const record = (event) =>
   fs.appendFileSync(process.env.EVAL_PROBE_FILE, JSON.stringify(event) + "\n");
 
-const search = MemoryVectorStore.prototype.similaritySearchVectorWithScore;
-MemoryVectorStore.prototype.similaritySearchVectorWithScore = async function (...args) {
-  const pairs = await search.apply(this, args);
-  record({
-    type: "retrieval",
-    chunks: pairs.map(([doc, score]) => ({ source: doc.metadata.source, score, text: doc.pageContent })),
-  });
-  return pairs;
+// The search is the only query that returns a similarity.
+const query = pg.Pool.prototype.query;
+pg.Pool.prototype.query = async function (...args) {
+  const result = await query.apply(this, args);
+  if (result.fields.some((f) => f.name === "similarity")) {
+    record({
+      type: "retrieval",
+      chunks: result.rows.map((r) => ({ source: r.source, score: r.similarity, text: r.content })),
+    });
+  }
+  return result;
 };
 
 // To compare answer models, EVAL_MODEL replaces the app's model, and EVAL_EFFORT says how

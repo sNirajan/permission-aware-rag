@@ -32,6 +32,9 @@ function score(q, answer, events) {
   // Without this, a setting that does not work would compare a model with itself.
   const wanted = process.env.EVAL_MODEL;
   if (llm && wanted && !llm.model?.startsWith(wanted)) throw new Error(`Asked for ${wanted}, but ${llm.model} answered`);
+  // The recorder listens for the search. If the search changes and the recorder does not,
+  // every question would look like a retrieval failure.
+  if (llm && !retrieval) throw new Error(`${q.id}: the model answered, but no search was recorded`);
   const result = {
     // Where the pipeline stopped.
     stage: llm ? "model" : retrieval ? "gate_refused" : "length_check",

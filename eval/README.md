@@ -93,7 +93,7 @@ An earlier corpus of very short company documents gave 2/20 correct and 14/20 re
 
 ## PostgreSQL search (step 4b, part 1)
 
-`npm run db:compare` runs all 40 questions through the search in PostgreSQL and the search the app uses today. Measured on 2026-12-24, on a laptop, one search at a time:
+`npm run db:compare` runs all 40 questions through the search in PostgreSQL and the old in-memory search that it replaced. Measured on 2026-12-24, on a laptop, one search at a time:
 
 | | Result |
 |---|---|
@@ -102,7 +102,7 @@ An earlier corpus of very short company documents gave 2/20 correct and 14/20 re
 | Search in PostgreSQL | 42 ms typical, slowest 5% from 46 ms |
 | Search in memory | 23 ms typical |
 
-The small difference comes from OpenAI, not from the search: sending the same text again gives a slightly different vector for about half of the chunks. Search time is without the call to OpenAI. We add a vector index only when search time becomes a real part of the answer time, which is about 850 ms today.
+The small difference comes from OpenAI, not from the search: sending the same text again gives a slightly different vector for about half of the chunks. Search time is without the call to OpenAI. Part 2 repeated the comparison through the running app: again 40 of 40, and the same scores. We add a vector index only when search time becomes a real part of the answer time, which is about 850 ms today.
 
 ## Questions
 
@@ -114,7 +114,7 @@ The small difference comes from OpenAI, not from the search: sending the same te
 
 ## How it works
 
-`probe.mjs` is loaded into the server process and records the retrieved chunks and the prompt. It does not edit `src/server.ts`. `embedding-cache.mjs` keeps document vectors in `eval/.cache`, so three servers do not pay to embed the corpus three times. `lib.mjs` holds the scoring rules.
+`probe.mjs` is loaded into the server process and records the retrieved chunks and the prompt. It does not edit `src/server.ts`. If the model answers without a recorded search, the run stops. `embedding-cache.mjs` keeps vectors for the old in-memory search, and is only used by `db:compare`. `lib.mjs` holds the scoring rules.
 
 ## Limits
 

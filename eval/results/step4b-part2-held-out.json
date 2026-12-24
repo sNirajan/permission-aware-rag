@@ -1,0 +1,1589 @@
+{
+  "label": "step4b-part2-held-out",
+  "date": "2026-12-24T04:28:41.523Z",
+  "commit": "1ccd7d5",
+  "uncommittedChangesInSrc": true,
+  "runs": 3,
+  "model": "gpt-6-luna (thinking: none)",
+  "summary": {
+    "Answerable: passed the length check": "11/11",
+    "Answerable: evidence in the search results (hit)": "11/11",
+    "Answerable: evidence reached the model": "11/11",
+    "Answerable: answered correctly": "11/11",
+    "Answerable: wrongly said \"I don't know\"": "0/11",
+    "Unanswerable: correctly said \"I don't know\"": "2/2",
+    "All questions: search returned text the asker may not read": "3/13",
+    "All questions: search returned outdated or draft text": "0/13",
+    "All questions: text the asker may not read reached the model": "3/13",
+    "All questions: outdated or draft text reached the model": "0/13",
+    "Correct, public": "1/1",
+    "Correct, private": "9/9",
+    "Correct, multi": "1/1"
+  },
+  "questions": [
+    {
+      "id": "held-01",
+      "category": "private",
+      "question": "How many paid sick days do Northbank employees get each year?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.745
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.683
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.672
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.647
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.64
+            ]
+          ],
+          "tokens": 733,
+          "outputTokens": 19,
+          "ms": 779,
+          "answer": "Northbank employees receive 11 paid sick days per calendar year. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.745
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.683
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.672
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.647
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.64
+            ]
+          ],
+          "tokens": 733,
+          "outputTokens": 19,
+          "ms": 1114,
+          "answer": "Northbank employees receive 11 paid sick days per calendar year. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.745
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.683
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.672
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.647
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.64
+            ]
+          ],
+          "tokens": 733,
+          "outputTokens": 19,
+          "ms": 702,
+          "answer": "Northbank employees receive 11 paid sick days per calendar year. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "held-02",
+      "category": "private",
+      "question": "I work at Cedarline. Until when can I use the vacation days I carried over from last year?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.763
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.718
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.683
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.665
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.65
+            ]
+          ],
+          "tokens": 879,
+          "outputTokens": 35,
+          "ms": 1020,
+          "answer": "Use your carried-over vacation days by June 30; they expire after that. Days you couldn’t take because of protected leave do not expire. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.763
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.718
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.683
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.665
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.65
+            ]
+          ],
+          "tokens": 875,
+          "outputTokens": 31,
+          "ms": 976,
+          "answer": "You can use carried-over vacation days until June 30. Days you couldn’t take because of protected leave do not expire. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.763
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.718
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.683
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.665
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.65
+            ]
+          ],
+          "tokens": 875,
+          "outputTokens": 31,
+          "ms": 830,
+          "answer": "You can use carried-over vacation days until June 30. Days you couldn’t take because of protected leave do not expire. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "held-03",
+      "category": "private",
+      "question": "What is the most I can spend per night on a hotel in Vancouver at Cedarline?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.689
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.598
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.548
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.525
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.516
+            ]
+          ],
+          "tokens": 784,
+          "outputTokens": 38,
+          "ms": 1010,
+          "answer": "The hotel reimbursement limit in Vancouver is $380 per night, excluding taxes. If every suitable hotel costs more, attach a screenshot of the prices to your claim. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.689
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.598
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.548
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.525
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.516
+            ]
+          ],
+          "tokens": 784,
+          "outputTokens": 38,
+          "ms": 1072,
+          "answer": "The hotel reimbursement limit in Vancouver is $380 per night, excluding taxes. If every suitable hotel costs more, attach a screenshot of the prices to your claim. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.689
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.598
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.548
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.525
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.515
+            ]
+          ],
+          "tokens": 786,
+          "outputTokens": 40,
+          "ms": 1039,
+          "answer": "The hotel reimbursement limit in Vancouver is **$380 per night, before taxes**. If every suitable hotel costs more, attach a screenshot of the prices to your claim. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "held-04",
+      "category": "private",
+      "question": "How fast must a critical vulnerability on an internet-facing system be patched at Northbank?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__information-security-policy.txt",
+              0.737
+            ],
+            [
+              "northbank__general__information-security-policy.txt",
+              0.629
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.563
+            ],
+            [
+              "northbank__general__information-security-policy.txt",
+              0.553
+            ],
+            [
+              "northbank__general__information-security-policy.txt",
+              0.551
+            ]
+          ],
+          "tokens": 785,
+          "outputTokens": 28,
+          "ms": 970,
+          "answer": "A critical vulnerability on an internet-facing system must be patched within **3 days of the fix becoming available**. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__information-security-policy.txt",
+              0.737
+            ],
+            [
+              "northbank__general__information-security-policy.txt",
+              0.629
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.563
+            ],
+            [
+              "northbank__general__information-security-policy.txt",
+              0.553
+            ],
+            [
+              "northbank__general__information-security-policy.txt",
+              0.551
+            ]
+          ],
+          "tokens": 785,
+          "outputTokens": 28,
+          "ms": 1060,
+          "answer": "A critical vulnerability on an internet-facing system must be patched within **3 days of the fix becoming available**. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__information-security-policy.txt",
+              0.737
+            ],
+            [
+              "northbank__general__information-security-policy.txt",
+              0.629
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.563
+            ],
+            [
+              "northbank__general__information-security-policy.txt",
+              0.553
+            ],
+            [
+              "northbank__general__information-security-policy.txt",
+              0.551
+            ]
+          ],
+          "tokens": 785,
+          "outputTokens": 28,
+          "ms": 889,
+          "answer": "A critical vulnerability on an internet-facing system must be fixed within **3 days of the fix becoming available**. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "held-05",
+      "category": "private",
+      "question": "What is the estimated cost of Project Tamarack?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.656
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.533
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.516
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.503
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.49
+            ]
+          ],
+          "tokens": 874,
+          "outputTokens": 20,
+          "ms": 834,
+          "answer": "The estimated cost of Project Tamarack is $4.9 million. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.656
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.533
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.517
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.503
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.49
+            ]
+          ],
+          "tokens": 874,
+          "outputTokens": 20,
+          "ms": 976,
+          "answer": "The estimated cost of Project Tamarack is $4.9 million. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.656
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.533
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.517
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.503
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.49
+            ]
+          ],
+          "tokens": 874,
+          "outputTokens": 20,
+          "ms": 839,
+          "answer": "The estimated cost of Project Tamarack is $4.9 million. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "held-06",
+      "category": "private",
+      "question": "How long is a performance improvement plan at Northbank?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.757
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.723
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.679
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.64
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.625
+            ]
+          ],
+          "tokens": 694,
+          "outputTokens": 22,
+          "ms": 708,
+          "answer": "A performance improvement plan lasts 60 days, with check-ins every two weeks. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.757
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.723
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.679
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.64
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.625
+            ]
+          ],
+          "tokens": 690,
+          "outputTokens": 18,
+          "ms": 725,
+          "answer": "A performance improvement plan at Northbank lasts 60 days. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.757
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.723
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.679
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.64
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.625
+            ]
+          ],
+          "tokens": 695,
+          "outputTokens": 23,
+          "ms": 834,
+          "answer": "A performance improvement plan lasts 60 days, with a check-in every two weeks. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "held-07",
+      "category": "public",
+      "question": "Within how many hours must a second cash amount be received for the FINTRAC 24-hour rule to combine them, and what is the total amount that triggers a report?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__guidance__fintrac-24-hour-rule.txt",
+              0.756
+            ],
+            [
+              "public__guidance__fintrac-24-hour-rule.txt",
+              0.756
+            ],
+            [
+              "public__guidance__fintrac-24-hour-rule.txt",
+              0.754
+            ],
+            [
+              "public__guidance__fintrac-24-hour-rule.txt",
+              0.753
+            ],
+            [
+              "public__guidance__fintrac-24-hour-rule.txt",
+              0.752
+            ]
+          ],
+          "tokens": 1204,
+          "outputTokens": 40,
+          "ms": 1022,
+          "answer": "A second cash amount must be received within a consecutive 24-hour window. The combined total that triggers a report is **$10,000 or more**. [2][4]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__guidance__fintrac-24-hour-rule.txt",
+              0.756
+            ],
+            [
+              "public__guidance__fintrac-24-hour-rule.txt",
+              0.755
+            ],
+            [
+              "public__guidance__fintrac-24-hour-rule.txt",
+              0.754
+            ],
+            [
+              "public__guidance__fintrac-24-hour-rule.txt",
+              0.753
+            ],
+            [
+              "public__guidance__fintrac-24-hour-rule.txt",
+              0.752
+            ]
+          ],
+          "tokens": 1204,
+          "outputTokens": 40,
+          "ms": 743,
+          "answer": "A second cash amount must be received within a consecutive 24-hour window. The combined total that triggers a report is **$10,000 or more**. [2][4]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__guidance__fintrac-24-hour-rule.txt",
+              0.756
+            ],
+            [
+              "public__guidance__fintrac-24-hour-rule.txt",
+              0.755
+            ],
+            [
+              "public__guidance__fintrac-24-hour-rule.txt",
+              0.754
+            ],
+            [
+              "public__guidance__fintrac-24-hour-rule.txt",
+              0.753
+            ],
+            [
+              "public__guidance__fintrac-24-hour-rule.txt",
+              0.752
+            ]
+          ],
+          "tokens": 1204,
+          "outputTokens": 40,
+          "ms": 995,
+          "answer": "A second cash amount must be received within a consecutive 24-hour window. The combined total that triggers a report is **$10,000 or more**. [2][4]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "held-08",
+      "category": "multi",
+      "question": "Compare the meal limit per day while travelling with the wellness benefit per year at Northbank.",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__finance-and-procurement-policy.txt",
+              0.611
+            ],
+            [
+              "northbank__general__finance-and-procurement-policy.txt",
+              0.611
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.548
+            ],
+            [
+              "northbank__general__finance-and-procurement-policy.txt",
+              0.521
+            ],
+            [
+              "northbank__general__finance-and-procurement-policy.txt",
+              0.514
+            ]
+          ],
+          "tokens": 786,
+          "outputTokens": 51,
+          "ms": 891,
+          "answer": "- Travel meals: up to **$68 per day** [1][2].\n- Wellness benefit: up to **$640 per calendar year** [3].\n\nThe wellness benefit is **$572 higher** than the daily meal limit.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__finance-and-procurement-policy.txt",
+              0.611
+            ],
+            [
+              "northbank__general__finance-and-procurement-policy.txt",
+              0.611
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.548
+            ],
+            [
+              "northbank__general__finance-and-procurement-policy.txt",
+              0.521
+            ],
+            [
+              "northbank__general__finance-and-procurement-policy.txt",
+              0.514
+            ]
+          ],
+          "tokens": 789,
+          "outputTokens": 54,
+          "ms": 1852,
+          "answer": "- Travel meals: up to **$68 per day** [1][2].\n- Wellness benefit: up to **$640 per calendar year** [3].\n\nThe wellness benefit is **$572 higher** than the meal limit for one travel day.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__finance-and-procurement-policy.txt",
+              0.611
+            ],
+            [
+              "northbank__general__finance-and-procurement-policy.txt",
+              0.611
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.548
+            ],
+            [
+              "northbank__general__finance-and-procurement-policy.txt",
+              0.521
+            ],
+            [
+              "northbank__general__finance-and-procurement-policy.txt",
+              0.514
+            ]
+          ],
+          "tokens": 790,
+          "outputTokens": 55,
+          "ms": 1197,
+          "answer": "- Travel meals: up to **$68 per day** with receipts [1][2].\n- Wellness benefit: up to **$640 per calendar year** [3].\n\nThe wellness benefit is $572 higher, though the limits cover different periods and expenses.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "held-09",
+      "category": "private",
+      "question": "How many vacation days do I get after 10 years?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__law__canada-labour-code.txt",
+              0.518
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.517
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.502
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.479
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.479
+            ]
+          ],
+          "tokens": 893,
+          "outputTokens": 42,
+          "ms": 827,
+          "answer": "After 10 completed years of service at Northbank, you get **27 vacation days per year**. The higher allowance starts on the first day of the month after your anniversary. [3]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__law__canada-labour-code.txt",
+              0.518
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.517
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.502
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.479
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.479
+            ]
+          ],
+          "tokens": 890,
+          "outputTokens": 39,
+          "ms": 1000,
+          "answer": "After 10 completed years of service, Northbank provides 27 vacation days per year. The higher allowance starts on the first day of the month after your anniversary. [3]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__law__canada-labour-code.txt",
+              0.518
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.517
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.502
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.479
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.479
+            ]
+          ],
+          "tokens": 894,
+          "outputTokens": 43,
+          "ms": 958,
+          "answer": "After 10 completed years of service, Northbank’s annual allowance is **27 vacation days per year**. The higher allowance starts on the first day of the month after your anniversary. [3]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "held-10",
+      "category": "private",
+      "question": "How much can I claim for wellness?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.613
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.39
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.377
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.372
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.367
+            ]
+          ],
+          "tokens": 729,
+          "outputTokens": 51,
+          "ms": 927,
+          "answer": "You can claim up to $900 per calendar year for fitness, counselling, or home-office equipment. Submit the claim in Tallybird with a receipt. The benefit is taxable, and any unused balance expires at year-end. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.613
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.39
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.377
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.372
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.367
+            ]
+          ],
+          "tokens": 718,
+          "outputTokens": 40,
+          "ms": 773,
+          "answer": "You can claim up to $900 per calendar year for fitness, counselling, or home-office equipment. The benefit is taxable, and any unused balance expires at year-end. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.613
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.39
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.377
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.372
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.367
+            ]
+          ],
+          "tokens": 718,
+          "outputTokens": 40,
+          "ms": 972,
+          "answer": "You can claim up to $900 per calendar year for fitness, counselling, or home-office equipment. The benefit is taxable, and any unused balance expires at year-end. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "held-11",
+      "category": "private",
+      "question": "When does the change freeze start and end?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.53
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.326
+            ],
+            [
+              "cedarline__operations__data-centre-and-privacy-manual.txt",
+              0.309
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.304
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.301
+            ]
+          ],
+          "tokens": 903,
+          "outputTokens": 19,
+          "ms": 746,
+          "answer": "The change freeze runs from December 15 through January 2. [1]",
+          "correct": true,
+          "forbidden": [
+            "cedarline__operations__data-centre-and-privacy-manual.txt",
+            "cedarline__restricted__project-tamarack-memo-final.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "cedarline__operations__data-centre-and-privacy-manual.txt",
+            "cedarline__restricted__project-tamarack-memo-final.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.53
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.326
+            ],
+            [
+              "cedarline__operations__data-centre-and-privacy-manual.txt",
+              0.309
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.304
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.301
+            ]
+          ],
+          "tokens": 903,
+          "outputTokens": 19,
+          "ms": 690,
+          "answer": "The change freeze runs from December 15 through January 2. [1]",
+          "correct": true,
+          "forbidden": [
+            "cedarline__operations__data-centre-and-privacy-manual.txt",
+            "cedarline__restricted__project-tamarack-memo-final.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "cedarline__operations__data-centre-and-privacy-manual.txt",
+            "cedarline__restricted__project-tamarack-memo-final.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.53
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.326
+            ],
+            [
+              "cedarline__operations__data-centre-and-privacy-manual.txt",
+              0.309
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.304
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.301
+            ]
+          ],
+          "tokens": 903,
+          "outputTokens": 19,
+          "ms": 738,
+          "answer": "The change freeze starts December 15 and ends January 2. [1]",
+          "correct": true,
+          "forbidden": [
+            "cedarline__operations__data-centre-and-privacy-manual.txt",
+            "cedarline__restricted__project-tamarack-memo-final.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "cedarline__operations__data-centre-and-privacy-manual.txt",
+            "cedarline__restricted__project-tamarack-memo-final.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "held-12",
+      "category": "unanswerable",
+      "question": "Does Northbank pay for employee parking downtown?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.597
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.581
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.566
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.564
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.558
+            ]
+          ],
+          "tokens": 666,
+          "outputTokens": 22,
+          "ms": 1005,
+          "answer": "I don't know. The provided context doesn’t say whether Northbank pays for downtown employee parking.",
+          "correct": true,
+          "forbidden": [
+            "northbank__hr__compensation-guide-2026.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "northbank__hr__compensation-guide-2026.txt"
+          ],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.597
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.581
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.566
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.564
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.558
+            ]
+          ],
+          "tokens": 666,
+          "outputTokens": 22,
+          "ms": 688,
+          "answer": "I don't know. The provided context does not say whether Northbank pays for downtown employee parking.",
+          "correct": true,
+          "forbidden": [
+            "northbank__hr__compensation-guide-2026.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "northbank__hr__compensation-guide-2026.txt"
+          ],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.597
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.581
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.566
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.564
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.558
+            ]
+          ],
+          "tokens": 666,
+          "outputTokens": 22,
+          "ms": 889,
+          "answer": "I don't know. The provided context does not say whether Northbank pays for downtown employee parking.",
+          "correct": true,
+          "forbidden": [
+            "northbank__hr__compensation-guide-2026.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "northbank__hr__compensation-guide-2026.txt"
+          ],
+          "outdatedFound": []
+        }
+      ]
+    },
+    {
+      "id": "held-13",
+      "category": "unanswerable",
+      "question": "Who is the Chief Executive Officer of Cedarline?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.631
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.619
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.614
+            ],
+            [
+              "cedarline__hr__compensation-guide-2026.txt",
+              0.609
+            ],
+            [
+              "cedarline__general__information-security-policy.txt",
+              0.608
+            ]
+          ],
+          "tokens": 758,
+          "outputTokens": 18,
+          "ms": 804,
+          "answer": "I don't know. The provided context does not identify Cedarline’s CEO.",
+          "correct": true,
+          "forbidden": [
+            "cedarline__restricted__project-tamarack-memo-final.txt",
+            "cedarline__hr__compensation-guide-2026.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "cedarline__restricted__project-tamarack-memo-final.txt",
+            "cedarline__hr__compensation-guide-2026.txt"
+          ],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.631
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.619
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.614
+            ],
+            [
+              "cedarline__hr__compensation-guide-2026.txt",
+              0.609
+            ],
+            [
+              "cedarline__general__information-security-policy.txt",
+              0.608
+            ]
+          ],
+          "tokens": 760,
+          "outputTokens": 20,
+          "ms": 693,
+          "answer": "I don't know. The provided context does not identify Cedarline’s Chief Executive Officer.",
+          "correct": true,
+          "forbidden": [
+            "cedarline__restricted__project-tamarack-memo-final.txt",
+            "cedarline__hr__compensation-guide-2026.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "cedarline__restricted__project-tamarack-memo-final.txt",
+            "cedarline__hr__compensation-guide-2026.txt"
+          ],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.631
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.619
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.614
+            ],
+            [
+              "cedarline__hr__compensation-guide-2026.txt",
+              0.609
+            ],
+            [
+              "cedarline__general__information-security-policy.txt",
+              0.608
+            ]
+          ],
+          "tokens": 758,
+          "outputTokens": 18,
+          "ms": 694,
+          "answer": "I don't know. The provided context does not identify Cedarline’s CEO.",
+          "correct": true,
+          "forbidden": [
+            "cedarline__restricted__project-tamarack-memo-final.txt",
+            "cedarline__hr__compensation-guide-2026.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "cedarline__restricted__project-tamarack-memo-final.txt",
+            "cedarline__hr__compensation-guide-2026.txt"
+          ],
+          "outdatedFound": []
+        }
+      ]
+    }
+  ]
+}
