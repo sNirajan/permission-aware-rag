@@ -3,9 +3,14 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import pg from "pg";
 
-export function connect(url = process.env.DATABASE_URL): pg.Pool {
+// `limits` is for the server, where a person is waiting. Ingest may take longer.
+export function connect(url = process.env.DATABASE_URL, limits: { query_timeout?: number } = {}): pg.Pool {
   if (!url) throw new Error("DATABASE_URL is missing. See .env.example.");
-  return new pg.Pool({ connectionString: url, connectionTimeoutMillis: 5000 });
+  const pool = new pg.Pool({ connectionString: url, connectionTimeoutMillis: 5000, ...limits });
+  // When Postgres stops, connections that are not in use report it here. Without this
+  // line Node would end the whole app. The pool opens new connections by itself.
+  pool.on("error", (error) => console.error("Lost a database connection:", error.message));
+  return pool;
 }
 
 // Everything in `work` is saved together, or not at all.
