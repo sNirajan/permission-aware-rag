@@ -17,9 +17,9 @@ There is no sign-in and there are no permissions yet, so do not deploy it.
 
 ## How It Works
 
-1. **Ingest**: `npm run ingest` reads `data/*.txt`, splits them into sections, and saves them to `index.json` and to PostgreSQL. Unchanged documents are skipped, so running it again costs nothing.
-2. **Serve**: `npm run serve` embeds the chunks into memory and starts an Express server with an `/ask` endpoint.
-3. **Retrieve**: The five closest chunks from the chosen company and the public documents are kept if they are similar enough.
+1. **Ingest**: `npm run ingest` reads `data/*.txt`, splits them into sections, and saves the text and vectors in PostgreSQL. Unchanged documents are skipped, so running it again costs nothing.
+2. **Serve**: `npm run serve` checks the database and starts an Express server with an `/ask` endpoint.
+3. **Retrieve**: One SQL query finds the five closest chunks from the chosen company and the public documents. They are kept if they are similar enough.
 4. **Generate**: LLM produces an answer using only the retrieved context and cites the sources.
 
 ## Stack
@@ -29,7 +29,7 @@ There is no sign-in and there are no permissions yet, so do not deploy it.
 * OpenAI (embeddings and LLM)
 * Embeddings: text-embedding-3-small
 * LLM: gpt-6-luna (OpenAI)
-* PostgreSQL 17 with pgvector, in Docker. It stores the documents and vectors. The app still searches in LangChain's memory store; that moves next.
+* PostgreSQL 17 with pgvector, in Docker. It stores the documents and vectors, and does the search.
 * HTML/CSS frontend
 
 ## Running the Project
@@ -43,7 +43,7 @@ npm run serve
 
 First copy `.env.example` to `.env` and fill in your OpenAI key and a database password. Git ignores `.env`. Docker must be running.
 
-`npm test` runs the unit tests, and `npm run test:db` tests the tables and the ingest in a separate test database.
+`npm test` runs the unit tests, and `npm run test:db` tests the tables, the ingest and the server in separate test databases, with a fake OpenAI.
 
 Open `http://localhost:3000` in your browser.
 
@@ -52,7 +52,7 @@ Open `http://localhost:3000` in your browser.
 | Step | What | Status |
 |---|---|---|
 | 1-3 | Evaluation, realistic documents, search fixes | Done |
-| 4 | TypeScript (done), PostgreSQL with pgvector (documents stored, search moves next) | In progress |
+| 4 | TypeScript (done), PostgreSQL with pgvector (done), LangChain removed (next) | In progress |
 | 5 | Hybrid search: meaning and exact words | Planned |
 | 6-7 | Sign-in, separation between companies, document permissions | Planned |
 | 8 | Prompt injection defences and checked citations | Planned |

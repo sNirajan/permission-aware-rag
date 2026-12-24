@@ -4,7 +4,7 @@ The diagram under "Target" shows what is built and what is planned. The roadmap 
 
 ## Today
 
-`ingest.ts` splits `data/*.txt` into 4,041 chunks, one per section, and saves their text in `index.json`, and their text and vectors in PostgreSQL. `server.ts` does not use PostgreSQL yet: it embeds the text into memory at startup. `POST /ask` then runs:
+`ingest.ts` splits `data/*.txt` into 4,041 chunks, one per section, and saves their text and vectors in PostgreSQL, where `server.ts` searches. A copy of the text goes to `index.json`, which only the evaluation reads. `POST /ask` then runs:
 
 question + chosen company → length check → embed → top 5 chunks from that company and the public documents, current versions only → relevance check → gpt-6-luna → answer with sources
 
@@ -12,7 +12,7 @@ Known problems:
 
 | Problem | Effect | Fixed in step |
 |---|---|---|
-| Vectors live in memory. | Every restart pays to embed everything again. The vectors are stored in PostgreSQL, but the app does not read them yet. | 4 |
+| The app connects to PostgreSQL as a superuser. | Row-level security would be skipped, and a bug in the app could change any table. | 6 |
 | No login, rate limit or question-length limit. | Anyone who can reach the server can spend the OpenAI budget. | 6 |
 | An answer can be about the wrong company and still have citations. | "Vacation after 10 years at SPIKE", a company that does not exist, gets Northbank's number. With Northbank chosen, a question about Cedarline gets Northbank's number too. | 8 |
 | No permissions at all. The company switch only improves answers. | Anyone can choose either company, and restricted documents of the chosen company reach the model for everyone. | 6, 7 |
@@ -32,8 +32,8 @@ flowchart TB
     QE[Turn the question into a vector]:::built
     VS[Vector search: chosen company and public,<br/>current versions only]:::built
     KS[Keyword search<br/>step 5]:::plan
-    DB[(Today: index.json and memory)]:::built
-    PG[(PostgreSQL + pgvector, step 4<br/>row-level security: steps 6 and 7)]:::plan
+    PG[(PostgreSQL + pgvector)]:::built
+    RLS[Row-level security<br/>steps 6 and 7]:::plan
     FU[Fuse both rankings<br/>step 5]:::plan
     RC[Relevance check]:::built
     LLM[OpenAI writes the answer<br/>from the chunks it is given]:::built
@@ -43,9 +43,9 @@ flowchart TB
     U --> AUTHN --> AUTHZ --> QE
     QE --> VS --> FU
     QE --> KS --> FU
-    DB --- VS
-    PG -.-|only permitted chunks| VS
-    PG -.-|only permitted chunks| KS
+    PG --- VS
+    PG -.- KS
+    RLS -.-|only permitted chunks| PG
     FU --> RC --> LLM --> CV --> A
     classDef built fill:#d8f0df,stroke:#2e7d4f,color:#143d26
     classDef plan fill:#f2f2f2,stroke:#777,color:#333,stroke-dasharray:5 4
@@ -63,12 +63,10 @@ flowchart TB
     EX[Extract text, headings and tables]:::built
     CH[Cut into sections]:::built
     EM[Turn chunks into vectors]:::built
-    DB[(Today: index.json and memory)]:::built
     PG[(PostgreSQL + pgvector)]:::built
 
     UP --> FS --> Q --> W --> EX
-    CMD --> EX --> CH --> EM --> DB
-    EM --> PG
+    CMD --> EX --> CH --> EM --> PG
     classDef built fill:#d8f0df,stroke:#2e7d4f,color:#143d26
     classDef plan fill:#f2f2f2,stroke:#777,color:#333,stroke-dasharray:5 4
 ```

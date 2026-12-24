@@ -103,7 +103,16 @@ Short notes on what we chose and why. Every step updates this file.
 - **Trade-off:** ingest now needs the database to be running. Search takes 42 ms instead of 23 ms in memory, out of about 850 ms for an answer.
 - **Result:** the same top 5 in the same order for 40 of 40 questions. A second ingest made 0 vectors and changed 0 rows. The data survived a restart, a sudden kill and a new container.
 - **Learned:** OpenAI does not return exactly the same vector for the same text each time. That is one more reason to store vectors, and to compare results, not raw numbers.
-- **Not done yet:** the app still searches in memory until part 2. The database user is a superuser, which skips row-level security, so step 6 needs a separate role for the app.
+- **Not done yet:** the database user is a superuser, which skips row-level security, so step 6 needs a separate role for the app.
+
+### 12. The app searches in PostgreSQL (step 4b, part 2)
+
+- **Problem:** the app still made 4,041 vectors at every start, and kept its own copy of the documents in memory.
+- **Chose:** one vector for each question, then one SQL query. The app checks the database when it starts, and refuses to run if it is off, empty, or filled by another embedding model.
+- **When the database fails:** the user gets an error (HTTP 503), never "I don't know". "The search is broken" and "the documents do not say" are different facts. The app keeps running and recovers by itself.
+- **Trade-off:** no database, no answers. Before, the app could run alone.
+- **Result:** 0 vectors at start, and ready in about 1 second. Same 5 chunks in the same order for 40 of 40 questions through the running app. Same scores (19 of 20 and 11 of 11).
+- **Learned:** a new test passed but could never fail, because its fake text was dropped before the check. We now break the code on purpose to see that the tests notice. They caught 5 of 5 bugs.
 
 ## The SPIKE story
 
@@ -113,7 +122,6 @@ Short notes on what we chose and why. Every step updates this file.
 
 ## Inherited
 
-- **Vectors in memory:** nothing to install, but every start creates all 4,041 vectors again. They are now stored in PostgreSQL too, and the app moves to them in step 4b, part 2.
 - **OpenAI models:** `text-embedding-3-small` for search and `gpt-6-luna` for answers. Questions and document text go to OpenAI, which a real bank would have to approve.
 
 ## Planned
