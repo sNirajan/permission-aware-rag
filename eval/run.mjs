@@ -23,14 +23,22 @@ const chunks = JSON.parse(fs.readFileSync(path.join(ROOT, "index.json"), "utf8")
 
 // --- Scoring -------------------------------------------------------------
 
+const modelsUsed = new Set();
+
 function score(q, answer, events) {
   const retrieval = events.find((e) => e.type === "retrieval");
   const llm = events.find((e) => e.type === "llm");
+  if (llm) modelsUsed.add(`${llm.model} (thinking: ${llm.effort ?? "not set"})`);
+  // Without this, a setting that does not work would compare a model with itself.
+  const wanted = process.env.EVAL_MODEL;
+  if (llm && wanted && !llm.model?.startsWith(wanted)) throw new Error(`Asked for ${wanted}, but ${llm.model} answered`);
   const result = {
     // Where the pipeline stopped.
     stage: llm ? "model" : retrieval ? "gate_refused" : "length_check",
     scores: retrieval?.chunks.map((c) => [c.source, Number(c.score.toFixed(3))]) ?? [],
     tokens: llm?.usage?.total_tokens ?? 0,
+    outputTokens: llm?.usage?.output_tokens ?? 0,
+    ms: llm?.ms ?? 0,
     answer,
   };
   result.correct = answerIsCorrect(q, answer);
@@ -160,6 +168,7 @@ try {
     commit: git("rev-parse", "--short", "HEAD"),
     uncommittedChangesInSrc: git("status", "--porcelain", "--", "src", "index.json") !== "",
     runs: RUNS,
+    model: [...modelsUsed].join(", "),
     summary,
     questions: rows,
   };
