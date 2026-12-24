@@ -24,7 +24,7 @@ Short notes on what we chose and why. Every step updates this file.
 ### 3. Test documents
 
 - **Chose:** 9 real public documents and 22 fictional ones for two companies. AI wrote the fictional ones.
-- **Why:** a model cannot already know invented facts. With no documents it got 5 of 7 public questions right and 0 of 8 private ones.
+- **Why:** a model cannot already know invented facts. With no documents it got 5 to 7 of 7 public questions right and 0 of 8 private ones.
 - **Trade-off:** real company files are messier, and there are far more of them.
 
 ### 4. Measuring
@@ -76,6 +76,21 @@ Short notes on what we chose and why. Every step updates this file.
 - **Trade-off:** the 8 that remain all come with LangChain 0.3. We remove or upgrade it in step 4b, when the search moves to Postgres.
 - **Result:** same scores (19 of 20 and 11 of 11).
 
+### 10. The model that writes answers
+
+- **Problem:** `gpt-4o-mini` came with the demo and was never compared. OpenAI shuts it down on January 14, 2027.
+- **Chose:** `gpt-6-luna` with thinking turned off. The rule was: the cheapest model that is at least as good as the old one on our own questions.
+- **Over:** `gpt-6.1-terra`, a stronger model. It found no more answers, and costs about 10 times more. Thinking did not raise the scores either.
+- **Trade-off:** only Terra refused the SPIKE question. We compare again after step 8.
+
+| Model | Correct, of 20 | Said "I don't know", of 7 | Held-out, of 11 | Typical time | 1,000 answers |
+|---|---|---|---|---|---|
+| gpt-4o-mini | 19 | 5 | 11 | 1.2 s | $0.16 |
+| **gpt-6-luna** | **19** | **6** | **11** | **0.85 s** | **$0.11** |
+| gpt-6.1-terra | 19 | 7 | 11 | 1.4 s | $1.09 |
+
+- **Learned:** the evaluation first marked a correct Terra answer as wrong, and one run secretly used the old model. We fixed both. Check the test, not only the app.
+
 ## The SPIKE story
 
 > "I asked my app about SPIKE, a company that does not exist. It gave a confident answer with sources, using Northbank's vacation numbers. The search had matched the topic, not the company. I learned that a citation shows where a text came from, not that it answers the question. I made it a permanent test."
@@ -85,7 +100,7 @@ Short notes on what we chose and why. Every step updates this file.
 ## Inherited
 
 - **Vectors in memory:** nothing to install, but every start creates all 4,041 vectors again. Step 4 replaces this.
-- **OpenAI models:** `text-embedding-3-small` for search and `gpt-4o-mini` for answers. Questions and document text go to OpenAI, which a real bank would have to approve.
+- **OpenAI models:** `text-embedding-3-small` for search and `gpt-6-luna` for answers. Questions and document text go to OpenAI, which a real bank would have to approve.
 
 ## Planned
 

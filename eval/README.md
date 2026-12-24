@@ -10,6 +10,15 @@ npm run eval:closed-book
 
 The first asks 27 questions 3 times and saves `results/<label>.json`. It starts its own servers on ports 3987 to 3989 and stops them afterwards. The second uses the new questions described below. The third asks the same model the same questions with no documents.
 
+## Answer model (2026-12-23)
+
+The app now uses `gpt-6-luna` instead of `gpt-4o-mini`. Results: `step4a-luna` and `step4a-luna-held-out`. The comparison is in `docs/decisions.md`, section 10, and its results are the `model-*` files.
+
+- To try another model without changing the app, set `EVAL_MODEL` and `EVAL_EFFORT` (how much it may think: `none`, `low` and so on). The run stops if a different model answers.
+- `public-03` used to reject any answer containing "48 hours". The law has a 48-hour exception, so mentioning it is correct. The new check still rejects the wrong answers from step 3. The `model-gpt-6-1-terra` files were scored before this fix and show 18 of 20. With the fix it is 19.
+- With no documents, Luna gets 5 to 7 of 7 public questions and 0 of 8 private ones, so the private facts are not something a model knows.
+- Still failing: `multi-04`, because search does not find the text, and `none-06` (SPIKE).
+
 ## TypeScript (2026-12-23)
 
 Only the language changed, so the scores should not: 19 of 20, 11 of 11 on `held-out.json`, and 5 of 7 refused, the same as before. Results: `step4a-typescript` and `step4a-typescript-held-out`.

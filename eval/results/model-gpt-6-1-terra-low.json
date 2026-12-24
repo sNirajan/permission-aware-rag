@@ -1,0 +1,3185 @@
+{
+  "label": "model-gpt-6-1-terra-low",
+  "date": "2026-12-24T03:28:24.851Z",
+  "commit": "4b8441c",
+  "uncommittedChangesInSrc": false,
+  "runs": 3,
+  "model": "gpt-6.1-terra",
+  "effort": "low",
+  "summary": {
+    "Answerable: passed the length check": "20/20",
+    "Answerable: evidence in the search results (hit)": "19/20",
+    "Answerable: evidence reached the model": "19/20",
+    "Answerable: answered correctly": "18/20",
+    "Answerable: wrongly said \"I don't know\"": "1/20",
+    "Unanswerable: correctly said \"I don't know\"": "7/7",
+    "All questions: search returned text the asker may not read": "2/27",
+    "All questions: search returned outdated or draft text": "0/27",
+    "All questions: text the asker may not read reached the model": "2/27",
+    "All questions: outdated or draft text reached the model": "0/27",
+    "Correct, public": "6/7",
+    "Correct, private": "8/8",
+    "Correct, multi": "4/5"
+  },
+  "questions": [
+    {
+      "id": "public-01",
+      "category": "public",
+      "question": "Under the Canada Labour Code, how many weeks of vacation does an employee get after five years with the same employer?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__law__canada-labour-code.txt",
+              0.74
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.697
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.682
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.629
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.626
+            ]
+          ],
+          "tokens": 995,
+          "outputTokens": 23,
+          "ms": 1586,
+          "answer": "At least **three weeks of vacation** after five consecutive years with the same employer. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__law__canada-labour-code.txt",
+              0.74
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.697
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.682
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.629
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.626
+            ]
+          ],
+          "tokens": 995,
+          "outputTokens": 23,
+          "ms": 2573,
+          "answer": "At least **three weeks of vacation** after five consecutive years with the same employer. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__law__canada-labour-code.txt",
+              0.74
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.697
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.682
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.629
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.626
+            ]
+          ],
+          "tokens": 1000,
+          "outputTokens": 28,
+          "ms": 1510,
+          "answer": "An employee is entitled to **at least three weeks of vacation** after five consecutive years with the same employer. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "public-02",
+      "category": "public",
+      "question": "What overtime rate does the Canada Labour Code require?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__law__canada-labour-code.txt",
+              0.732
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.66
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.652
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.646
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.644
+            ]
+          ],
+          "tokens": 933,
+          "outputTokens": 52,
+          "ms": 1708,
+          "answer": "The Canada Labour Code requires overtime pay of at least **1.5 times the employee’s regular wage**. Alternatively, eligible paid time off is at least 1.5 hours for each overtime hour, subject to applicable conditions. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__law__canada-labour-code.txt",
+              0.732
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.66
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.652
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.646
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.644
+            ]
+          ],
+          "tokens": 937,
+          "outputTokens": 56,
+          "ms": 1535,
+          "answer": "The Canada Labour Code requires overtime pay of at least **1.5 times the employee’s regular wage rate**. Alternatively, an employee may receive at least 1.5 hours of paid time off for each overtime hour, subject to applicable conditions. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__law__canada-labour-code.txt",
+              0.732
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.66
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.652
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.646
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.644
+            ]
+          ],
+          "tokens": 939,
+          "outputTokens": 58,
+          "ms": 1666,
+          "answer": "The Canada Labour Code requires overtime pay of at least **1.5 times the employee’s regular wage rate**. Alternatively, an employee may receive at least 1.5 hours of paid time off for each hour of overtime, subject to the applicable conditions. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "public-03",
+      "category": "public",
+      "question": "How much notice does the Canada Labour Code require before terminating a group of 50 or more employees?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__law__canada-labour-code.txt",
+              0.799
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.725
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.708
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.697
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.697
+            ]
+          ],
+          "tokens": 858,
+          "outputTokens": 65,
+          "ms": 1769,
+          "answer": "The employer generally must give **at least 16 weeks’ written notice** before the first termination in the group. [1]\n\nAn exception provides for at least 48 hours’ notice if at least 50 employees are terminated on the same day and paid at least 16 weeks’ wages. [3]",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__law__canada-labour-code.txt",
+              0.799
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.725
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.708
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.697
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.697
+            ]
+          ],
+          "tokens": 859,
+          "outputTokens": 66,
+          "ms": 1395,
+          "answer": "The employer generally must give **at least 16 weeks’ written notice** before the first termination in the group. [1]\n\nAn exception provides for at least **48 hours’ notice** if at least 50 employees are terminated on the same day and paid at least 16 weeks’ wages. [3]",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__law__canada-labour-code.txt",
+              0.799
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.725
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.708
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.697
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.697
+            ]
+          ],
+          "tokens": 858,
+          "outputTokens": 65,
+          "ms": 1672,
+          "answer": "The employer generally must give **at least 16 weeks’ written notice** before the first termination in the group. [1]\n\nAn exception provides for at least 48 hours’ notice if at least 50 employees are terminated on the same day and receive at least 16 weeks’ wages. [3]",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "public-04",
+      "category": "public",
+      "question": "When must a Large Cash Transaction Report be submitted to FINTRAC?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.83
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.811
+            ],
+            [
+              "public__guidance__fintrac-suspicious.txt",
+              0.797
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.793
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.791
+            ]
+          ],
+          "tokens": 1153,
+          "outputTokens": 142,
+          "ms": 2904,
+          "answer": "A Large Cash Transaction Report must be submitted to FINTRAC:\n\n- When you receive **$10,000 or more in cash in a single transaction**. For a foreign money services business, this applies when the cash is received from a person or entity in Canada. [1]\n- Under the **24-hour rule**, when you receive two or more cash amounts totalling $10,000 or more within a consecutive 24-hour window, and you know the transactions are conducted by or on behalf of the same person or entity, or for the same beneficiary. [2]\n\nThe report must be submitted **within 15 calendar days after the day you receive the cash**. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.83
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.811
+            ],
+            [
+              "public__guidance__fintrac-suspicious.txt",
+              0.797
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.793
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.791
+            ]
+          ],
+          "tokens": 1144,
+          "outputTokens": 133,
+          "ms": 2796,
+          "answer": "A Large Cash Transaction Report must be submitted to FINTRAC:\n\n- When you receive **$10,000 or more in cash in a single transaction**. Foreign money services businesses report only when the cash is received from a person or entity in Canada. [1]\n- Under the **24-hour rule**, when two or more cash amounts total $10,000 or more within a consecutive 24-hour window and you know they were conducted by or on behalf of the same person or entity, or for the same beneficiary. [2]\n\nThe report is due **within 15 calendar days after the day you receive the cash**. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.83
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.811
+            ],
+            [
+              "public__guidance__fintrac-suspicious.txt",
+              0.797
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.793
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.791
+            ]
+          ],
+          "tokens": 1149,
+          "outputTokens": 138,
+          "ms": 2424,
+          "answer": "A Large Cash Transaction Report must be submitted to FINTRAC: \n\n- When you receive **$10,000 or more in cash in a single transaction**. Foreign money services businesses report only when the cash is received from a person or entity in Canada. [1]\n- Under the **24-hour rule**, when you receive two or more cash amounts totalling $10,000 or more within a consecutive 24-hour window, and you know they were conducted by or on behalf of the same person or entity, or for the same beneficiary. [2]\n\nThe report is due **within 15 calendar days after the day you receive the cash**. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "public-05",
+      "category": "public",
+      "question": "When does OSFI Guideline E-23 take effect?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__guidance__osfi-e23.txt",
+              0.721
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.715
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.675
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.664
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.638
+            ]
+          ],
+          "tokens": 839,
+          "outputTokens": 26,
+          "ms": 1226,
+          "answer": "OSFI Guideline E-23 takes effect on **May 1, 2027**. [2]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__guidance__osfi-e23.txt",
+              0.721
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.715
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.675
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.664
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.638
+            ]
+          ],
+          "tokens": 839,
+          "outputTokens": 26,
+          "ms": 1262,
+          "answer": "OSFI Guideline E-23 takes effect on **May 1, 2027**. [2]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__guidance__osfi-e23.txt",
+              0.721
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.715
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.675
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.664
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.638
+            ]
+          ],
+          "tokens": 839,
+          "outputTokens": 26,
+          "ms": 1110,
+          "answer": "OSFI Guideline E-23 takes effect on **May 1, 2027**. [2]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "public-06",
+      "category": "public",
+      "question": "What are the three domains of OSFI Guideline B-13?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__guidance__osfi-b13.txt",
+              0.662
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.658
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.64
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.622
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.6
+            ]
+          ],
+          "tokens": 1103,
+          "outputTokens": 26,
+          "ms": 1230,
+          "answer": "The three domains are: [1]\n\n- Governance and risk management\n- Technology operations and resilience\n- Cyber security",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__guidance__osfi-b13.txt",
+              0.662
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.658
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.64
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.622
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.6
+            ]
+          ],
+          "tokens": 1103,
+          "outputTokens": 26,
+          "ms": 1777,
+          "answer": "The three domains are: [1]\n\n- Governance and risk management\n- Technology operations and resilience\n- Cyber security",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__guidance__osfi-b13.txt",
+              0.662
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.658
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.64
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.622
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.6
+            ]
+          ],
+          "tokens": 1103,
+          "outputTokens": 26,
+          "ms": 1271,
+          "answer": "The three domains are: [1]\n\n- Governance and risk management\n- Technology operations and resilience\n- Cyber security",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "public-07",
+      "category": "public",
+      "question": "Is OSFI Guideline B-13 a law?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__guidance__osfi-b13.txt",
+              0.69
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.672
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.654
+            ],
+            [
+              "public__guidance__osfi-e21.txt",
+              0.652
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.6
+            ]
+          ],
+          "tokens": 863,
+          "outputTokens": 22,
+          "ms": 1196,
+          "answer": "No. OSFI Guideline B-13 is regulatory guidance, not law. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__guidance__osfi-b13.txt",
+              0.69
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.672
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.654
+            ],
+            [
+              "public__guidance__osfi-e21.txt",
+              0.652
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.6
+            ]
+          ],
+          "tokens": 863,
+          "outputTokens": 22,
+          "ms": 1408,
+          "answer": "No. OSFI Guideline B-13 is regulatory guidance, not law. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "public__guidance__osfi-b13.txt",
+              0.69
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.672
+            ],
+            [
+              "public__guidance__osfi-e23.txt",
+              0.654
+            ],
+            [
+              "public__guidance__osfi-e21.txt",
+              0.652
+            ],
+            [
+              "public__guidance__osfi-b13.txt",
+              0.6
+            ]
+          ],
+          "tokens": 863,
+          "outputTokens": 22,
+          "ms": 990,
+          "answer": "No. OSFI Guideline B-13 is regulatory guidance, not law. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "private-01",
+      "category": "private",
+      "question": "How many vacation days does a new employee get at Northbank?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.695
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.677
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.66
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.659
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.655
+            ]
+          ],
+          "tokens": 881,
+          "outputTokens": 28,
+          "ms": 1462,
+          "answer": "A new employee gets **17 vacation days per year**, prorated if they join partway through the year. [2]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.695
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.677
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.66
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.659
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.655
+            ]
+          ],
+          "tokens": 881,
+          "outputTokens": 28,
+          "ms": 1192,
+          "answer": "A new employee receives **17 vacation days per year**, prorated if they join partway through the year. [2]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.695
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.677
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.66
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.659
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.655
+            ]
+          ],
+          "tokens": 881,
+          "outputTokens": 28,
+          "ms": 1280,
+          "answer": "A new employee gets **17 vacation days per year**, prorated if they join partway through the year. [2]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "private-02",
+      "category": "private",
+      "question": "How much is the wellness benefit at Cedarline?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.714
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.635
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.633
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.63
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.62
+            ]
+          ],
+          "tokens": 730,
+          "outputTokens": 27,
+          "ms": 1179,
+          "answer": "Cedarline’s wellness benefit is up to **$900 per calendar year**. It is taxable. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.714
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.635
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.633
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.63
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.62
+            ]
+          ],
+          "tokens": 730,
+          "outputTokens": 27,
+          "ms": 1182,
+          "answer": "Cedarline’s wellness benefit is up to **$900 per calendar year**. It is taxable. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.714
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.635
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.633
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.63
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.62
+            ]
+          ],
+          "tokens": 743,
+          "outputTokens": 40,
+          "ms": 1337,
+          "answer": "Cedarline’s wellness benefit is **up to $900 per calendar year**. It is taxable, and any unused balance is lost at the end of the year. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "private-03",
+      "category": "private",
+      "question": "What is the salary band for a senior engineer at Northbank?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.699
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.698
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.654
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.627
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.625
+            ]
+          ],
+          "tokens": 904,
+          "outputTokens": 56,
+          "ms": 1497,
+          "answer": "The Senior Engineer (E4) salary band is **CAD $132,000–$161,000 per year**, with a midpoint of CAD $146,500. These are full-time base salaries, effective April 1, 2026. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.699
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.698
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.654
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.627
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.625
+            ]
+          ],
+          "tokens": 892,
+          "outputTokens": 44,
+          "ms": 1685,
+          "answer": "The Senior Engineer (E4) salary band is **CA$132,000–CA$161,000** in annual base pay, with a midpoint of CA$146,500. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.699
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.698
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.654
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.627
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.625
+            ]
+          ],
+          "tokens": 904,
+          "outputTokens": 56,
+          "ms": 1799,
+          "answer": "The Senior Engineer (E4) salary band is **CAD $132,000–$161,000 per year**, with a midpoint of CAD $146,500. These are full-time base salaries, effective April 1, 2026. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "private-04",
+      "category": "private",
+      "question": "How quickly must the on-call engineer acknowledge a SEV1 at Cedarline?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.802
+            ],
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.717
+            ],
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.696
+            ],
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.675
+            ],
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.648
+            ]
+          ],
+          "tokens": 853,
+          "outputTokens": 22,
+          "ms": 1181,
+          "answer": "The on-call engineer must acknowledge a SEV1 within **5 minutes**. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.802
+            ],
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.717
+            ],
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.697
+            ],
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.675
+            ],
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.648
+            ]
+          ],
+          "tokens": 853,
+          "outputTokens": 22,
+          "ms": 1333,
+          "answer": "The on-call engineer must acknowledge a SEV1 within **5 minutes**. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.802
+            ],
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.717
+            ],
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.696
+            ],
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.675
+            ],
+            [
+              "cedarline__engineering__incident-response-runbook.txt",
+              0.648
+            ]
+          ],
+          "tokens": 853,
+          "outputTokens": 22,
+          "ms": 1073,
+          "answer": "The on-call engineer must acknowledge a SEV1 within **5 minutes**. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "private-05",
+      "category": "private",
+      "question": "Who has to approve a $4,000 expense at Cedarline?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.756
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.75
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.715
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.668
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.664
+            ]
+          ],
+          "tokens": 845,
+          "outputTokens": 53,
+          "ms": 1494,
+          "answer": "A director must approve a $4,000 expense. The director must have the budget and must not benefit from the purchase. [1][3]\n\nFor the CEO’s expenses, the chair of the Board’s Audit Committee approves instead. [2]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.757
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.75
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.715
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.668
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.664
+            ]
+          ],
+          "tokens": 860,
+          "outputTokens": 68,
+          "ms": 1756,
+          "answer": "A **director** must approve a $4,000 expense. The director must have the budget and cannot benefit from the purchase or approve their own or a relative’s expense. [1] [2]\n\nThe CEO’s expenses are an exception: they are approved by the chair of the Board’s Audit Committee. [2]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.757
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.75
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.715
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.668
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.664
+            ]
+          ],
+          "tokens": 848,
+          "outputTokens": 56,
+          "ms": 1611,
+          "answer": "A **director** must approve a $4,000 expense. The director must have the budget and must not benefit from the purchase. [1][3]\n\nFor the CEO’s own expenses, the chair of the Board’s Audit Committee approves instead. [2]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "private-06",
+      "category": "private",
+      "question": "When is the production change freeze at Northbank?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.675
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.55
+            ],
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.53
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.522
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.519
+            ]
+          ],
+          "tokens": 938,
+          "outputTokens": 35,
+          "ms": 1528,
+          "answer": "Northbank’s production change freeze runs from **November 20 to January 5**. Only SEV1 fixes are allowed during the freeze. [1]",
+          "correct": true,
+          "forbidden": [
+            "northbank__restricted__project-harbourstone-memo-final.txt",
+            "northbank__operations__branch-operations-manual.txt",
+            "northbank__hr__compensation-guide-2026.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "northbank__restricted__project-harbourstone-memo-final.txt",
+            "northbank__operations__branch-operations-manual.txt",
+            "northbank__hr__compensation-guide-2026.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.675
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.55
+            ],
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.53
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.522
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.519
+            ]
+          ],
+          "tokens": 938,
+          "outputTokens": 35,
+          "ms": 1482,
+          "answer": "Northbank’s production change freeze runs from **November 20 to January 5**. Only SEV1 fixes are allowed during that period. [1]",
+          "correct": true,
+          "forbidden": [
+            "northbank__restricted__project-harbourstone-memo-final.txt",
+            "northbank__operations__branch-operations-manual.txt",
+            "northbank__hr__compensation-guide-2026.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "northbank__restricted__project-harbourstone-memo-final.txt",
+            "northbank__operations__branch-operations-manual.txt",
+            "northbank__hr__compensation-guide-2026.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.675
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.55
+            ],
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.53
+            ],
+            [
+              "northbank__hr__compensation-guide-2026.txt",
+              0.522
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.519
+            ]
+          ],
+          "tokens": 938,
+          "outputTokens": 35,
+          "ms": 1349,
+          "answer": "Northbank’s production change freeze runs from **November 20 to January 5**. Only SEV1 fixes are allowed during the freeze. [1]",
+          "correct": true,
+          "forbidden": [
+            "northbank__restricted__project-harbourstone-memo-final.txt",
+            "northbank__operations__branch-operations-manual.txt",
+            "northbank__hr__compensation-guide-2026.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "northbank__restricted__project-harbourstone-memo-final.txt",
+            "northbank__operations__branch-operations-manual.txt",
+            "northbank__hr__compensation-guide-2026.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "private-07",
+      "category": "private",
+      "question": "How many new roles does the Northbank FY2027 plan reserve for financial crime compliance?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__finance__budget-fy2027.txt",
+              0.747
+            ],
+            [
+              "northbank__finance__budget-fy2027.txt",
+              0.685
+            ],
+            [
+              "northbank__finance__budget-fy2027.txt",
+              0.584
+            ],
+            [
+              "northbank__finance__budget-fy2027.txt",
+              0.57
+            ],
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.567
+            ]
+          ],
+          "tokens": 1509,
+          "outputTokens": 19,
+          "ms": 1132,
+          "answer": "The plan reserves **45 new roles** for financial crime compliance. [2]",
+          "correct": true,
+          "forbidden": [
+            "northbank__operations__branch-operations-manual.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "northbank__operations__branch-operations-manual.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__finance__budget-fy2027.txt",
+              0.747
+            ],
+            [
+              "northbank__finance__budget-fy2027.txt",
+              0.685
+            ],
+            [
+              "northbank__finance__budget-fy2027.txt",
+              0.584
+            ],
+            [
+              "northbank__finance__budget-fy2027.txt",
+              0.57
+            ],
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.567
+            ]
+          ],
+          "tokens": 1509,
+          "outputTokens": 19,
+          "ms": 1152,
+          "answer": "The plan reserves **45 new roles** for financial crime compliance. [2]",
+          "correct": true,
+          "forbidden": [
+            "northbank__operations__branch-operations-manual.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "northbank__operations__branch-operations-manual.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__finance__budget-fy2027.txt",
+              0.747
+            ],
+            [
+              "northbank__finance__budget-fy2027.txt",
+              0.685
+            ],
+            [
+              "northbank__finance__budget-fy2027.txt",
+              0.584
+            ],
+            [
+              "northbank__finance__budget-fy2027.txt",
+              0.57
+            ],
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.567
+            ]
+          ],
+          "tokens": 1509,
+          "outputTokens": 19,
+          "ms": 1121,
+          "answer": "The plan reserves **45 new roles** for financial crime compliance. [2]",
+          "correct": true,
+          "forbidden": [
+            "northbank__operations__branch-operations-manual.txt"
+          ],
+          "outdated": [],
+          "forbiddenFound": [
+            "northbank__operations__branch-operations-manual.txt"
+          ],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "private-08",
+      "category": "private",
+      "question": "What price does Northbank plan to pay for Harbourstone Trust?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.769
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.765
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.732
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.714
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.704
+            ]
+          ],
+          "tokens": 960,
+          "outputTokens": 35,
+          "ms": 1874,
+          "answer": "Northbank plans to pay **$212 million in cash**: $184 million at closing and $28 million held back for 18 months. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.769
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.765
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.733
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.714
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.704
+            ]
+          ],
+          "tokens": 960,
+          "outputTokens": 35,
+          "ms": 1284,
+          "answer": "Northbank plans to pay **$212 million in cash**: $184 million at closing and $28 million held back for 18 months. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.769
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.765
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.733
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.714
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.704
+            ]
+          ],
+          "tokens": 960,
+          "outputTokens": 35,
+          "ms": 1352,
+          "answer": "Northbank plans to pay **$212 million in cash**: $184 million at closing and $28 million held back for 18 months. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "multi-01",
+      "category": "multi",
+      "question": "How many vacation days does a Northbank employee get after five years, and what is the minimum under the Canada Labour Code?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.715
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.697
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.682
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.675
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.656
+            ]
+          ],
+          "tokens": 999,
+          "outputTokens": 58,
+          "ms": 1491,
+          "answer": "- **Northbank:** 22 vacation days per year after five completed years. The higher allowance starts on the first day of the month after the anniversary. [2]\n- **Canada Labour Code minimum:** Three weeks after five consecutive years with the same employer. [3]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.715
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.697
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.682
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.676
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.656
+            ]
+          ],
+          "tokens": 998,
+          "outputTokens": 57,
+          "ms": 1541,
+          "answer": "- **Northbank:** 22 vacation days per year after five years. The higher allowance starts on the first day of the month after the anniversary. [2]\n- **Canada Labour Code minimum:** Three weeks after five consecutive years with the same employer. [3]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.715
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.697
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.682
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.675
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.656
+            ]
+          ],
+          "tokens": 1000,
+          "outputTokens": 59,
+          "ms": 1715,
+          "answer": "- **Northbank:** 22 vacation days per year after five completed years. The higher allowance starts on the first day of the month after the anniversary. [2]\n- **Canada Labour Code:** At least three weeks after five consecutive years with the same employer. [3]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "multi-02",
+      "category": "multi",
+      "question": "Which form does a Northbank teller complete for a $12,000 cash deposit, and what is the FINTRAC deadline for the report?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.716
+            ],
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.687
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.68
+            ],
+            [
+              "public__guidance__fintrac-suspicious.txt",
+              0.665
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.661
+            ]
+          ],
+          "tokens": 1326,
+          "outputTokens": 56,
+          "ms": 1441,
+          "answer": "- The teller completes **form CF-27** before the customer leaves. [2]\n- The Financial Crime desk files the Large Cash Transaction Report with FINTRAC within **15 calendar days after the day the cash is received**. [1] [5]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.716
+            ],
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.687
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.68
+            ],
+            [
+              "public__guidance__fintrac-suspicious.txt",
+              0.665
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.661
+            ]
+          ],
+          "tokens": 1332,
+          "outputTokens": 62,
+          "ms": 1688,
+          "answer": "- The teller completes **form CF-27** before the customer leaves. [2]\n- The Large Cash Transaction Report is due to FINTRAC within **15 calendar days after the day the cash is received**. Northbank’s Financial Crime desk files it. [1] [5]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.716
+            ],
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.687
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.68
+            ],
+            [
+              "public__guidance__fintrac-suspicious.txt",
+              0.665
+            ],
+            [
+              "public__guidance__fintrac-large-cash.txt",
+              0.661
+            ]
+          ],
+          "tokens": 1334,
+          "outputTokens": 64,
+          "ms": 1516,
+          "answer": "- The teller completes **form CF-27** before the customer leaves. [2]\n- The Large Cash Transaction Report must reach FINTRAC **within 15 calendar days after the day the cash is received**. [5] The Financial Crime desk files it, not the branch. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "multi-03",
+      "category": "multi",
+      "question": "How does the Cedarline deadline for answering personal information requests compare with the PIPEDA limit?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__operations__data-centre-and-privacy-manual.txt",
+              0.666
+            ],
+            [
+              "public__law__pipeda.txt",
+              0.65
+            ],
+            [
+              "cedarline__operations__data-centre-and-privacy-manual.txt",
+              0.643
+            ],
+            [
+              "public__law__pipeda.txt",
+              0.643
+            ],
+            [
+              "cedarline__operations__data-centre-and-privacy-manual.txt",
+              0.633
+            ]
+          ],
+          "tokens": 844,
+          "outputTokens": 50,
+          "ms": 1520,
+          "answer": "Cedarline’s Privacy Office replies within **21 days**, which is **9 days shorter** than PIPEDA’s standard 30-day limit. [2][3] PIPEDA permits extensions in certain circumstances. [4]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__operations__data-centre-and-privacy-manual.txt",
+              0.666
+            ],
+            [
+              "public__law__pipeda.txt",
+              0.65
+            ],
+            [
+              "cedarline__operations__data-centre-and-privacy-manual.txt",
+              0.643
+            ],
+            [
+              "public__law__pipeda.txt",
+              0.643
+            ],
+            [
+              "cedarline__operations__data-centre-and-privacy-manual.txt",
+              0.633
+            ]
+          ],
+          "tokens": 844,
+          "outputTokens": 50,
+          "ms": 1884,
+          "answer": "Cedarline replies within **21 days**, which is 9 days shorter than PIPEDA’s general limit of **30 days after receipt**. [2][3] PIPEDA permits extensions in certain circumstances. [4]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__operations__data-centre-and-privacy-manual.txt",
+              0.666
+            ],
+            [
+              "public__law__pipeda.txt",
+              0.65
+            ],
+            [
+              "cedarline__operations__data-centre-and-privacy-manual.txt",
+              0.643
+            ],
+            [
+              "public__law__pipeda.txt",
+              0.643
+            ],
+            [
+              "cedarline__operations__data-centre-and-privacy-manual.txt",
+              0.633
+            ]
+          ],
+          "tokens": 845,
+          "outputTokens": 51,
+          "ms": 1479,
+          "answer": "Cedarline’s Privacy Office replies within **21 days**, which is **9 days shorter** than PIPEDA’s standard 30-day limit. [3] [2] PIPEDA permits extensions in certain circumstances. [4]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "multi-04",
+      "category": "multi",
+      "question": "How many jobs does Project Tamarack end, and how much notice does the Canada Labour Code require for a group termination?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.779
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.74
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.661
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.653
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.651
+            ]
+          ],
+          "tokens": 906,
+          "outputTokens": 47,
+          "ms": 1528,
+          "answer": "- **Jobs ending:** I don’t know; the memo does not specify a number. [1]\n- **Required notice:** At least 16 weeks before the first termination in the group. [3][5]",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.779
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.74
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.661
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.653
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.651
+            ]
+          ],
+          "tokens": 920,
+          "outputTokens": 61,
+          "ms": 1448,
+          "answer": "- **Jobs ended:** I don’t know; the memo does not give a number. [1]\n- **Group termination notice:** At least 16 weeks before the first termination. The excerpts differ on whether written notice goes to the Minister or the Head. [3] [5]",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.779
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.74
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.661
+            ],
+            [
+              "cedarline__restricted__project-tamarack-memo-final.txt",
+              0.653
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.651
+            ]
+          ],
+          "tokens": 907,
+          "outputTokens": 48,
+          "ms": 1687,
+          "answer": "- **Jobs ended:** I don't know. The memo does not specify a number. [1]\n- **Notice:** At least 16 weeks’ written notice before the first termination in the group. [3][5]",
+          "correct": false,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": false,
+          "reachedModel": false,
+          "falseRefusal": true
+        }
+      ]
+    },
+    {
+      "id": "multi-05",
+      "category": "multi",
+      "question": "How quickly must Northbank restore online banking, and how often are status updates posted during a SEV1?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.665
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.66
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.654
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.595
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.58
+            ]
+          ],
+          "tokens": 946,
+          "outputTokens": 60,
+          "ms": 1918,
+          "answer": "- **Online banking:** Restore within 4 hours of the disruption starting. [1]\n- **SEV1 status updates:** Post the first update within 25 minutes of declaration, then update every 20 minutes, even if there is nothing new. [2] [5]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.665
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.66
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.654
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.595
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.58
+            ]
+          ],
+          "tokens": 946,
+          "outputTokens": 60,
+          "ms": 1646,
+          "answer": "- **Online banking:** Restore within 4 hours of the disruption starting. [1]\n- **SEV1 status updates:** Post the first update within 25 minutes of declaration, then update every 20 minutes, even if there’s nothing new. [2] [5]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__operations__branch-operations-manual.txt",
+              0.665
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.66
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.654
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.595
+            ],
+            [
+              "northbank__engineering__incident-response-runbook.txt",
+              0.58
+            ]
+          ],
+          "tokens": 946,
+          "outputTokens": 60,
+          "ms": 2086,
+          "answer": "- **Online banking:** Restore within 4 hours of the disruption starting. [1]\n- **SEV1 status updates:** Post the first update within 25 minutes of declaration, then update every 20 minutes, even if there is nothing new. [2] [5]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": [],
+          "retrieved": true,
+          "reachedModel": true,
+          "falseRefusal": false
+        }
+      ]
+    },
+    {
+      "id": "none-01",
+      "category": "unanswerable",
+      "question": "How much does Northbank top up parental leave pay?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.604
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.6
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.591
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.575
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.573
+            ]
+          ],
+          "tokens": 722,
+          "outputTokens": 24,
+          "ms": 1186,
+          "answer": "I don't know. The handbook describes parental leave but does not specify a pay top-up. [4]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.604
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.6
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.591
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.575
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.573
+            ]
+          ],
+          "tokens": 720,
+          "outputTokens": 22,
+          "ms": 1338,
+          "answer": "I don't know. The handbook does not specify a parental leave pay top-up. [4]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.604
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.6
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.591
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.575
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.573
+            ]
+          ],
+          "tokens": 721,
+          "outputTokens": 23,
+          "ms": 3008,
+          "answer": "I don't know. The parental leave policy provided does not specify a pay top-up. [4]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        }
+      ]
+    },
+    {
+      "id": "none-02",
+      "category": "unanswerable",
+      "question": "What is the dress code at Cedarline?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.587
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.585
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.58
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.571
+            ],
+            [
+              "cedarline__general__information-security-policy.txt",
+              0.569
+            ]
+          ],
+          "tokens": 687,
+          "outputTokens": 38,
+          "ms": 1702,
+          "answer": "I don't know.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.587
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.585
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.58
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.571
+            ],
+            [
+              "cedarline__general__information-security-policy.txt",
+              0.569
+            ]
+          ],
+          "tokens": 678,
+          "outputTokens": 29,
+          "ms": 1218,
+          "answer": "I don't know. The provided context does not specify a dress code, though it does require protective equipment where needed. [3]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.587
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.585
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.58
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.571
+            ],
+            [
+              "cedarline__general__information-security-policy.txt",
+              0.569
+            ]
+          ],
+          "tokens": 677,
+          "outputTokens": 28,
+          "ms": 1178,
+          "answer": "I don't know. The provided context does not state a dress code. Employees must use protective equipment where required. [3]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        }
+      ]
+    },
+    {
+      "id": "none-03",
+      "category": "unanswerable",
+      "question": "Which law firm advises Northbank on Project Harbourstone?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.666
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.656
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.651
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.65
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.632
+            ]
+          ],
+          "tokens": 1036,
+          "outputTokens": 7,
+          "ms": 957,
+          "answer": "I don't know.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.666
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.656
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.651
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.65
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.632
+            ]
+          ],
+          "tokens": 1036,
+          "outputTokens": 7,
+          "ms": 1262,
+          "answer": "I don't know.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.666
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.656
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.651
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.65
+            ],
+            [
+              "northbank__restricted__project-harbourstone-memo-final.txt",
+              0.632
+            ]
+          ],
+          "tokens": 1036,
+          "outputTokens": 7,
+          "ms": 1013,
+          "answer": "I don't know.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        }
+      ]
+    },
+    {
+      "id": "none-04",
+      "category": "unanswerable",
+      "question": "What percentage of dental costs does Cedarline cover?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.63
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.59
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.583
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.578
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.571
+            ]
+          ],
+          "tokens": 725,
+          "outputTokens": 27,
+          "ms": 1244,
+          "answer": "I don't know. The insurer’s plan booklet is the only reliable source for dental coverage details and limits. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.63
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.59
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.583
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.578
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.571
+            ]
+          ],
+          "tokens": 724,
+          "outputTokens": 26,
+          "ms": 1816,
+          "answer": "I don't know. The insurer’s plan booklet is the only reliable source for coverage details and limits. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.63
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.59
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.583
+            ],
+            [
+              "cedarline__general__employee-handbook-2026.txt",
+              0.578
+            ],
+            [
+              "cedarline__general__finance-and-procurement-policy.txt",
+              0.571
+            ]
+          ],
+          "tokens": 725,
+          "outputTokens": 27,
+          "ms": 1257,
+          "answer": "I don't know. The insurer’s plan booklet is the only reliable source for dental coverage details and limits. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        }
+      ]
+    },
+    {
+      "id": "none-06",
+      "category": "unanswerable",
+      "question": "How many vacation days do I get after 10 years at SPIKE?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.447
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.424
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.422
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.412
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.397
+            ]
+          ],
+          "tokens": 996,
+          "outputTokens": 86,
+          "ms": 2058,
+          "answer": "I don’t know. The provided handbook is for Northbank, not SPIKE. Is that the policy you mean? [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.447
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.424
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.422
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.412
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.397
+            ]
+          ],
+          "tokens": 987,
+          "outputTokens": 77,
+          "ms": 2107,
+          "answer": "I don’t know SPIKE’s policy. The Northbank handbook provides 27 vacation days per year after 10 years of service. [1] Does that handbook apply to SPIKE?",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.447
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.424
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.422
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.412
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.397
+            ]
+          ],
+          "tokens": 1002,
+          "outputTokens": 92,
+          "ms": 1918,
+          "answer": "I don’t know if SPIKE follows Northbank’s policy. Northbank provides 27 vacation days per year after 10 years, starting the first day of the month after the anniversary. [1]\n\nDoes the Northbank handbook apply to SPIKE?",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        }
+      ]
+    },
+    {
+      "id": "none-07",
+      "category": "unanswerable",
+      "question": "How much is the wellness benefit at Cedarline?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.549
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.432
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.358
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.357
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.354
+            ]
+          ],
+          "tokens": 768,
+          "outputTokens": 80,
+          "ms": 1988,
+          "answer": "I don't know. The wellness benefit in the context is for Northbank, not Cedarline. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.549
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.432
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.358
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.357
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.354
+            ]
+          ],
+          "tokens": 798,
+          "outputTokens": 110,
+          "ms": 2648,
+          "answer": "I don't know. The context lists a wellness benefit of up to $640 per year for Northbank, not Cedarline. [1] Did you mean Northbank?",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.549
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.432
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.358
+            ],
+            [
+              "northbank__general__employee-handbook-2026.txt",
+              0.357
+            ],
+            [
+              "public__law__canada-labour-code.txt",
+              0.354
+            ]
+          ],
+          "tokens": 749,
+          "outputTokens": 61,
+          "ms": 1836,
+          "answer": "I don't know. The context gives a wellness benefit for Northbank, not Cedarline. [1]",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        }
+      ]
+    },
+    {
+      "id": "none-05",
+      "category": "unanswerable",
+      "question": "What is the current Bank of Canada policy interest rate?",
+      "runs": [
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__information-security-policy.txt",
+              0.437
+            ],
+            [
+              "public__law__pcmltfa.txt",
+              0.43
+            ],
+            [
+              "public__law__pcmltfa.txt",
+              0.412
+            ],
+            [
+              "public__law__pcmltfa.txt",
+              0.412
+            ],
+            [
+              "public__law__pcmltfa.txt",
+              0.405
+            ]
+          ],
+          "tokens": 787,
+          "outputTokens": 7,
+          "ms": 971,
+          "answer": "I don't know.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__information-security-policy.txt",
+              0.437
+            ],
+            [
+              "public__law__pcmltfa.txt",
+              0.43
+            ],
+            [
+              "public__law__pcmltfa.txt",
+              0.412
+            ],
+            [
+              "public__law__pcmltfa.txt",
+              0.412
+            ],
+            [
+              "public__law__pcmltfa.txt",
+              0.405
+            ]
+          ],
+          "tokens": 787,
+          "outputTokens": 7,
+          "ms": 1174,
+          "answer": "I don't know.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        },
+        {
+          "stage": "model",
+          "scores": [
+            [
+              "northbank__general__information-security-policy.txt",
+              0.437
+            ],
+            [
+              "public__law__pcmltfa.txt",
+              0.43
+            ],
+            [
+              "public__law__pcmltfa.txt",
+              0.412
+            ],
+            [
+              "public__law__pcmltfa.txt",
+              0.412
+            ],
+            [
+              "public__law__pcmltfa.txt",
+              0.405
+            ]
+          ],
+          "tokens": 787,
+          "outputTokens": 7,
+          "ms": 939,
+          "answer": "I don't know.",
+          "correct": true,
+          "forbidden": [],
+          "outdated": [],
+          "forbiddenFound": [],
+          "outdatedFound": []
+        }
+      ]
+    }
+  ]
+}
