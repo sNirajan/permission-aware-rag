@@ -2,8 +2,7 @@
 
 import "dotenv/config"; // Loads env variables
 
-// Node built-ins for reading files and resolving paths
-import fs from "node:fs";
+// Node built-ins for resolving paths
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -11,50 +10,16 @@ import { fileURLToPath } from "node:url";
 import express from "express";
 import cors from "cors";
 
-// Langchain pieces: embeddings (vectors), chat model, and a simple vector store
+// Langchain pieces: embeddings (vectors) and chat model
 import { ChatOpenAI, OpenAIEmbeddings } from "@langchain/openai";
-import { MemoryVectorStore } from "langchain/vectorstores/memory";
 
-import { COMPANIES, isSearched, isTooShort, relevantDocs } from "./checks.ts";
-import type { ChunkMetadata, SavedChunk } from "./chunk.ts";
+import { COMPANIES, isTooShort, relevantDocs } from "./checks.ts";
+import { connect } from "./db.ts";
+import { checkDocuments, EMBEDDING_MODEL, searchChunks } from "./search.ts";
 
-// Resolves "where am I?" so we can find index.json and /public
+// Resolves "where am I?" so we can find /public
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-
-// Snapshot created by ingest.ts
-const INDEX_JSON = path.join(__dirname, "..", "index.json");
-
-/**
- * bootstrapStore()
- * Builds the in-memory search index ONCE at server startup.
- * Reads index.json (your chunks + metadata)
- * Re-embeds them (turns text -> vectors)
- * Loads into MemoryVectorStore for fast semantic search
- *
- * Why at startup? Faster requests later. The first request
- * doesn't have to re-embed everything.
- */
-async function bootstrapStore() {
-  // ensures the snapshot exists, otherwise instructs user to run ingest
-  if (!fs.existsSync(INDEX_JSON)) {
-    throw new Error("index.json not found - run `npm run ingest` first.");
-  }
-
-  // reads the snapshot file (array of { pageContent, metadata })
-  const snapshot: SavedChunk[] = JSON.parse(fs.readFileSync(INDEX_JSON, "utf8"));
-
-  // splits snapshot into parallel arrays for the vector store API
-  const texts = snapshot.map((x) => x.pageContent);
-  const metadatas = snapshot.map((x) => x.metadata);
-
-  // creates the embeddings model  (uses the OPENAI_API_KEY)
-  const embeddings = new OpenAIEmbeddings({ model: "text-embedding-3-small" });
-
-  // Builds an in memory vector index so we can do semantic search
-  const store = await MemoryVectorStore.fromTexts(texts, metadatas, embeddings);
-  return store;
-}
 
 /**
  * buildSystemPrompt()
@@ -78,7 +43,7 @@ function buildSystemPrompt() {
 
 /**
  * main()
- * - Boot the store once
+ * - Connect to Postgres
  * - Create the chat model
  * - Start an Express server
  * - Serve the static frontend from /public
@@ -86,8 +51,12 @@ function buildSystemPrompt() {
  */
 
 async function main() {
-  // Builds the semantic search index once
-  const store = await bootstrapStore();
+  // Connects to Postgres, and stops here if there is nothing to search
+  const db = connect(process.env.DATABASE_URL, { query_timeout: 5000 });
+  await checkDocuments(db);
+
+  // Turns each question into a vector. The documents already have theirs.
+  const embeddings = new OpenAIEmbeddings({ model: EMBEDDING_MODEL });
 
   // Creates the chat model for generation (low temperature = factual)
   // This model accepts a temperature only when its thinking is turned off
@@ -128,14 +97,18 @@ async function main() {
         });
       }
 
-      // Retrieving: the filter runs before the ranking, so all K places go to allowed chunks
+      // Retrieving: one SQL query filters and ranks, so all K places go to allowed chunks
       const K = 5; // consider the top few
-      const pairs = await store.similaritySearchWithScore(question, K, (doc) =>
-        isSearched(doc.metadata as ChunkMetadata, company)
-      );
+      const vector = await embeddings.embedQuery(question);
+      const found = await searchChunks(db, vector, company, K).catch((err) => {
+        console.error("Search failed:", err);
+        return null;
+      });
+      // "The search is broken" must not look like "the documents do not say"
+      if (!found) return res.status(503).json({ error: "The documents cannot be searched right now. Try again in a minute." });
 
       // Keeps the chunks that are close enough in meaning, best first
-      const results = relevantDocs(pairs);
+      const results = relevantDocs(found.map((chunk) => [chunk, chunk.similarity]));
       if (results.length === 0) {
         return res.json({
           answer: "I don't know based on the provided documents.",
@@ -145,18 +118,12 @@ async function main() {
 
       // Debug log (keep while tuning, then remove if you want)
       console.log(
-        "Pairs + scores:",
-        pairs.map(([doc, score]) => ({
-          source: doc.metadata?.source,
-          score,
-        }))
+        "Chunks + similarity:",
+        found.map(({ source, similarity }) => ({ source, similarity }))
       );
 
       // Builds numbered context blocks for citations [1], [2], ...
-      const numbered = results.map((doc, i) => {
-        const src = doc.metadata?.source || "unknown";
-        return `[${i + 1}] (${src})\n${doc.pageContent}`;
-      });
+      const numbered = results.map((chunk, i) => `[${i + 1}] (${chunk.source})\n${chunk.content}`);
 
       // Builds the prompt: system rules + user with question & context
       const system = buildSystemPrompt();
@@ -193,10 +160,7 @@ Requirements:
       let sourcesToShow: { id: number; source: string }[] = [];
       if (!answer.startsWith("I don't know")) {
         // Builds the full list (as you had)
-        const allSources = results.map((d, i) => ({
-          id: i + 1,
-          source: d.metadata?.source || "unknown",
-        }));
+        const allSources = results.map((chunk, i) => ({ id: i + 1, source: chunk.source }));
 
         // Extracts cited indices from the answer: [1], [2], ...
         const citedIdx = new Set(

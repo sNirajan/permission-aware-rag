@@ -276,6 +276,7 @@ async function askServer(question, company) {
   }
   // The server sends its own errors as { error }, without an answer.
   const data = await res.json().catch(() => null);
+  if (res.status === 503 && data?.error) throw new Error(data.error);
   if (!res.ok || typeof data?.answer !== "string") throw new Error("The server could not answer this question. The terminal running it shows why.");
   return data;
 }

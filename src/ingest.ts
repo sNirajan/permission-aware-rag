@@ -1,6 +1,6 @@
 // Prepares the documents: reads data/*.txt, cuts them into chunks and saves them in
-// index.json, which server.ts loads at startup, and in Postgres, where the search
-// moves next. Run it with: npm run ingest
+// Postgres, where server.ts searches, and in index.json, which only the evaluation
+// reads. Run it with: npm run ingest
 
 import 'dotenv/config';
 import fs from 'node:fs';
@@ -59,8 +59,7 @@ for (const f of files) {
 }
 console.log(`Split ${files.length} document(s) into ${chunks.length} chunk(s).`);
 
-// 3) Save the text and labels for the server, which still makes its own vectors at
-//    every start. That ends when the server searches in Postgres (step 4b, part 2).
+// 3) Save the text and labels for the evaluation, which checks its questions with them.
 const snapshot: SavedChunk[] = chunks.map(c => ({ pageContent: c.pageContent, metadata: c.metadata }));
 fs.writeFileSync(INDEX_JSON, JSON.stringify(snapshot, null, 2), 'utf8');
 console.log(`Saved ${INDEX_JSON}.`);
