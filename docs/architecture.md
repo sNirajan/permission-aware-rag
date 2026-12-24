@@ -6,7 +6,7 @@ The diagram under "Target" shows what is built and what is planned. The roadmap 
 
 `ingest.ts` splits `data/*.txt` into 4,041 chunks, one per section, and saves their text in `index.json`. `server.ts` embeds them into memory at startup. `POST /ask` then runs:
 
-question + chosen company → length check → embed → top 5 chunks from that company and the public documents, current versions only → relevance check → gpt-4o-mini → answer with sources
+question + chosen company → length check → embed → top 5 chunks from that company and the public documents, current versions only → relevance check → gpt-6-luna → answer with sources
 
 Known problems:
 

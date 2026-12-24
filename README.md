@@ -28,7 +28,7 @@ There is no sign-in and there are no permissions yet, so do not deploy it.
 * LangChain (orchestration)
 * OpenAI (embeddings and LLM)
 * Embeddings: text-embedding-3-small
-* LLM: gpt-4o-mini (OpenAI)
+* LLM: gpt-6-luna (OpenAI)
 * Vector store: LangChain MemoryVectorStore (local demo)
 * HTML/CSS frontend
 
