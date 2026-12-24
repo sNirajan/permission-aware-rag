@@ -68,6 +68,14 @@ Short notes on what we chose and why. Every step updates this file.
 - **Trade-off:** types disappear when the app runs. They cannot check what a browser sends, so the server still does.
 - **Result:** same behaviour, same scores (19 of 20 and 11 of 11). The evaluation stayed in JavaScript, so the app and its measuring tool did not change together.
 
+### 9. Security updates for packages
+
+- **Problem:** `npm audit` listed 15 packages with known security problems, 1 of them critical. The critical one, in Express, only matters behind a trusted proxy, which we do not use yet.
+- **Chose:** updates that keep our own packages on the same major version. Now 8 are listed and none is critical.
+- **Over:** `npm audit fix --force`, which would jump to a new major version of LangChain at the same time.
+- **Trade-off:** the 8 that remain all come with LangChain 0.3. We remove or upgrade it in step 4b, when the search moves to Postgres.
+- **Result:** same scores (19 of 20 and 11 of 11).
+
 ## The SPIKE story
 
 > "I asked my app about SPIKE, a company that does not exist. It gave a confident answer with sources, using Northbank's vacation numbers. The search had matched the topic, not the company. I learned that a citation shows where a text came from, not that it answers the question. I made it a permanent test."
