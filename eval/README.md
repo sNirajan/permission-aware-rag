@@ -91,6 +91,19 @@ The model already knows much of the public law, so a correct public answer does 
 
 An earlier corpus of very short company documents gave 2/20 correct and 14/20 retrieval hits. The questions changed too, so the two results are not directly comparable.
 
+## PostgreSQL search (step 4b, part 1)
+
+`npm run db:compare` runs all 40 questions through the search in PostgreSQL and the search the app uses today. Measured on 2026-12-24, on a laptop, one search at a time:
+
+| | Result |
+|---|---|
+| Same 5 chunks, same order | 40 of 40 |
+| Largest difference in similarity | 0.0007 |
+| Search in PostgreSQL | 42 ms typical, slowest 5% from 46 ms |
+| Search in memory | 23 ms typical |
+
+The small difference comes from OpenAI, not from the search: sending the same text again gives a slightly different vector for about half of the chunks. Search time is without the call to OpenAI. We add a vector index only when search time becomes a real part of the answer time, which is about 850 ms today.
+
 ## Questions
 
 `questions.json` is the **development set**: 7 public, 8 private, 5 needing two chunks, 7 unanswerable. Tune on it. `held-out.json` has 13 other questions and must never be tuned on. It grows to 25 or more.
